@@ -1,0 +1,3001 @@
+codice_paziente;sesso;data_nascita;comune_residenza;asl
+PAZ00001;F;1983-06-09;Angri;ASL Salerno
+PAZ00002;M;1973-08-10;Napoli;ASL Napoli 1 Centro
+PAZ00003;F;1987-05-16;Santa Maria Capua Vetere;ASL Caserta
+PAZ00004;F;1996-03-05;San Vitaliano;ASL Napoli 3 Sud
+PAZ00005;F;22/10/1950;Castellammare di Stabia;ASL Napoli 3 Sud
+PAZ00006;M;1954-11-13;Vibonati;ASL Salerno
+PAZ00007;M;1961-01-13;Angri;ASL Salerno
+PAZ00008;F;2000-11-30;Agropoli;ASL Salerno
+PAZ00009;M;1977-11-13;Pompei;ASL Napoli 3 Sud
+PAZ00010;M;1964-01-30;Napoli;ASL Napoli 1 Centro
+PAZ00011;M;2006-03-14;Pago del Vallo di Lauro;ASL Avellino
+PAZ00012;F;2006-12-10;Cava de' Tirreni;ASL Salerno
+PAZ00013;F;1966-08-22;Colliano;ASL Salerno
+PAZ00014;F;1997-03-27;Napoli;ASL Napoli 1 Centro
+PAZ00015;M;1953-01-11;Ercolano;ASL Napoli 3 Sud
+PAZ00016;M;2015-06-19;Salerno;ASL Salerno
+PAZ00017;F;04/10/2016;Sant'Antonio Abate;ASL Napoli 3 Sud
+PAZ00018;M;1951-02-10;Napoli;ASL Napoli 1 Centro
+PAZ00019;M;1944-09-10;Santa Maria Capua Vetere;ASL Caserta
+PAZ00020;F;1975-01-11;Salerno;ASL Salerno
+PAZ00021;M;06/09/1948;Siano;ASL Salerno
+PAZ00022;F;1987-10-10;Polla;ASL Salerno
+PAZ00023;M;1976-08-28;Forio;ASL Napoli 2 Nord
+PAZ00024;M;1965-01-23;Villaricca;ASL Napoli 2 Nord
+PAZ00025;F;1960-11-16;Albanella;ASL Salerno
+PAZ00026;F;1953-03-30;Camposano;ASL Napoli 3 Sud
+PAZ00027;M;1951-12-15;Montecorvino Pugliano;ASL Salerno
+PAZ00028;M;1973-02-15;Ariano Irpino;ASL Avellino
+PAZ00029;F;1967-04-25;Casoria;ASL Napoli 2 Nord
+PAZ00030;F;2000-06-07;Napoli;ASL Napoli 1 Centro
+PAZ00031;M;08/09/1947;Melito di Napoli;ASL Napoli 2 Nord
+PAZ00032;F;1999-06-28;Casalnuovo di Napoli;ASL Napoli 2 Nord
+PAZ00033;M;2006-01-24;Caserta;ASL Caserta
+PAZ00034;F;1942-08-01;Napoli;ASL Napoli 1 Centro
+PAZ00035;M;1944-05-23;Roccapiemonte;ASL Salerno
+PAZ00036;F;1955-04-11;Serrara Fontana;ASL Napoli 3 Sud
+PAZ00037;F;1964-12-01;Santa Maria Capua Vetere;ASL Caserta
+PAZ00038;M;1988-12-19;Ercolano;ASL Napoli 3 Sud
+PAZ00039;M;1947-08-26;Napoli;ASL Napoli 1 Centro
+PAZ00040;F;2024-06-12;Scafati;ASL Salerno
+PAZ00041;M;04/12/1982;Napoli;ASL Napoli 1 Centro
+PAZ00042;M;1965-01-11;Cercola;ASL Napoli 3 Sud
+PAZ00043;M;10/10/2016;Acerra;ASL Napoli 2 Nord
+PAZ00044;F;1977-05-10;Cellole;ASL Caserta
+PAZ00045;F;2006-12-07;Salerno;ASL Salerno
+PAZ00046;F;1997-09-22;Sant'Antimo;ASL Napoli 2 Nord
+PAZ00047;F;2003-09-09;Teggiano;ASL Salerno
+PAZ00048;M;1945-12-09;Scafati;ASL Salerno
+PAZ00049;M;1985-06-11;Sassano;ASL Salerno
+PAZ00050;F;1979-10-19;Sant'Antimo;ASL Napoli 2 Nord
+PAZ00051;F;1955-09-11;Pomigliano d'Arco;ASL Napoli 3 Sud
+PAZ00052;M;1993-01-27;Napoli;ASL Napoli 1 Centro
+PAZ00053;F;2018-02-13;Santa Maria a Vico;ASL Caserta
+PAZ00054;F;1978-07-10;Brusciano;ASL Napoli 3 Sud
+PAZ00055;M;1974-01-18;Castello di Cisterna;ASL Napoli 3 Sud
+PAZ00056;F;1998-05-10;San Vitaliano;ASL Napoli 3 Sud
+PAZ00057;M;1961-12-01;Poggiomarino;ASL Napoli 3 Sud
+PAZ00058;F;2002-06-10;Casoria;ASL Napoli 2 Nord
+PAZ00059;M;1964-03-24;Napoli;ASL Napoli 1 Centro
+PAZ00060;F;1954-10-15;Orria;ASL Salerno
+PAZ00061;M;1984-05-21;Oliveto Citra;ASL Salerno
+PAZ00062;F;1949-03-07;Apice;ASL Benevento
+PAZ00063;F;1970-08-23;Vietri sul Mare;ASL Salerno
+PAZ00064;F;2007-03-31;Napoli;ASL Napoli 1 Centro
+PAZ00065;M;2003-02-19;Salerno;ASL Salerno
+PAZ00066;M;1982-10-02;Napoli;ASL Napoli 1 Centro
+PAZ00067;F;1955-04-21;Sessa Aurunca;ASL Caserta
+PAZ00068;M;1953-07-07;Napoli;ASL Napoli 1 Centro
+PAZ00069;M;08/06/1970;Cellole;ASL Caserta
+PAZ00070;M;14/05/2017;Scafati;ASL Salerno
+PAZ00071;M;1968-12-29;Napoli;ASL Napoli 1 Centro
+PAZ00072;F;1974-10-09;Camposano;ASL Napoli 3 Sud
+PAZ00073;M;1959-05-30;Pastorano;ASL Caserta
+PAZ00074;F;2000-02-21;Marano di Napoli;ASL Napoli 2 Nord
+PAZ00075;F;1953-12-30;Melito di Napoli;ASL Napoli 2 Nord
+PAZ00076;M;1952-11-05;Baronissi;ASL Salerno
+PAZ00077;M;1984-03-25;Afragola;ASL Napoli 2 Nord
+PAZ00078;M;30/01/1988;Roccagloriosa;ASL Salerno
+PAZ00079;M;1962-11-26;Napoli;ASL Napoli 1 Centro
+PAZ00080;F;1959-08-10;Napoli;ASL Napoli 1 Centro
+PAZ00081;F;1958-10-29;Napoli;ASL Napoli 1 Centro
+PAZ00082;F;1960-08-15;Campagna;ASL Salerno
+PAZ00083;M;1978-08-28;Campagna;ASL Salerno
+PAZ00084;M;1957-11-29;Castellammare di Stabia;ASL Napoli 3 Sud
+PAZ00085;F;2000-12-02;Vico Equense;ASL Napoli 3 Sud
+PAZ00086;F;1989-10-11;Casalnuovo di Napoli;ASL Napoli 2 Nord
+PAZ00087;M;1977-09-09;San Giorgio del Sannio;ASL Benevento
+PAZ00088;M;1949-06-20;Nocera Superiore;ASL Salerno
+PAZ00089;F;1953-06-12;San Cipriano d'Aversa;ASL Caserta
+PAZ00090;M;1982-01-07;Napoli;ASL Napoli 1 Centro
+PAZ00091;M;2016-09-15;Quadrelle;ASL Avellino
+PAZ00092;M;1946-02-15;San Potito Ultra;ASL Avellino
+PAZ00093;F;1953-09-30;Napoli;ASL Napoli 1 Centro
+PAZ00094;F;1979-08-07;Marano di Napoli;ASL Napoli 2 Nord
+PAZ00095;M;1993-11-18;Torre del Greco;ASL Napoli 3 Sud
+PAZ00096;F;1958-11-17;Maddaloni;ASL Caserta
+PAZ00097;F;09/07/1991;Acerra;ASL Napoli 2 Nord
+PAZ00098;F;1990-04-20;Gragnano;ASL Napoli 3 Sud
+PAZ00099;F;1978-05-25;Napoli;ASL Napoli 1 Centro
+PAZ00100;M;1956-01-12;Afragola;ASL Napoli 2 Nord
+PAZ00101;F;1955-01-23;Foiano di Val Fortore;ASL Benevento
+PAZ00102;F;1948-01-08;Campagna;ASL Salerno
+PAZ00103;F;1967-08-01;Marano di Napoli;ASL Napoli 2 Nord
+PAZ00104;F;1973-05-16;Torre Annunziata;ASL Napoli 3 Sud
+PAZ00105;M;1992-07-27;Napoli;ASL Napoli 1 Centro
+PAZ00106;M;1942-01-13;Napoli;ASL Napoli 1 Centro
+PAZ00107;M;1975-07-10;Quarto;ASL Napoli 2 Nord
+PAZ00108;F;1942-03-05;Bonea;ASL Benevento
+PAZ00109;M;1968-02-27;Pozzuoli;ASL Napoli 2 Nord
+PAZ00110;F;1976-10-22;Sant'Antimo;ASL Napoli 2 Nord
+PAZ00111;M;1952-02-26;Napoli;ASL Napoli 1 Centro
+PAZ00112;F;1979-11-02;Casoria;ASL Napoli 2 Nord
+PAZ00113;M;2014-10-25;Brusciano;ASL Napoli 3 Sud
+PAZ00114;M;1981-10-03;Marano di Napoli;ASL Napoli 2 Nord
+PAZ00115;F;19/01/1959;Napoli;ASL Napoli 1 Centro
+PAZ00116;M;1960-11-22;San Giorgio a Cremano;ASL Napoli 3 Sud
+PAZ00117;F;1968-12-27;Napoli;ASL Napoli 1 Centro
+PAZ00118;M;2017-05-01;Afragola;ASL Napoli 2 Nord
+PAZ00119;M;1975-10-30;Vibonati;ASL Salerno
+PAZ00120;M;01/08/1960;Afragola;ASL Napoli 2 Nord
+PAZ00121;F;1995-01-15;Torre del Greco;ASL Napoli 3 Sud
+PAZ00122;M;1999-08-17;Salerno;ASL Salerno
+PAZ00123;M;1977-09-24;Portico di Caserta;ASL Caserta
+PAZ00124;M;1955-09-02;Vallo della Lucania;ASL Salerno
+PAZ00125;M;1983-04-14;Napoli;ASL Napoli 1 Centro
+PAZ00126;M;1979-11-24;Benevento;ASL Benevento
+PAZ00127;F;1971-06-08;Marano di Napoli;ASL Napoli 2 Nord
+PAZ00128;M;1955-11-13;Nocera Inferiore;ASL Salerno
+PAZ00129;F;1996-01-24;Frattaminore;ASL Napoli 2 Nord
+PAZ00130;F;1968-04-04;Somma Vesuviana;ASL Napoli 3 Sud
+PAZ00131;M;1961-03-08;Gricignano di Aversa;ASL Caserta
+PAZ00132;M;1983-06-10;Eboli;ASL Salerno
+PAZ00133;F;1997-09-25;Ercolano;ASL Napoli 3 Sud
+PAZ00134;M;1959-01-11;Novi Velia;ASL Salerno
+PAZ00135;F;1959-04-20;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ00136;M;1972-03-01;Baronissi;ASL Salerno
+PAZ00137;F;1962-02-15;Napoli;ASL Napoli 1 Centro
+PAZ00138;M;2021-03-06;Sant'Antimo;ASL Napoli 2 Nord
+PAZ00139;M;1959-09-14;Lioni;ASL Avellino
+PAZ00140;F;1952-11-02;Benevento;ASL Benevento
+PAZ00141;M;2000-09-12;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ00142;F;1967-03-23;Napoli;ASL Napoli 1 Centro
+PAZ00143;M;2016-03-24;Sorrento;ASL Napoli 3 Sud
+PAZ00144;M;1972-10-23;Napoli;ASL Napoli 1 Centro
+PAZ00145;M;1974-06-14;Moio della Civitella;ASL Salerno
+PAZ00146;F;1975-10-24;Scisciano;ASL Napoli 3 Sud
+PAZ00147;F;2007-01-09;Saviano;ASL Napoli 3 Sud
+PAZ00148;F;1988-05-14;Capodrise;ASL Caserta
+PAZ00149;M;2005-03-27;Napoli;ASL Napoli 1 Centro
+PAZ00150;F;1948-01-22;Castellammare di Stabia;ASL Napoli 3 Sud
+PAZ00151;F;1961-07-24;Napoli;ASL Napoli 1 Centro
+PAZ00152;F;1959-05-12;Castiglione del Genovesi;ASL Salerno
+PAZ00153;M;1949-07-21;Quarto;ASL Napoli 2 Nord
+PAZ00154;M;1961-11-27;Pompei;ASL Napoli 3 Sud
+PAZ00155;M;1956-04-25;Casoria;ASL Napoli 2 Nord
+PAZ00156;F;1980-02-13;Santa Maria Capua Vetere;ASL Caserta
+PAZ00157;M;1998-05-15;Boscoreale;ASL Napoli 3 Sud
+PAZ00158;F;2008-06-01;San Giorgio a Cremano;ASL Napoli 3 Sud
+PAZ00159;F;1970-12-15;Casoria;ASL Napoli 2 Nord
+PAZ00160;F;1999-08-25;Campagna;ASL Salerno
+PAZ00161;F;1957-11-01;Napoli;ASL Napoli 1 Centro
+PAZ00162;F;25/07/1980;Gesualdo;ASL Avellino
+PAZ00163;F;1989-09-06;Caivano;ASL Napoli 2 Nord
+PAZ00164;F;1963-10-08;San Giorgio a Cremano;ASL Napoli 3 Sud
+PAZ00165;M;1978-01-16;Portici;ASL Napoli 3 Sud
+PAZ00166;F;1977-11-12;Frasso Telesino;ASL Benevento
+PAZ00167;F;1941-11-05;Napoli;ASL Napoli 1 Centro
+PAZ00168;F;1991-05-26;Cardito;ASL Napoli 2 Nord
+PAZ00169;M;1999-09-21;Torre del Greco;ASL Napoli 3 Sud
+PAZ00170;M;1945-09-24;Napoli;ASL Napoli 1 Centro
+PAZ00171;M;1958-12-08;San Gennaro Vesuviano;ASL Napoli 3 Sud
+PAZ00172;F;1951-10-22;Liveri;ASL Napoli 3 Sud
+PAZ00173;F;1966-01-21;Avellino;ASL Avellino
+PAZ00174;M;2022-01-08;Pomigliano d'Arco;ASL Napoli 3 Sud
+PAZ00175;F;1988-11-02;Castellabate;ASL Salerno
+PAZ00176;M;1981-01-26;Ercolano;ASL Napoli 3 Sud
+PAZ00177;F;1978-01-13;Pozzuoli;ASL Napoli 2 Nord
+PAZ00178;F;1993-06-09;Padula;ASL Salerno
+PAZ00179;M;1994-06-23;Sacco;ASL Salerno
+PAZ00180;F;1959-12-26;Napoli;ASL Napoli 1 Centro
+PAZ00181;M;1978-12-07;San Marcellino;ASL Caserta
+PAZ00182;F;1975-09-30;Montoro;ASL Avellino
+PAZ00183;F;1972-08-12;Volla;ASL Napoli 3 Sud
+PAZ00184;M;1986-03-06;Olevano sul Tusciano;ASL Salerno
+PAZ00185;M;1956-09-22;Frigento;ASL Avellino
+PAZ00186;F;1953-06-11;Gragnano;ASL Napoli 3 Sud
+PAZ00187;M;1952-02-21;Napoli;ASL Napoli 1 Centro
+PAZ00188;M;1961-02-07;Massa Lubrense;ASL Napoli 3 Sud
+PAZ00189;M;1976-01-17;Pozzuoli;ASL Napoli 2 Nord
+PAZ00190;M;1991-10-05;Napoli;ASL Napoli 1 Centro
+PAZ00191;F;1981-10-07;Colliano;ASL Salerno
+PAZ00192;F;2000-04-05;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ00193;M;1981-08-22;Napoli;ASL Napoli 1 Centro
+PAZ00194;F;2002-01-29;Poggiomarino;ASL Napoli 3 Sud
+PAZ00195;F;04/06/1957;Qualiano;ASL Napoli 2 Nord
+PAZ00196;F;05/04/1944;Napoli;ASL Napoli 1 Centro
+PAZ00197;F;1986-01-12;Casalnuovo di Napoli;ASL Napoli 2 Nord
+PAZ00198;F;1957-09-30;Castel Morrone;ASL Caserta
+PAZ00199;M;1981-01-05;Casalnuovo di Napoli;ASL Napoli 2 Nord
+PAZ00200;F;1963-07-31;Lettere;ASL Napoli 3 Sud
+PAZ00201;M;1944-01-16;Angri;ASL Salerno
+PAZ00202;F;30/12/1966;Quarto;ASL Napoli 2 Nord
+PAZ00203;F;1968-05-31;Castelvetere sul Calore;ASL Avellino
+PAZ00204;F;1948-03-29;Pollena Trocchia;ASL Napoli 3 Sud
+PAZ00205;F;2004-07-02;Villaricca;ASL Napoli 2 Nord
+PAZ00206;M;10/05/2002;Torre Annunziata;ASL Napoli 3 Sud
+PAZ00207;M;1966-01-27;Pollena Trocchia;ASL Napoli 3 Sud
+PAZ00208;F;1958-02-18;Napoli;ASL Napoli 1 Centro
+PAZ00209;F;1960-03-06;Casamicciola Terme;ASL Napoli 2 Nord
+PAZ00210;F;1960-07-10;San Cipriano d'Aversa;ASL Caserta
+PAZ00211;F;1999-12-16;Caselle in Pittari;ASL Salerno
+PAZ00212;M;17/08/1953;Angri;ASL Salerno
+PAZ00213;F;1993-06-22;Frattamaggiore;ASL Napoli 2 Nord
+PAZ00214;F;1962-11-14;Curti;ASL Caserta
+PAZ00215;F;1988-03-18;Caivano;ASL Napoli 2 Nord
+PAZ00216;F;1954-06-20;Caivano;ASL Napoli 2 Nord
+PAZ00217;F;1956-06-28;Montoro;ASL Avellino
+PAZ00218;M;1995-08-16;Angri;ASL Salerno
+PAZ00219;F;19/02/1960;Napoli;ASL Napoli 1 Centro
+PAZ00220;F;01/11/1969;Forio;ASL Napoli 2 Nord
+PAZ00221;F;1968-05-05;Mugnano di Napoli;ASL Napoli 2 Nord
+PAZ00222;M;06/04/1944;Teggiano;ASL Salerno
+PAZ00223;M;1970-04-11;Scafati;ASL Salerno
+PAZ00224;M;1986-02-19;Sant'Anastasia;ASL Napoli 3 Sud
+PAZ00225;M;1977-11-09;San Sebastiano al Vesuvio;ASL Napoli 3 Sud
+PAZ00226;M;2015-08-01;Camerota;ASL Salerno
+PAZ00227;F;11/10/1998;Napoli;ASL Napoli 1 Centro
+PAZ00228;M;1969-08-07;Napoli;ASL Napoli 1 Centro
+PAZ00229;M;1969-08-12;Napoli;ASL Napoli 1 Centro
+PAZ00230;F;1968-01-25;Palma Campania;ASL Napoli 3 Sud
+PAZ00231;M;1959-04-16;Casandrino;ASL Napoli 2 Nord
+PAZ00232;M;1973-05-16;Casoria;ASL Napoli 2 Nord
+PAZ00233;F;2023-03-01;Portici;ASL Napoli 3 Sud
+PAZ00234;M;1976-09-02;Napoli;ASL Napoli 1 Centro
+PAZ00235;M;1956-05-08;Cardito;ASL Napoli 2 Nord
+PAZ00236;F;1942-10-28;Castel Volturno;ASL Caserta
+PAZ00237;F;1957-06-16;Fisciano;ASL Salerno
+PAZ00238;M;1978-03-18;Napoli;ASL Napoli 1 Centro
+PAZ00239;F;2005-04-23;Melito di Napoli;ASL Napoli 2 Nord
+PAZ00240;F;1957-05-02;Buonalbergo;ASL Benevento
+PAZ00241;F;1961-01-16;Procida;ASL Napoli 2 Nord
+PAZ00242;F;1973-09-12;San Valentino Torio;ASL Salerno
+PAZ00243;F;1999-08-23;Napoli;ASL Napoli 1 Centro
+PAZ00244;M;1957-01-11;Bellizzi;ASL Salerno
+PAZ00245;M;1943-06-24;Somma Vesuviana;ASL Napoli 3 Sud
+PAZ00246;F;1984-04-19;Avellino;ASL Avellino
+PAZ00247;M;1979-10-14;Pomigliano d'Arco;ASL Napoli 3 Sud
+PAZ00248;F;1980-10-14;Arzano;ASL Napoli 2 Nord
+PAZ00249;M;1942-11-02;Battipaglia;ASL Salerno
+PAZ00250;F;1965-07-04;Montesarchio;ASL Benevento
+PAZ00251;M;1961-10-16;Napoli;ASL Napoli 1 Centro
+PAZ00252;F;1960-06-18;Teano;ASL Caserta
+PAZ00253;F;2002-12-04;Napoli;ASL Napoli 1 Centro
+PAZ00254;M;1984-06-30;Pontecagnano Faiano;ASL Salerno
+PAZ00255;F;1995-08-10;Cervinara;ASL Avellino
+PAZ00256;F;18/08/1959;Napoli;ASL Napoli 1 Centro
+PAZ00257;M;1974-03-04;Torre del Greco;ASL Napoli 3 Sud
+PAZ00258;F;1984-05-13;Salerno;ASL Salerno
+PAZ00259;F;1995-08-09;Napoli;ASL Napoli 1 Centro
+PAZ00260;F;1976-03-03;Avellino;ASL Avellino
+PAZ00261;F;21/12/1965;San Marco dei Cavoti;ASL Benevento
+PAZ00262;M;1986-10-30;Napoli;ASL Napoli 1 Centro
+PAZ00263;F;1977-06-07;Trentola Ducenta;ASL Caserta
+PAZ00264;M;1957-07-25;Napoli;ASL Napoli 1 Centro
+PAZ00265;F;1968-11-11;Baia e Latina;ASL Caserta
+PAZ00266;M;1952-05-10;Poggiomarino;ASL Napoli 3 Sud
+PAZ00267;F;1974-10-20;Napoli;ASL Napoli 1 Centro
+PAZ00268;F;1962-05-19;Mugnano di Napoli;ASL Napoli 2 Nord
+PAZ00269;M;1970-04-16;Airola;ASL Benevento
+PAZ00270;M;03/11/1959;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ00271;F;1944-10-23;Quarto;ASL Napoli 2 Nord
+PAZ00272;M;1973-09-08;San Vitaliano;ASL Napoli 3 Sud
+PAZ00273;M;2002-08-01;Serre;ASL Salerno
+PAZ00274;M;1980-03-29;Napoli;ASL Napoli 1 Centro
+PAZ00275;F;1969-12-08;Napoli;ASL Napoli 1 Centro
+PAZ00276;F;1973-09-19;Benevento;ASL Benevento
+PAZ00277;F;1944-02-02;Cava de' Tirreni;ASL Salerno
+PAZ00278;F;1975-01-17;Napoli;ASL Napoli 1 Centro
+PAZ00279;M;1971-08-09;Gricignano di Aversa;ASL Caserta
+PAZ00280;F;1995-05-31;Torre del Greco;ASL Napoli 3 Sud
+PAZ00281;F;30/09/1989;Napoli;ASL Napoli 1 Centro
+PAZ00282;M;1978-03-20;Procida;ASL Napoli 2 Nord
+PAZ00283;F;1957-06-18;Roccarainola;ASL Napoli 3 Sud
+PAZ00284;M;1977-09-01;Salerno;ASL Salerno
+PAZ00285;M;1960-09-06;Frattamaggiore;ASL Napoli 2 Nord
+PAZ00286;F;1995-04-30;Casandrino;ASL Napoli 2 Nord
+PAZ00287;F;1962-10-12;Bracigliano;ASL Salerno
+PAZ00288;F;1971-02-11;Marano di Napoli;ASL Napoli 2 Nord
+PAZ00289;F;2021-01-16;Afragola;ASL Napoli 2 Nord
+PAZ00290;F;28/11/1956;Scafati;ASL Salerno
+PAZ00291;M;1975-04-13;Salerno;ASL Salerno
+PAZ00292;M;1957-07-21;San Bartolomeo in Galdo;ASL Benevento
+PAZ00293;F;1976-06-28;Crispano;ASL Napoli 2 Nord
+PAZ00294;M;1993-03-05;Casagiove;ASL Caserta
+PAZ00295;M;1947-10-21;Sant'Antimo;ASL Napoli 2 Nord
+PAZ00296;M;1962-03-21;Cardito;ASL Napoli 2 Nord
+PAZ00297;F;1951-03-08;Fragneto l'Abate;ASL Benevento
+PAZ00298;M;1951-08-18;Napoli;ASL Napoli 1 Centro
+PAZ00299;M;1972-10-26;Agropoli;ASL Salerno
+PAZ00300;F;1966-03-19;Sarno;ASL Salerno
+PAZ00301;F;1957-11-16;Barano d'Ischia;ASL Napoli 2 Nord
+PAZ00302;M;1966-12-02;Casalnuovo di Napoli;ASL Napoli 2 Nord
+PAZ00303;F;1943-02-18;Napoli;ASL Napoli 1 Centro
+PAZ00304;F;1987-08-18;Pozzuoli;ASL Napoli 2 Nord
+PAZ00305;F;2006-07-19;Boscoreale;ASL Napoli 3 Sud
+PAZ00306;F;1959-03-02;Capua;ASL Caserta
+PAZ00307;F;1991-08-02;Nola;ASL Napoli 3 Sud
+PAZ00308;F;1942-11-07;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ00309;F;1994-08-06;Napoli;ASL Napoli 1 Centro
+PAZ00310;F;1976-05-21;Santa Lucia di Serino;ASL Avellino
+PAZ00311;F;1941-11-04;San Prisco;ASL Caserta
+PAZ00312;M;1977-10-12;Teano;ASL Caserta
+PAZ00313;F;1972-11-30;Pagani;ASL Salerno
+PAZ00314;M;1951-08-12;Napoli;ASL Napoli 1 Centro
+PAZ00315;F;1949-11-07;Napoli;ASL Napoli 1 Centro
+PAZ00316;F;2004-07-22;Pellezzano;ASL Salerno
+PAZ00317;M;1947-09-22;Taurano;ASL Avellino
+PAZ00318;F;1995-04-04;Napoli;ASL Napoli 1 Centro
+PAZ00319;M;1956-07-16;Avella;ASL Avellino
+PAZ00320;F;1991-10-26;Trentola Ducenta;ASL Caserta
+PAZ00321;M;20/12/2010;Boscoreale;ASL Napoli 3 Sud
+PAZ00322;F;1988-12-13;Caserta;ASL Caserta
+PAZ00323;M;2005-12-08;Boscotrecase;ASL Napoli 3 Sud
+PAZ00324;F;1961-06-18;Castellammare di Stabia;ASL Napoli 3 Sud
+PAZ00325;M;1957-10-30;Aversa;ASL Caserta
+PAZ00326;F;1975-11-14;Napoli;ASL Napoli 1 Centro
+PAZ00327;F;1996-04-19;Napoli;ASL Napoli 1 Centro
+PAZ00328;F;1986-05-07;Qualiano;ASL Napoli 2 Nord
+PAZ00329;F;1955-10-21;Crispano;ASL Napoli 2 Nord
+PAZ00330;M;1986-05-04;Lapio;ASL Avellino
+PAZ00331;M;1950-01-14;Torrecuso;ASL Benevento
+PAZ00332;F;1963-07-16;Napoli;ASL Napoli 1 Centro
+PAZ00333;F;1977-08-06;Qualiano;ASL Napoli 2 Nord
+PAZ00334;F;1969-11-05;Serre;ASL Salerno
+PAZ00335;F;1964-12-25;Avellino;ASL Avellino
+PAZ00336;F;1960-02-13;Pietrelcina;ASL Benevento
+PAZ00337;M;1986-03-22;Napoli;ASL Napoli 1 Centro
+PAZ00338;F;1967-05-27;Salerno;ASL Salerno
+PAZ00339;F;2024-08-31;Casalnuovo di Napoli;ASL Napoli 2 Nord
+PAZ00340;F;1977-02-18;Caserta;ASL Caserta
+PAZ00341;M;1968-12-19;Sapri;ASL Salerno
+PAZ00342;F;1967-03-16;Benevento;ASL Benevento
+PAZ00343;F;1950-12-20;Summonte;ASL Avellino
+PAZ00344;F;1985-06-07;Napoli;ASL Napoli 1 Centro
+PAZ00345;M;1998-06-15;Napoli;ASL Napoli 1 Centro
+PAZ00346;M;1975-08-07;Acerno;ASL Salerno
+PAZ00347;F;07/10/1960;Arzano;ASL Napoli 2 Nord
+PAZ00348;M;2001-12-19;Scala;ASL Salerno
+PAZ00349;F;1956-10-02;Cercola;ASL Napoli 3 Sud
+PAZ00350;M;23/09/1969;Nola;ASL Napoli 3 Sud
+PAZ00351;M;1963-09-23;Volla;ASL Napoli 3 Sud
+PAZ00352;F;1952-07-23;Cardito;ASL Napoli 2 Nord
+PAZ00353;F;1997-08-15;Napoli;ASL Napoli 1 Centro
+PAZ00354;M;1952-11-25;Sapri;ASL Salerno
+PAZ00355;F;1961-11-11;Forino;ASL Avellino
+PAZ00356;M;1995-06-01;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ00357;F;1985-06-07;Villaricca;ASL Napoli 2 Nord
+PAZ00358;F;1984-09-15;Moio della Civitella;ASL Salerno
+PAZ00359;M;05/09/1986;Casoria;ASL Napoli 2 Nord
+PAZ00360;F;1959-07-22;Paolisi;ASL Benevento
+PAZ00361;M;1972-11-10;Orta di Atella;ASL Caserta
+PAZ00362;M;08/10/1955;Castellammare di Stabia;ASL Napoli 3 Sud
+PAZ00363;M;1975-01-06;Napoli;ASL Napoli 1 Centro
+PAZ00364;F;1953-11-17;Pozzuoli;ASL Napoli 2 Nord
+PAZ00365;F;1978-09-07;Forio;ASL Napoli 2 Nord
+PAZ00366;M;1977-05-07;Acerra;ASL Napoli 2 Nord
+PAZ00367;M;07/09/1955;Napoli;ASL Napoli 1 Centro
+PAZ00368;F;1993-10-31;Altavilla Silentina;ASL Salerno
+PAZ00369;F;1982-03-20;Napoli;ASL Napoli 1 Centro
+PAZ00370;M;1945-10-23;Rotondi;ASL Avellino
+PAZ00371;F;1989-11-06;Frignano;ASL Caserta
+PAZ00372;M;1997-04-05;Ischia;ASL Napoli 2 Nord
+PAZ00373;M;1955-12-17;Napoli;ASL Napoli 1 Centro
+PAZ00374;M;1969-03-17;Sanza;ASL Salerno
+PAZ00375;F;1974-03-15;Pozzuoli;ASL Napoli 2 Nord
+PAZ00376;M;1975-04-22;Napoli;ASL Napoli 1 Centro
+PAZ00377;M;1975-07-12;Napoli;ASL Napoli 1 Centro
+PAZ00378;M;1975-08-14;Battipaglia;ASL Salerno
+PAZ00379;F;1944-04-24;Ponte;ASL Benevento
+PAZ00380;M;1984-09-22;Tramonti;ASL Salerno
+PAZ00381;M;2015-07-28;Scafati;ASL Salerno
+PAZ00382;M;1982-04-06;Caivano;ASL Napoli 2 Nord
+PAZ00383;F;1957-12-06;Casoria;ASL Napoli 2 Nord
+PAZ00384;F;1978-02-08;Avellino;ASL Avellino
+PAZ00385;M;1966-08-02;Massa di Somma;ASL Napoli 3 Sud
+PAZ00386;M;1971-03-25;Foglianise;ASL Benevento
+PAZ00387;F;1969-01-19;Montesarchio;ASL Benevento
+PAZ00388;F;2004-03-16;Pozzuoli;ASL Napoli 2 Nord
+PAZ00389;F;1973-07-27;Napoli;ASL Napoli 1 Centro
+PAZ00390;F;1947-06-13;Piano di Sorrento;ASL Napoli 3 Sud
+PAZ00391;M;1949-01-25;Napoli;ASL Napoli 1 Centro
+PAZ00392;M;12/11/1953;Torre Annunziata;ASL Napoli 3 Sud
+PAZ00393;M;1974-02-11;Massa Lubrense;ASL Napoli 3 Sud
+PAZ00394;F;1975-09-29;Poggiomarino;ASL Napoli 3 Sud
+PAZ00395;F;1943-12-28;Cava de' Tirreni;ASL Salerno
+PAZ00396;M;1963-11-11;Napoli;ASL Napoli 1 Centro
+PAZ00397;M;1992-07-26;Napoli;ASL Napoli 1 Centro
+PAZ00398;M;1954-01-14;Marcianise;ASL Caserta
+PAZ00399;M;1951-03-13;Eboli;ASL Salerno
+PAZ00400;M;1965-04-22;Napoli;ASL Napoli 1 Centro
+PAZ00401;F;1957-09-14;Ogliastro Cilento;ASL Salerno
+PAZ00402;F;2002-11-23;Napoli;ASL Napoli 1 Centro
+PAZ00403;F;1962-03-23;San Nicola Manfredi;ASL Benevento
+PAZ00404;M;2005-04-18;Eboli;ASL Salerno
+PAZ00405;M;1965-02-11;Napoli;ASL Napoli 1 Centro
+PAZ00406;F;1959-03-08;Napoli;ASL Napoli 1 Centro
+PAZ00407;M;1971-03-03;Napoli;ASL Napoli 1 Centro
+PAZ00408;F;14/06/1976;Omignano;ASL Salerno
+PAZ00409;M;1982-01-19;Montesano sulla Marcellana;ASL Salerno
+PAZ00410;M;1969-07-10;Teora;ASL Avellino
+PAZ00411;F;12/07/1993;Napoli;ASL Napoli 1 Centro
+PAZ00412;F;1977-03-22;Torre Annunziata;ASL Napoli 3 Sud
+PAZ00413;F;1962-12-16;Salerno;ASL Salerno
+PAZ00414;F;1957-05-13;Mercogliano;ASL Avellino
+PAZ00415;M;1997-07-21;Cicciano;ASL Napoli 3 Sud
+PAZ00416;M;2008-08-03;Napoli;ASL Napoli 1 Centro
+PAZ00417;F;1947-06-12;Napoli;ASL Napoli 1 Centro
+PAZ00418;M;1986-04-10;Napoli;ASL Napoli 1 Centro
+PAZ00419;M;1998-10-31;Sorrento;ASL Napoli 3 Sud
+PAZ00420;F;1979-06-17;Napoli;ASL Napoli 1 Centro
+PAZ00421;M;1956-05-12;Pozzuoli;ASL Napoli 2 Nord
+PAZ00422;F;1961-09-14;Volla;ASL Napoli 3 Sud
+PAZ00423;M;1969-06-11;Bellona;ASL Caserta
+PAZ00424;M;1963-11-23;Sant'Antimo;ASL Napoli 2 Nord
+PAZ00425;F;1978-07-29;Napoli;ASL Napoli 1 Centro
+PAZ00426;F;22/12/1956;Torre Annunziata;ASL Napoli 3 Sud
+PAZ00427;M;1947-12-27;Caivano;ASL Napoli 2 Nord
+PAZ00428;M;1969-11-20;Nocera Inferiore;ASL Salerno
+PAZ00429;F;1982-03-29;Trecase;ASL Napoli 3 Sud
+PAZ00430;F;29/05/1947;Napoli;ASL Napoli 1 Centro
+PAZ00431;M;1979-10-07;Capaccio Paestum;ASL Salerno
+PAZ00432;M;25/06/2012;Amalfi;ASL Salerno
+PAZ00433;F;1958-11-04;Baronissi;ASL Salerno
+PAZ00434;M;2000-07-21;Albanella;ASL Salerno
+PAZ00435;F;1975-06-09;Sant'Anastasia;ASL Napoli 3 Sud
+PAZ00436;M;2024-07-30;Napoli;ASL Napoli 1 Centro
+PAZ00437;M;2010-01-16;Napoli;ASL Napoli 1 Centro
+PAZ00438;F;1963-05-17;Caivano;ASL Napoli 2 Nord
+PAZ00439;F;1960-12-17;Napoli;ASL Napoli 1 Centro
+PAZ00440;F;1984-02-15;San Giorgio a Cremano;ASL Napoli 3 Sud
+PAZ00441;M;1942-05-16;Nola;ASL Napoli 3 Sud
+PAZ00442;M;1961-06-22;Napoli;ASL Napoli 1 Centro
+PAZ00443;F;1986-12-30;Marcianise;ASL Caserta
+PAZ00444;M;1963-12-07;Montefalcione;ASL Avellino
+PAZ00445;M;1961-04-03;Amorosi;ASL Benevento
+PAZ00446;M;1978-08-11;Mugnano di Napoli;ASL Napoli 2 Nord
+PAZ00447;M;2016-12-31;Pimonte;ASL Napoli 3 Sud
+PAZ00448;M;2003-01-11;Sant'Anastasia;ASL Napoli 3 Sud
+PAZ00449;M;1965-05-10;Mercogliano;ASL Avellino
+PAZ00450;F;1992-12-04;Napoli;ASL Napoli 1 Centro
+PAZ00451;M;1986-02-04;Visciano;ASL Napoli 3 Sud
+PAZ00452;M;1960-07-26;Portici;ASL Napoli 3 Sud
+PAZ00453;M;1976-04-22;Sorrento;ASL Napoli 3 Sud
+PAZ00454;F;1957-01-05;Palma Campania;ASL Napoli 3 Sud
+PAZ00455;F;1965-03-09;Mugnano di Napoli;ASL Napoli 2 Nord
+PAZ00456;F;24/08/1966;Benevento;ASL Benevento
+PAZ00457;M;1972-09-21;Qualiano;ASL Napoli 2 Nord
+PAZ00458;M;17/11/1973;Roccadaspide;ASL Salerno
+PAZ00459;M;2020-07-09;Capaccio Paestum;ASL Salerno
+PAZ00460;M;1979-04-02;Vietri sul Mare;ASL Salerno
+PAZ00461;M;1975-03-02;Montemiletto;ASL Avellino
+PAZ00462;F;1960-05-23;Cardito;ASL Napoli 2 Nord
+PAZ00463;F;2001-03-05;Capaccio Paestum;ASL Salerno
+PAZ00464;M;1998-03-30;Gragnano;ASL Napoli 3 Sud
+PAZ00465;F;1966-10-20;Sant'Agnello;ASL Napoli 3 Sud
+PAZ00466;M;2005-05-18;Monte di Procida;ASL Napoli 2 Nord
+PAZ00467;M;29/10/1957;Sant'Anastasia;ASL Napoli 3 Sud
+PAZ00468;F;1944-07-04;Sorrento;ASL Napoli 3 Sud
+PAZ00469;F;1998-06-22;Liveri;ASL Napoli 3 Sud
+PAZ00470;M;1945-12-13;Caivano;ASL Napoli 2 Nord
+PAZ00471;F;1962-10-24;Somma Vesuviana;ASL Napoli 3 Sud
+PAZ00472;F;1951-11-12;Pellezzano;ASL Salerno
+PAZ00473;M;1992-07-15;Napoli;ASL Napoli 1 Centro
+PAZ00474;M;1953-07-14;Villaricca;ASL Napoli 2 Nord
+PAZ00475;M;10/02/1954;Castel San Giorgio;ASL Salerno
+PAZ00476;F;26/10/1956;Sala Consilina;ASL Salerno
+PAZ00477;F;1987-08-20;Napoli;ASL Napoli 1 Centro
+PAZ00478;F;1962-10-25;Teggiano;ASL Salerno
+PAZ00479;F;1982-07-18;Afragola;ASL Napoli 2 Nord
+PAZ00480;M;1968-03-06;Pozzuoli;ASL Napoli 2 Nord
+PAZ00481;M;1963-04-21;Napoli;ASL Napoli 1 Centro
+PAZ00482;M;1999-02-23;Frattaminore;ASL Napoli 2 Nord
+PAZ00483;M;1991-12-18;Ariano Irpino;ASL Avellino
+PAZ00484;F;1971-12-20;Napoli;ASL Napoli 1 Centro
+PAZ00485;M;1990-03-20;Napoli;ASL Napoli 1 Centro
+PAZ00486;F;1967-02-11;Mondragone;ASL Caserta
+PAZ00487;M;1973-09-29;Circello;ASL Benevento
+PAZ00488;F;1953-03-17;Quarto;ASL Napoli 2 Nord
+PAZ00489;F;1954-12-05;Napoli;ASL Napoli 1 Centro
+PAZ00490;F;1972-12-30;Calvizzano;ASL Napoli 2 Nord
+PAZ00491;M;2007-01-31;Sant'Antonio Abate;ASL Napoli 3 Sud
+PAZ00492;F;1973-11-16;Piedimonte Matese;ASL Caserta
+PAZ00493;M;2019-11-17;Pagani;ASL Salerno
+PAZ00494;M;13/01/1959;Volla;ASL Napoli 3 Sud
+PAZ00495;M;1973-02-26;Arzano;ASL Napoli 2 Nord
+PAZ00496;M;2008-06-24;Massa Lubrense;ASL Napoli 3 Sud
+PAZ00497;F;1942-11-01;Torraca;ASL Salerno
+PAZ00498;F;18/05/1992;Arzano;ASL Napoli 2 Nord
+PAZ00499;M;1948-07-18;Positano;ASL Salerno
+PAZ00500;M;1982-06-14;Napoli;ASL Napoli 1 Centro
+PAZ00501;M;05/06/1983;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ00502;M;1968-04-12;Qualiano;ASL Napoli 2 Nord
+PAZ00503;F;2005-09-18;Napoli;ASL Napoli 1 Centro
+PAZ00504;M;2006-03-27;Afragola;ASL Napoli 2 Nord
+PAZ00505;F;1981-02-25;Volla;ASL Napoli 3 Sud
+PAZ00506;F;04/01/1995;Castel Volturno;ASL Caserta
+PAZ00507;F;1953-08-08;Napoli;ASL Napoli 1 Centro
+PAZ00508;M;1972-05-22;Benevento;ASL Benevento
+PAZ00509;M;1990-06-10;Nocera Inferiore;ASL Salerno
+PAZ00510;M;02/02/1959;Paternopoli;ASL Avellino
+PAZ00511;F;1957-05-07;Montefredane;ASL Avellino
+PAZ00512;M;1990-02-23;Napoli;ASL Napoli 1 Centro
+PAZ00513;M;1971-10-17;Castello di Cisterna;ASL Napoli 3 Sud
+PAZ00514;F;1987-03-14;Napoli;ASL Napoli 1 Centro
+PAZ00515;F;1981-08-13;Napoli;ASL Napoli 1 Centro
+PAZ00516;M;1981-05-05;Santa Maria a Vico;ASL Caserta
+PAZ00517;F;1947-11-03;Montemiletto;ASL Avellino
+PAZ00518;M;07/06/1981;Ricigliano;ASL Salerno
+PAZ00519;F;1942-12-21;Caserta;ASL Caserta
+PAZ00520;F;1994-10-31;Torre del Greco;ASL Napoli 3 Sud
+PAZ00521;F;1969-05-31;Napoli;ASL Napoli 1 Centro
+PAZ00522;M;1992-05-12;Casalnuovo di Napoli;ASL Napoli 2 Nord
+PAZ00523;F;1974-10-06;Sant'Antimo;ASL Napoli 2 Nord
+PAZ00524;M;2011-12-21;Napoli;ASL Napoli 1 Centro
+PAZ00525;F;1945-05-18;Portici;ASL Napoli 3 Sud
+PAZ00526;F;1942-10-17;Somma Vesuviana;ASL Napoli 3 Sud
+PAZ00527;F;1952-06-20;Agropoli;ASL Salerno
+PAZ00528;F;1974-05-06;Sant'Arpino;ASL Caserta
+PAZ00529;F;1986-10-12;Napoli;ASL Napoli 1 Centro
+PAZ00530;F;1996-08-27;Napoli;ASL Napoli 1 Centro
+PAZ00531;M;1963-11-20;Massa Lubrense;ASL Napoli 3 Sud
+PAZ00532;M;1948-07-22;Sarno;ASL Salerno
+PAZ00533;M;1994-07-29;Cicciano;ASL Napoli 3 Sud
+PAZ00534;M;1942-12-27;Capodrise;ASL Caserta
+PAZ00535;F;1969-03-24;Caselle in Pittari;ASL Salerno
+PAZ00536;M;1956-04-30;Napoli;ASL Napoli 1 Centro
+PAZ00537;M;1976-04-09;Pompei;ASL Napoli 3 Sud
+PAZ00538;M;1988-01-27;Napoli;ASL Napoli 1 Centro
+PAZ00539;M;1989-06-11;Pozzuoli;ASL Napoli 2 Nord
+PAZ00540;M;1948-02-27;Napoli;ASL Napoli 1 Centro
+PAZ00541;M;1984-06-25;Nocera Inferiore;ASL Salerno
+PAZ00542;F;1993-04-23;Battipaglia;ASL Salerno
+PAZ00543;F;21/08/1955;Bacoli;ASL Napoli 2 Nord
+PAZ00544;M;1954-01-14;Sessa Aurunca;ASL Caserta
+PAZ00545;M;1971-08-15;Calitri;ASL Avellino
+PAZ00546;M;1958-03-16;Pozzuoli;ASL Napoli 2 Nord
+PAZ00547;M;1959-07-09;San Giuseppe Vesuviano;ASL Napoli 3 Sud
+PAZ00548;M;1998-03-19;Napoli;ASL Napoli 1 Centro
+PAZ00549;F;1944-05-18;Mirabella Eclano;ASL Avellino
+PAZ00550;M;1987-10-04;Cava de' Tirreni;ASL Salerno
+PAZ00551;F;1953-06-18;Arzano;ASL Napoli 2 Nord
+PAZ00552;F;1957-05-30;Montesarchio;ASL Benevento
+PAZ00553;M;1956-05-02;Nola;ASL Napoli 3 Sud
+PAZ00554;F;1981-03-14;Frattaminore;ASL Napoli 2 Nord
+PAZ00555;F;1961-08-22;Napoli;ASL Napoli 1 Centro
+PAZ00556;F;2004-11-19;Napoli;ASL Napoli 1 Centro
+PAZ00557;F;1970-12-23;Nocera Inferiore;ASL Salerno
+PAZ00558;F;1981-09-25;San Gennaro Vesuviano;ASL Napoli 3 Sud
+PAZ00559;M;1999-06-22;Grumo Nevano;ASL Napoli 2 Nord
+PAZ00560;F;1948-05-14;Casavatore;ASL Napoli 2 Nord
+PAZ00561;M;2012-08-01;Acerra;ASL Napoli 2 Nord
+PAZ00562;M;1960-01-16;Napoli;ASL Napoli 1 Centro
+PAZ00563;F;1984-12-07;Forio;ASL Napoli 2 Nord
+PAZ00564;F;1989-11-22;Pietradefusi;ASL Avellino
+PAZ00565;F;1954-07-29;Napoli;ASL Napoli 1 Centro
+PAZ00566;F;1977-06-17;Forio;ASL Napoli 2 Nord
+PAZ00567;M;1948-07-17;Maddaloni;ASL Caserta
+PAZ00568;F;1963-08-20;Bisaccia;ASL Avellino
+PAZ00569;F;1998-08-25;Nocera Inferiore;ASL Salerno
+PAZ00570;F;1988-01-30;Boscotrecase;ASL Napoli 3 Sud
+PAZ00571;F;2023-01-27;Pagani;ASL Salerno
+PAZ00572;M;1974-01-29;Roccadaspide;ASL Salerno
+PAZ00573;M;1999-07-24;Brusciano;ASL Napoli 3 Sud
+PAZ00574;M;20/02/2017;Agerola;ASL Napoli 3 Sud
+PAZ00575;M;1980-11-22;Grumo Nevano;ASL Napoli 2 Nord
+PAZ00576;F;1959-04-03;Trecase;ASL Napoli 3 Sud
+PAZ00577;F;1955-04-08;Montecorvino Rovella;ASL Salerno
+PAZ00578;M;1971-04-06;Battipaglia;ASL Salerno
+PAZ00579;M;1982-08-08;Napoli;ASL Napoli 1 Centro
+PAZ00580;F;18/05/1972;Amalfi;ASL Salerno
+PAZ00581;M;1972-09-10;Ercolano;ASL Napoli 3 Sud
+PAZ00582;F;1957-07-24;Sant'Antimo;ASL Napoli 2 Nord
+PAZ00583;F;1976-09-18;Somma Vesuviana;ASL Napoli 3 Sud
+PAZ00584;F;30/07/1955;Scafati;ASL Salerno
+PAZ00585;M;1982-11-12;Camposano;ASL Napoli 3 Sud
+PAZ00586;F;1953-07-23;Sant'Arsenio;ASL Salerno
+PAZ00587;F;1963-02-27;Napoli;ASL Napoli 1 Centro
+PAZ00588;M;1964-09-01;Sant'Antimo;ASL Napoli 2 Nord
+PAZ00589;M;1949-11-17;Napoli;ASL Napoli 1 Centro
+PAZ00590;F;1942-03-03;Pozzuoli;ASL Napoli 2 Nord
+PAZ00591;M;1972-08-07;Campagna;ASL Salerno
+PAZ00592;M;1960-05-05;Teverola;ASL Caserta
+PAZ00593;F;1980-10-02;Casandrino;ASL Napoli 2 Nord
+PAZ00594;M;1963-11-01;Napoli;ASL Napoli 1 Centro
+PAZ00595;F;1975-08-10;San Giuseppe Vesuviano;ASL Napoli 3 Sud
+PAZ00596;M;1979-12-02;Marigliano;ASL Napoli 3 Sud
+PAZ00597;F;1975-06-04;Pompei;ASL Napoli 3 Sud
+PAZ00598;M;1950-06-20;Ischia;ASL Napoli 2 Nord
+PAZ00599;M;2004-12-03;Napoli;ASL Napoli 1 Centro
+PAZ00600;M;1971-08-20;Marcianise;ASL Caserta
+PAZ00601;F;1956-02-29;Napoli;ASL Napoli 1 Centro
+PAZ00602;F;1972-08-16;Castel San Giorgio;ASL Salerno
+PAZ00603;M;1990-05-27;Napoli;ASL Napoli 1 Centro
+PAZ00604;M;1987-01-27;Napoli;ASL Napoli 1 Centro
+PAZ00605;F;1958-05-25;Altavilla Irpina;ASL Avellino
+PAZ00606;M;1968-10-24;Ischia;ASL Napoli 2 Nord
+PAZ00607;F;1964-04-25;Casapulla;ASL Caserta
+PAZ00608;F;1982-06-03;Caserta;ASL Caserta
+PAZ00609;F;1971-08-20;Napoli;ASL Napoli 1 Centro
+PAZ00610;M;1970-03-12;Benevento;ASL Benevento
+PAZ00611;F;1968-08-15;Poggiomarino;ASL Napoli 3 Sud
+PAZ00612;F;1992-08-01;Casagiove;ASL Caserta
+PAZ00613;M;1961-08-01;Napoli;ASL Napoli 1 Centro
+PAZ00614;M;09/09/1979;Fisciano;ASL Salerno
+PAZ00615;M;1962-07-30;Acerra;ASL Napoli 2 Nord
+PAZ00616;F;1977-05-03;Napoli;ASL Napoli 1 Centro
+PAZ00617;F;1977-11-16;Napoli;ASL Napoli 1 Centro
+PAZ00618;F;31/08/2001;Casalnuovo di Napoli;ASL Napoli 2 Nord
+PAZ00619;F;1969-10-13;San Martino Valle Caudina;ASL Avellino
+PAZ00620;M;1954-06-19;Castelnuovo di Conza;ASL Salerno
+PAZ00621;F;1951-01-30;Castelcivita;ASL Salerno
+PAZ00622;M;1971-04-22;Casoria;ASL Napoli 2 Nord
+PAZ00623;M;1968-05-19;Recale;ASL Caserta
+PAZ00624;F;1954-09-19;Torre del Greco;ASL Napoli 3 Sud
+PAZ00625;M;1974-05-08;Castellammare di Stabia;ASL Napoli 3 Sud
+PAZ00626;F;1959-05-12;Napoli;ASL Napoli 1 Centro
+PAZ00627;F;1954-06-11;Benevento;ASL Benevento
+PAZ00628;F;1972-11-17;Vico Equense;ASL Napoli 3 Sud
+PAZ00629;F;1959-09-09;Napoli;ASL Napoli 1 Centro
+PAZ00630;F;1964-12-09;Piano di Sorrento;ASL Napoli 3 Sud
+PAZ00631;F;1960-02-16;Villa di Briano;ASL Caserta
+PAZ00632;M;1947-04-08;Napoli;ASL Napoli 1 Centro
+PAZ00633;M;1962-11-08;Venticano;ASL Avellino
+PAZ00634;F;1965-02-04;Montecorvino Rovella;ASL Salerno
+PAZ00635;M;2019-08-24;Torre Annunziata;ASL Napoli 3 Sud
+PAZ00636;M;1959-03-19;Visciano;ASL Napoli 3 Sud
+PAZ00637;F;1955-05-20;Salerno;ASL Salerno
+PAZ00638;M;1963-10-19;Napoli;ASL Napoli 1 Centro
+PAZ00639;F;2003-11-30;Napoli;ASL Napoli 1 Centro
+PAZ00640;M;1964-09-02;Rotondi;ASL Avellino
+PAZ00641;M;16/10/1952;Rotondi;ASL Avellino
+PAZ00642;M;1992-05-15;Vico Equense;ASL Napoli 3 Sud
+PAZ00643;F;1986-07-22;Sarno;ASL Salerno
+PAZ00644;M;1947-12-22;Napoli;ASL Napoli 1 Centro
+PAZ00645;F;1966-05-29;Battipaglia;ASL Salerno
+PAZ00646;M;1982-08-21;Acerra;ASL Napoli 2 Nord
+PAZ00647;M;1968-10-05;Pozzuoli;ASL Napoli 2 Nord
+PAZ00648;M;1951-07-08;Casal di Principe;ASL Caserta
+PAZ00649;M;1977-07-25;Boscoreale;ASL Napoli 3 Sud
+PAZ00650;M;1968-03-17;Liveri;ASL Napoli 3 Sud
+PAZ00651;M;1955-10-03;Napoli;ASL Napoli 1 Centro
+PAZ00652;M;1953-10-13;Napoli;ASL Napoli 1 Centro
+PAZ00653;M;1960-11-17;Castellammare di Stabia;ASL Napoli 3 Sud
+PAZ00654;M;1958-04-13;San Giorgio a Cremano;ASL Napoli 3 Sud
+PAZ00655;M;1991-04-25;Volla;ASL Napoli 3 Sud
+PAZ00656;M;1955-03-10;Forio;ASL Napoli 2 Nord
+PAZ00657;F;1950-10-21;Ariano Irpino;ASL Avellino
+PAZ00658;F;1996-05-23;Napoli;ASL Napoli 1 Centro
+PAZ00659;M;1961-07-25;Napoli;ASL Napoli 1 Centro
+PAZ00660;M;1969-08-20;Palma Campania;ASL Napoli 3 Sud
+PAZ00661;M;2001-09-12;Napoli;ASL Napoli 1 Centro
+PAZ00662;F;1968-04-05;Napoli;ASL Napoli 1 Centro
+PAZ00663;M;2014-02-27;Arzano;ASL Napoli 2 Nord
+PAZ00664;M;2022-12-17;Tortorella;ASL Salerno
+PAZ00665;F;1980-06-14;San Giorgio a Cremano;ASL Napoli 3 Sud
+PAZ00666;M;1972-12-31;Villa di Briano;ASL Caserta
+PAZ00667;M;1964-12-11;Pompei;ASL Napoli 3 Sud
+PAZ00668;M;2013-04-19;Napoli;ASL Napoli 1 Centro
+PAZ00669;F;1942-03-16;Bacoli;ASL Napoli 2 Nord
+PAZ00670;M;2024-05-18;San Giorgio a Cremano;ASL Napoli 3 Sud
+PAZ00671;F;29/09/1965;Napoli;ASL Napoli 1 Centro
+PAZ00672;M;2023-07-14;Sant'Angelo d'Alife;ASL Caserta
+PAZ00673;M;1963-09-07;Bonea;ASL Benevento
+PAZ00674;M;1968-01-30;Napoli;ASL Napoli 1 Centro
+PAZ00675;F;1997-03-08;Bacoli;ASL Napoli 2 Nord
+PAZ00676;F;1992-02-24;Mugnano di Napoli;ASL Napoli 2 Nord
+PAZ00677;F;1980-04-17;Torre del Greco;ASL Napoli 3 Sud
+PAZ00678;M;1998-10-21;Napoli;ASL Napoli 1 Centro
+PAZ00679;M;1946-04-24;Salerno;ASL Salerno
+PAZ00680;M;2021-01-13;Acerra;ASL Napoli 2 Nord
+PAZ00681;M;1991-01-17;Torre del Greco;ASL Napoli 3 Sud
+PAZ00682;F;1992-08-21;Portici;ASL Napoli 3 Sud
+PAZ00683;F;1976-03-21;Napoli;ASL Napoli 1 Centro
+PAZ00684;F;1950-03-25;Mercogliano;ASL Avellino
+PAZ00685;F;1983-01-20;Castelnuovo Cilento;ASL Salerno
+PAZ00686;M;1966-06-14;Bracigliano;ASL Salerno
+PAZ00687;M;25/06/2020;Afragola;ASL Napoli 2 Nord
+PAZ00688;F;1980-05-28;Casapesenna;ASL Caserta
+PAZ00689;M;1996-06-12;Scafati;ASL Salerno
+PAZ00690;M;1978-12-12;Torre del Greco;ASL Napoli 3 Sud
+PAZ00691;M;1998-09-09;Marigliano;ASL Napoli 3 Sud
+PAZ00692;M;1971-01-20;Brusciano;ASL Napoli 3 Sud
+PAZ00693;F;1958-09-23;Mercogliano;ASL Avellino
+PAZ00694;F;1978-12-11;Cava de' Tirreni;ASL Salerno
+PAZ00695;F;1997-11-14;Palma Campania;ASL Napoli 3 Sud
+PAZ00696;F;1952-11-18;Pomigliano d'Arco;ASL Napoli 3 Sud
+PAZ00697;M;1953-02-06;Dragoni;ASL Caserta
+PAZ00698;F;1958-12-02;Lusciano;ASL Caserta
+PAZ00699;F;1983-08-02;Casavatore;ASL Napoli 2 Nord
+PAZ00700;F;1990-11-20;Napoli;ASL Napoli 1 Centro
+PAZ00701;M;1948-02-16;Avella;ASL Avellino
+PAZ00702;M;07/03/1963;Napoli;ASL Napoli 1 Centro
+PAZ00703;F;1982-05-15;Sant'Anastasia;ASL Napoli 3 Sud
+PAZ00704;M;1957-11-10;Napoli;ASL Napoli 1 Centro
+PAZ00705;F;2008-09-05;Pagani;ASL Salerno
+PAZ00706;M;1960-02-29;Arzano;ASL Napoli 2 Nord
+PAZ00707;M;2016-01-08;San Gregorio Magno;ASL Salerno
+PAZ00708;M;1973-12-02;Cava de' Tirreni;ASL Salerno
+PAZ00709;M;1946-01-20;Napoli;ASL Napoli 1 Centro
+PAZ00710;M;1958-02-03;Saviano;ASL Napoli 3 Sud
+PAZ00711;M;1957-10-21;Massa di Somma;ASL Napoli 3 Sud
+PAZ00712;M;1976-04-16;Benevento;ASL Benevento
+PAZ00713;F;1987-01-18;Salerno;ASL Salerno
+PAZ00714;M;1953-07-11;Ercolano;ASL Napoli 3 Sud
+PAZ00715;M;1961-09-14;Piano di Sorrento;ASL Napoli 3 Sud
+PAZ00716;M;1986-04-24;Melito di Napoli;ASL Napoli 2 Nord
+PAZ00717;M;1976-07-24;Torre Annunziata;ASL Napoli 3 Sud
+PAZ00718;F;1967-01-25;Monte di Procida;ASL Napoli 2 Nord
+PAZ00719;F;1978-12-22;Foglianise;ASL Benevento
+PAZ00720;M;1989-08-07;Mercato San Severino;ASL Salerno
+PAZ00721;M;1980-12-01;Napoli;ASL Napoli 1 Centro
+PAZ00722;F;1987-06-10;Napoli;ASL Napoli 1 Centro
+PAZ00723;M;1983-03-05;Teggiano;ASL Salerno
+PAZ00724;F;1968-08-21;Pignataro Maggiore;ASL Caserta
+PAZ00725;F;2007-03-05;Ruviano;ASL Caserta
+PAZ00726;F;1951-10-27;Bacoli;ASL Napoli 2 Nord
+PAZ00727;F;1997-02-15;Napoli;ASL Napoli 1 Centro
+PAZ00728;F;07/11/1968;Napoli;ASL Napoli 1 Centro
+PAZ00729;M;28/03/2005;Castellammare di Stabia;ASL Napoli 3 Sud
+PAZ00730;M;2017-02-02;Frattaminore;ASL Napoli 2 Nord
+PAZ00731;F;17/11/1952;Nocera Inferiore;ASL Salerno
+PAZ00732;M;2008-08-23;Vallo della Lucania;ASL Salerno
+PAZ00733;F;1979-07-19;Casoria;ASL Napoli 2 Nord
+PAZ00734;M;1985-05-03;Mondragone;ASL Caserta
+PAZ00735;M;1988-01-10;Mugnano del Cardinale;ASL Avellino
+PAZ00736;F;1988-08-09;Napoli;ASL Napoli 1 Centro
+PAZ00737;F;31/08/1989;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ00738;M;1990-03-06;Napoli;ASL Napoli 1 Centro
+PAZ00739;M;1990-02-24;Arzano;ASL Napoli 2 Nord
+PAZ00740;F;1994-02-16;Napoli;ASL Napoli 1 Centro
+PAZ00741;F;1971-05-22;Salerno;ASL Salerno
+PAZ00742;M;2007-02-22;Napoli;ASL Napoli 1 Centro
+PAZ00743;M;1946-04-20;Napoli;ASL Napoli 1 Centro
+PAZ00744;F;2003-06-11;Alvignano;ASL Caserta
+PAZ00745;M;1954-09-17;Tufo;ASL Avellino
+PAZ00746;M;1993-12-04;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ00747;F;1988-10-04;Sant'Anastasia;ASL Napoli 3 Sud
+PAZ00748;M;1979-11-22;Acerra;ASL Napoli 2 Nord
+PAZ00749;M;1968-06-14;Pozzuoli;ASL Napoli 2 Nord
+PAZ00750;F;1979-10-28;Pomigliano d'Arco;ASL Napoli 3 Sud
+PAZ00751;M;1969-03-04;Maddaloni;ASL Caserta
+PAZ00752;M;03/04/1977;Pisciotta;ASL Salerno
+PAZ00753;F;1982-01-18;Portici;ASL Napoli 3 Sud
+PAZ00754;F;1990-02-27;Salerno;ASL Salerno
+PAZ00755;M;1961-08-31;Marano di Napoli;ASL Napoli 2 Nord
+PAZ00756;F;1946-10-15;Castel Volturno;ASL Caserta
+PAZ00757;M;1954-04-20;Scisciano;ASL Napoli 3 Sud
+PAZ00758;F;1987-06-28;Casoria;ASL Napoli 2 Nord
+PAZ00759;F;2003-09-21;Napoli;ASL Napoli 1 Centro
+PAZ00760;M;28/10/1967;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ00761;M;1983-04-13;Morcone;ASL Benevento
+PAZ00762;M;1975-01-12;Salerno;ASL Salerno
+PAZ00763;M;1981-08-25;Chiusano di San Domenico;ASL Avellino
+PAZ00764;F;1961-03-13;Ariano Irpino;ASL Avellino
+PAZ00765;M;1976-09-12;Melizzano;ASL Benevento
+PAZ00766;M;2006-09-17;Ottaviano;ASL Napoli 3 Sud
+PAZ00767;F;1986-01-28;Roccabascerana;ASL Avellino
+PAZ00768;M;25/08/1959;Marigliano;ASL Napoli 3 Sud
+PAZ00769;F;1958-12-29;Succivo;ASL Caserta
+PAZ00770;M;1982-06-21;Napoli;ASL Napoli 1 Centro
+PAZ00771;M;12/07/1982;San Lorenzo Maggiore;ASL Benevento
+PAZ00772;M;1973-07-03;Napoli;ASL Napoli 1 Centro
+PAZ00773;F;1961-04-08;Santa Maria la Carità;ASL Napoli 3 Sud
+PAZ00774;F;1984-12-26;Napoli;ASL Napoli 1 Centro
+PAZ00775;F;1978-01-02;Curti;ASL Caserta
+PAZ00776;F;1996-11-29;Casoria;ASL Napoli 2 Nord
+PAZ00777;M;1977-05-24;Saviano;ASL Napoli 3 Sud
+PAZ00778;M;1956-10-04;Napoli;ASL Napoli 1 Centro
+PAZ00779;M;1957-04-28;Aversa;ASL Caserta
+PAZ00780;M;1985-06-09;Afragola;ASL Napoli 2 Nord
+PAZ00781;M;1963-03-01;Circello;ASL Benevento
+PAZ00782;F;1983-02-02;Solopaca;ASL Benevento
+PAZ00783;F;1965-08-28;Mugnano di Napoli;ASL Napoli 2 Nord
+PAZ00784;M;1981-04-07;Napoli;ASL Napoli 1 Centro
+PAZ00785;M;22/03/1972;Crispano;ASL Napoli 2 Nord
+PAZ00786;F;1968-04-14;Sant'Anastasia;ASL Napoli 3 Sud
+PAZ00787;M;1994-04-08;Napoli;ASL Napoli 1 Centro
+PAZ00788;M;1969-05-14;Frattamaggiore;ASL Napoli 2 Nord
+PAZ00789;F;1959-11-17;Bacoli;ASL Napoli 2 Nord
+PAZ00790;M;1983-12-03;Napoli;ASL Napoli 1 Centro
+PAZ00791;M;1978-10-27;Casoria;ASL Napoli 2 Nord
+PAZ00792;M;1973-03-23;Napoli;ASL Napoli 1 Centro
+PAZ00793;M;1996-02-27;Napoli;ASL Napoli 1 Centro
+PAZ00794;M;2017-07-03;Pellezzano;ASL Salerno
+PAZ00795;M;1946-06-19;Napoli;ASL Napoli 1 Centro
+PAZ00796;M;1962-10-06;Marigliano;ASL Napoli 3 Sud
+PAZ00797;M;2007-11-21;Napoli;ASL Napoli 1 Centro
+PAZ00798;F;1975-03-19;Scafati;ASL Salerno
+PAZ00799;F;1962-06-24;Apice;ASL Benevento
+PAZ00800;M;1959-02-16;Pagani;ASL Salerno
+PAZ00801;M;1958-04-24;Salerno;ASL Salerno
+PAZ00802;F;1999-06-11;Napoli;ASL Napoli 1 Centro
+PAZ00803;M;2020-05-12;Salerno;ASL Salerno
+PAZ00804;M;1953-05-29;Sorrento;ASL Napoli 3 Sud
+PAZ00805;M;1979-05-24;Avellino;ASL Avellino
+PAZ00806;F;2005-08-27;Frattamaggiore;ASL Napoli 2 Nord
+PAZ00807;F;1959-02-05;Casandrino;ASL Napoli 2 Nord
+PAZ00808;M;2010-12-18;Napoli;ASL Napoli 1 Centro
+PAZ00809;F;1949-05-16;Napoli;ASL Napoli 1 Centro
+PAZ00810;F;1980-06-24;Pozzuoli;ASL Napoli 2 Nord
+PAZ00811;F;1964-08-02;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ00812;F;1953-10-08;Avellino;ASL Avellino
+PAZ00813;F;1982-12-22;Ariano Irpino;ASL Avellino
+PAZ00814;M;1972-11-01;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ00815;F;1980-06-26;Napoli;ASL Napoli 1 Centro
+PAZ00816;M;1977-10-27;Torre del Greco;ASL Napoli 3 Sud
+PAZ00817;M;1993-01-14;Pomigliano d'Arco;ASL Napoli 3 Sud
+PAZ00818;M;1952-01-08;Torre del Greco;ASL Napoli 3 Sud
+PAZ00819;F;1953-01-03;Cimitile;ASL Napoli 3 Sud
+PAZ00820;M;2011-07-13;Padula;ASL Salerno
+PAZ00821;M;1976-06-02;Napoli;ASL Napoli 1 Centro
+PAZ00822;M;1975-02-02;San Cipriano d'Aversa;ASL Caserta
+PAZ00823;F;2006-08-04;Melizzano;ASL Benevento
+PAZ00824;M;1942-08-03;Ischia;ASL Napoli 2 Nord
+PAZ00825;M;18/11/1961;Procida;ASL Napoli 2 Nord
+PAZ00826;M;2021-05-21;Eboli;ASL Salerno
+PAZ00827;F;09/10/1954;Napoli;ASL Napoli 1 Centro
+PAZ00828;M;2022-01-03;Acerra;ASL Napoli 2 Nord
+PAZ00829;F;1978-09-08;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ00830;M;1964-04-05;Marcianise;ASL Caserta
+PAZ00831;M;1978-06-06;Caivano;ASL Napoli 2 Nord
+PAZ00832;F;1965-08-20;Melito di Napoli;ASL Napoli 2 Nord
+PAZ00833;F;23/07/2005;Cercola;ASL Napoli 3 Sud
+PAZ00834;F;1943-02-01;Sapri;ASL Salerno
+PAZ00835;F;1969-08-04;Pontecagnano Faiano;ASL Salerno
+PAZ00836;F;1968-04-13;Aiello del Sabato;ASL Avellino
+PAZ00837;F;1964-10-17;Napoli;ASL Napoli 1 Centro
+PAZ00838;M;1980-07-26;Boscoreale;ASL Napoli 3 Sud
+PAZ00839;M;1979-02-01;Portici;ASL Napoli 3 Sud
+PAZ00840;F;1983-12-30;Striano;ASL Napoli 3 Sud
+PAZ00841;M;1971-07-11;Pozzuoli;ASL Napoli 2 Nord
+PAZ00842;M;1959-10-01;Napoli;ASL Napoli 1 Centro
+PAZ00843;M;1964-09-29;Poggiomarino;ASL Napoli 3 Sud
+PAZ00844;M;1981-04-05;Monteforte Irpino;ASL Avellino
+PAZ00845;F;2008-08-27;San Nicola Manfredi;ASL Benevento
+PAZ00846;F;1976-03-03;Napoli;ASL Napoli 1 Centro
+PAZ00847;F;1983-07-20;Baronissi;ASL Salerno
+PAZ00848;F;1956-12-22;Taurasi;ASL Avellino
+PAZ00849;F;2006-12-19;Angri;ASL Salerno
+PAZ00850;F;1949-01-29;Saviano;ASL Napoli 3 Sud
+PAZ00851;M;1982-08-22;Napoli;ASL Napoli 1 Centro
+PAZ00852;F;1941-12-27;Pagani;ASL Salerno
+PAZ00853;F;1953-03-16;San Giuseppe Vesuviano;ASL Napoli 3 Sud
+PAZ00854;F;1959-05-03;Casoria;ASL Napoli 2 Nord
+PAZ00855;F;1959-03-02;Acerra;ASL Napoli 2 Nord
+PAZ00856;F;1945-10-28;Napoli;ASL Napoli 1 Centro
+PAZ00857;M;1982-06-11;Cava de' Tirreni;ASL Salerno
+PAZ00858;F;1948-11-04;Cardito;ASL Napoli 2 Nord
+PAZ00859;F;2019-03-04;Napoli;ASL Napoli 1 Centro
+PAZ00860;F;1964-08-28;Nocera Superiore;ASL Salerno
+PAZ00861;F;2021-09-04;Napoli;ASL Napoli 1 Centro
+PAZ00862;M;1964-05-15;Avellino;ASL Avellino
+PAZ00863;F;1947-09-27;Caserta;ASL Caserta
+PAZ00864;M;1978-06-30;Nola;ASL Napoli 3 Sud
+PAZ00865;F;1982-04-28;Casalnuovo di Napoli;ASL Napoli 2 Nord
+PAZ00866;M;2014-10-03;Battipaglia;ASL Salerno
+PAZ00867;F;1980-08-05;Avella;ASL Avellino
+PAZ00868;M;1968-07-12;Torre del Greco;ASL Napoli 3 Sud
+PAZ00869;M;1968-05-28;Napoli;ASL Napoli 1 Centro
+PAZ00870;M;1969-07-19;Sant'Antimo;ASL Napoli 2 Nord
+PAZ00871;F;1972-12-19;Nola;ASL Napoli 3 Sud
+PAZ00872;M;2016-01-10;Boscotrecase;ASL Napoli 3 Sud
+PAZ00873;M;19/03/1971;Casalnuovo di Napoli;ASL Napoli 2 Nord
+PAZ00874;M;1959-09-27;Villaricca;ASL Napoli 2 Nord
+PAZ00875;F;1975-06-27;Atripalda;ASL Avellino
+PAZ00876;F;1964-02-13;Monte San Giacomo;ASL Salerno
+PAZ00877;M;1959-12-24;Casoria;ASL Napoli 2 Nord
+PAZ00878;M;2000-01-07;Napoli;ASL Napoli 1 Centro
+PAZ00879;F;20/02/1956;Napoli;ASL Napoli 1 Centro
+PAZ00880;F;1993-08-06;Napoli;ASL Napoli 1 Centro
+PAZ00881;M;1956-05-07;Napoli;ASL Napoli 1 Centro
+PAZ00882;M;1943-02-24;Torre del Greco;ASL Napoli 3 Sud
+PAZ00883;F;1958-11-04;Alife;ASL Caserta
+PAZ00884;M;13/08/2013;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ00885;M;2020-09-22;Napoli;ASL Napoli 1 Centro
+PAZ00886;F;1958-07-28;Massa Lubrense;ASL Napoli 3 Sud
+PAZ00887;F;1972-08-05;Torraca;ASL Salerno
+PAZ00888;M;1963-08-03;Salerno;ASL Salerno
+PAZ00889;F;1964-10-06;Mugnano di Napoli;ASL Napoli 2 Nord
+PAZ00890;M;1957-08-27;Napoli;ASL Napoli 1 Centro
+PAZ00891;M;1960-01-28;Casalnuovo di Napoli;ASL Napoli 2 Nord
+PAZ00892;M;28/02/2015;Pozzuoli;ASL Napoli 2 Nord
+PAZ00893;M;28/09/1954;Pozzuoli;ASL Napoli 2 Nord
+PAZ00894;F;1958-11-28;Santa Maria Capua Vetere;ASL Caserta
+PAZ00895;F;1995-07-20;Frattamaggiore;ASL Napoli 2 Nord
+PAZ00896;F;1955-12-01;Casal di Principe;ASL Caserta
+PAZ00897;M;1971-06-16;Napoli;ASL Napoli 1 Centro
+PAZ00898;M;1970-08-05;Napoli;ASL Napoli 1 Centro
+PAZ00899;M;1944-09-14;Sarno;ASL Salerno
+PAZ00900;M;2016-02-24;Ercolano;ASL Napoli 3 Sud
+PAZ00901;F;2006-03-25;Napoli;ASL Napoli 1 Centro
+PAZ00902;F;1952-08-14;Napoli;ASL Napoli 1 Centro
+PAZ00903;F;1964-06-30;Grazzanise;ASL Caserta
+PAZ00904;M;1949-01-05;Castellabate;ASL Salerno
+PAZ00905;M;1988-11-23;Eboli;ASL Salerno
+PAZ00906;M;1987-01-31;Castellammare di Stabia;ASL Napoli 3 Sud
+PAZ00907;M;1963-03-01;San Sebastiano al Vesuvio;ASL Napoli 3 Sud
+PAZ00908;M;1999-08-03;Pompei;ASL Napoli 3 Sud
+PAZ00909;F;1998-03-15;Sant'Antimo;ASL Napoli 2 Nord
+PAZ00910;F;1969-02-26;Napoli;ASL Napoli 1 Centro
+PAZ00911;M;2001-07-30;Casal di Principe;ASL Caserta
+PAZ00912;F;1969-04-19;Casoria;ASL Napoli 2 Nord
+PAZ00913;M;1965-05-05;Aiello del Sabato;ASL Avellino
+PAZ00914;M;1969-01-28;Angri;ASL Salerno
+PAZ00915;M;15/03/1967;Napoli;ASL Napoli 1 Centro
+PAZ00916;M;1980-02-08;Salerno;ASL Salerno
+PAZ00917;M;1970-08-18;Mugnano di Napoli;ASL Napoli 2 Nord
+PAZ00918;M;1947-04-14;Napoli;ASL Napoli 1 Centro
+PAZ00919;M;21/02/1980;Piano di Sorrento;ASL Napoli 3 Sud
+PAZ00920;M;11/10/1958;Ercolano;ASL Napoli 3 Sud
+PAZ00921;M;1971-10-12;Sessa Aurunca;ASL Caserta
+PAZ00922;M;12/01/1946;Cava de' Tirreni;ASL Salerno
+PAZ00923;M;14/02/1942;Siano;ASL Salerno
+PAZ00924;F;1957-05-17;Corbara;ASL Salerno
+PAZ00925;M;2020-10-14;Bacoli;ASL Napoli 2 Nord
+PAZ00926;F;1955-02-19;Napoli;ASL Napoli 1 Centro
+PAZ00927;F;1969-12-18;Portico di Caserta;ASL Caserta
+PAZ00928;F;1980-03-02;Caivano;ASL Napoli 2 Nord
+PAZ00929;M;20/03/1959;Capua;ASL Caserta
+PAZ00930;M;1944-02-20;Quindici;ASL Avellino
+PAZ00931;M;1985-12-26;Sirignano;ASL Avellino
+PAZ00932;M;1943-03-21;Nocera Superiore;ASL Salerno
+PAZ00933;M;29/08/1970;Melito di Napoli;ASL Napoli 2 Nord
+PAZ00934;M;1947-06-16;Napoli;ASL Napoli 1 Centro
+PAZ00935;F;25/08/2015;Casalnuovo di Napoli;ASL Napoli 2 Nord
+PAZ00936;F;1977-06-03;Fisciano;ASL Salerno
+PAZ00937;M;1964-08-17;Volla;ASL Napoli 3 Sud
+PAZ00938;M;1953-12-03;Terzigno;ASL Napoli 3 Sud
+PAZ00939;F;2006-07-18;Succivo;ASL Caserta
+PAZ00940;M;1985-09-22;Avellino;ASL Avellino
+PAZ00941;F;1943-06-23;Calabritto;ASL Avellino
+PAZ00942;M;1974-08-16;Aversa;ASL Caserta
+PAZ00943;M;08/05/2006;Napoli;ASL Napoli 1 Centro
+PAZ00944;M;1958-08-14;Sant'Antimo;ASL Napoli 2 Nord
+PAZ00945;F;06/02/1975;Napoli;ASL Napoli 1 Centro
+PAZ00946;F;1958-02-05;Benevento;ASL Benevento
+PAZ00947;F;1944-08-03;Mirabella Eclano;ASL Avellino
+PAZ00948;M;1958-09-11;Napoli;ASL Napoli 1 Centro
+PAZ00949;F;1948-04-10;Arzano;ASL Napoli 2 Nord
+PAZ00950;M;1989-09-06;Qualiano;ASL Napoli 2 Nord
+PAZ00951;F;1951-04-19;Torre del Greco;ASL Napoli 3 Sud
+PAZ00952;F;22/11/1943;Napoli;ASL Napoli 1 Centro
+PAZ00953;M;1997-06-28;Torre del Greco;ASL Napoli 3 Sud
+PAZ00954;M;1967-11-02;Mirabella Eclano;ASL Avellino
+PAZ00955;F;1975-04-19;Pomigliano d'Arco;ASL Napoli 3 Sud
+PAZ00956;M;1954-06-17;Salerno;ASL Salerno
+PAZ00957;F;1969-03-14;Mugnano di Napoli;ASL Napoli 2 Nord
+PAZ00958;M;1964-09-18;Calvizzano;ASL Napoli 2 Nord
+PAZ00959;F;1955-05-22;Napoli;ASL Napoli 1 Centro
+PAZ00960;F;1998-11-05;Monte di Procida;ASL Napoli 2 Nord
+PAZ00961;M;1995-04-13;Sant'Antimo;ASL Napoli 2 Nord
+PAZ00962;F;1954-08-17;Massa Lubrense;ASL Napoli 3 Sud
+PAZ00963;F;1995-10-23;Roscigno;ASL Salerno
+PAZ00964;M;1966-02-21;San Martino Valle Caudina;ASL Avellino
+PAZ00965;F;1951-10-06;Mercato San Severino;ASL Salerno
+PAZ00966;M;19/03/1947;Napoli;ASL Napoli 1 Centro
+PAZ00967;F;1980-12-14;Casola di Napoli;ASL Napoli 3 Sud
+PAZ00968;M;1949-06-21;Bellizzi;ASL Salerno
+PAZ00969;M;18/12/1977;Ascea;ASL Salerno
+PAZ00970;F;1972-12-11;Cercola;ASL Napoli 3 Sud
+PAZ00971;F;1953-11-14;Foglianise;ASL Benevento
+PAZ00972;F;17/09/1953;Casalnuovo di Napoli;ASL Napoli 2 Nord
+PAZ00973;F;1969-06-03;Montesano sulla Marcellana;ASL Salerno
+PAZ00974;M;1979-09-08;Ariano Irpino;ASL Avellino
+PAZ00975;M;2001-07-15;Succivo;ASL Caserta
+PAZ00976;M;1987-12-06;Mariglianella;ASL Napoli 3 Sud
+PAZ00977;M;2013-07-11;Vietri sul Mare;ASL Salerno
+PAZ00978;F;1953-06-20;Avellino;ASL Avellino
+PAZ00979;M;1978-08-07;Napoli;ASL Napoli 1 Centro
+PAZ00980;F;1978-10-11;Pozzuoli;ASL Napoli 2 Nord
+PAZ00981;M;1959-12-25;Napoli;ASL Napoli 1 Centro
+PAZ00982;F;1948-11-20;Scafati;ASL Salerno
+PAZ00983;F;1949-10-21;Forio;ASL Napoli 2 Nord
+PAZ00984;F;1997-09-21;Casaluce;ASL Caserta
+PAZ00985;F;1959-09-22;Torre del Greco;ASL Napoli 3 Sud
+PAZ00986;F;2005-12-22;Salerno;ASL Salerno
+PAZ00987;F;1972-04-18;Sorrento;ASL Napoli 3 Sud
+PAZ00988;F;1982-01-10;Casoria;ASL Napoli 2 Nord
+PAZ00989;F;1970-06-12;Napoli;ASL Napoli 1 Centro
+PAZ00990;M;24/08/1953;Castel Volturno;ASL Caserta
+PAZ00991;F;1962-03-05;Salerno;ASL Salerno
+PAZ00992;F;16/08/1973;Calvizzano;ASL Napoli 2 Nord
+PAZ00993;M;1965-06-29;Napoli;ASL Napoli 1 Centro
+PAZ00994;F;20/10/1962;Napoli;ASL Napoli 1 Centro
+PAZ00995;M;1961-08-28;Salerno;ASL Salerno
+PAZ00996;F;1997-03-28;Napoli;ASL Napoli 1 Centro
+PAZ00997;F;1976-05-25;Torre del Greco;ASL Napoli 3 Sud
+PAZ00998;F;1979-07-06;Eboli;ASL Salerno
+PAZ00999;F;1977-11-17;Telese Terme;ASL Benevento
+PAZ01000;F;1979-01-18;Saviano;ASL Napoli 3 Sud
+PAZ01001;M;1974-04-07;Afragola;ASL Napoli 2 Nord
+PAZ01002;M;1959-06-04;Bacoli;ASL Napoli 2 Nord
+PAZ01003;M;2014-02-28;Marigliano;ASL Napoli 3 Sud
+PAZ01004;F;1944-03-18;Parete;ASL Caserta
+PAZ01005;M;2003-08-20;Caivano;ASL Napoli 2 Nord
+PAZ01006;F;1975-09-27;Afragola;ASL Napoli 2 Nord
+PAZ01007;M;1973-07-16;Pompei;ASL Napoli 3 Sud
+PAZ01008;F;1972-06-03;Napoli;ASL Napoli 1 Centro
+PAZ01009;M;1955-11-09;Caiazzo;ASL Caserta
+PAZ01010;F;1970-04-27;Napoli;ASL Napoli 1 Centro
+PAZ01011;M;1961-07-16;Casal Velino;ASL Salerno
+PAZ01012;F;1971-09-03;Baia e Latina;ASL Caserta
+PAZ01013;F;1969-09-21;Montoro;ASL Avellino
+PAZ01014;M;1961-03-10;Napoli;ASL Napoli 1 Centro
+PAZ01015;M;2019-07-28;Pomigliano d'Arco;ASL Napoli 3 Sud
+PAZ01016;M;1963-08-15;Santa Maria la Fossa;ASL Caserta
+PAZ01017;M;1954-11-04;Carinola;ASL Caserta
+PAZ01018;M;1944-07-30;Napoli;ASL Napoli 1 Centro
+PAZ01019;F;1956-05-01;Napoli;ASL Napoli 1 Centro
+PAZ01020;M;1985-04-28;Sant'Antimo;ASL Napoli 2 Nord
+PAZ01021;M;2013-07-18;Napoli;ASL Napoli 1 Centro
+PAZ01022;M;2004-03-13;Boscoreale;ASL Napoli 3 Sud
+PAZ01023;F;1961-04-27;Monteforte Irpino;ASL Avellino
+PAZ01024;M;2013-05-21;Napoli;ASL Napoli 1 Centro
+PAZ01025;M;1973-11-04;Napoli;ASL Napoli 1 Centro
+PAZ01026;M;28/04/1984;Mirabella Eclano;ASL Avellino
+PAZ01027;F;1957-03-07;Arzano;ASL Napoli 2 Nord
+PAZ01028;M;1986-01-16;Angri;ASL Salerno
+PAZ01029;M;1968-02-27;Padula;ASL Salerno
+PAZ01030;F;1966-07-20;Salerno;ASL Salerno
+PAZ01031;F;14/12/1969;Qualiano;ASL Napoli 2 Nord
+PAZ01032;M;1961-12-22;Campagna;ASL Salerno
+PAZ01033;F;1962-10-05;Nocera Inferiore;ASL Salerno
+PAZ01034;M;2011-01-14;Cercola;ASL Napoli 3 Sud
+PAZ01035;M;1956-06-02;Villaricca;ASL Napoli 2 Nord
+PAZ01036;F;24/05/2003;Ischia;ASL Napoli 2 Nord
+PAZ01037;M;1946-03-26;Baronissi;ASL Salerno
+PAZ01038;F;2020-10-06;Maiori;ASL Salerno
+PAZ01039;M;1944-10-08;Montefalcione;ASL Avellino
+PAZ01040;M;2008-09-17;Maiori;ASL Salerno
+PAZ01041;F;1965-03-27;Maiori;ASL Salerno
+PAZ01042;F;1947-03-19;Salerno;ASL Salerno
+PAZ01043;M;1968-10-14;Marcianise;ASL Caserta
+PAZ01044;M;2015-03-10;Boscoreale;ASL Napoli 3 Sud
+PAZ01045;M;1958-09-03;Napoli;ASL Napoli 1 Centro
+PAZ01046;F;1957-05-26;Procida;ASL Napoli 2 Nord
+PAZ01047;M;1963-03-11;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ01048;M;1961-01-27;San Valentino Torio;ASL Salerno
+PAZ01049;F;1981-10-11;Frattamaggiore;ASL Napoli 2 Nord
+PAZ01050;M;2005-03-24;Benevento;ASL Benevento
+PAZ01051;F;1962-12-15;Napoli;ASL Napoli 1 Centro
+PAZ01052;M;2011-01-09;Napoli;ASL Napoli 1 Centro
+PAZ01053;M;1954-11-18;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ01054;M;1975-11-30;Terzigno;ASL Napoli 3 Sud
+PAZ01055;M;1978-02-03;Angri;ASL Salerno
+PAZ01056;M;09/12/1975;Napoli;ASL Napoli 1 Centro
+PAZ01057;F;1941-11-17;Napoli;ASL Napoli 1 Centro
+PAZ01058;F;1977-06-22;Napoli;ASL Napoli 1 Centro
+PAZ01059;M;1981-03-09;San Gennaro Vesuviano;ASL Napoli 3 Sud
+PAZ01060;M;1950-05-01;Napoli;ASL Napoli 1 Centro
+PAZ01061;F;1956-12-22;San Giorgio a Cremano;ASL Napoli 3 Sud
+PAZ01062;F;1977-05-08;Salerno;ASL Salerno
+PAZ01063;M;1957-07-10;Torre Annunziata;ASL Napoli 3 Sud
+PAZ01064;M;1961-01-20;Caserta;ASL Caserta
+PAZ01065;F;1991-09-01;Amalfi;ASL Salerno
+PAZ01066;M;1975-12-13;Procida;ASL Napoli 2 Nord
+PAZ01067;F;1956-11-25;Cetara;ASL Salerno
+PAZ01068;F;1974-02-02;Forio;ASL Napoli 2 Nord
+PAZ01069;F;1983-06-12;Bacoli;ASL Napoli 2 Nord
+PAZ01070;M;1996-04-19;Roccarainola;ASL Napoli 3 Sud
+PAZ01071;M;1992-08-15;Somma Vesuviana;ASL Napoli 3 Sud
+PAZ01072;F;1963-01-30;Villaricca;ASL Napoli 2 Nord
+PAZ01073;M;13/10/1977;Napoli;ASL Napoli 1 Centro
+PAZ01074;M;04/07/1960;Napoli;ASL Napoli 1 Centro
+PAZ01075;M;1945-09-20;Striano;ASL Napoli 3 Sud
+PAZ01076;F;2004-10-03;Napoli;ASL Napoli 1 Centro
+PAZ01077;M;2018-10-04;Agerola;ASL Napoli 3 Sud
+PAZ01078;F;1951-10-28;Sarno;ASL Salerno
+PAZ01079;F;1965-02-25;Napoli;ASL Napoli 1 Centro
+PAZ01080;M;1955-08-23;Santa Maria la Carità;ASL Napoli 3 Sud
+PAZ01081;M;1980-09-10;Mugnano di Napoli;ASL Napoli 2 Nord
+PAZ01082;M;1963-09-01;Caserta;ASL Caserta
+PAZ01083;F;1998-08-16;Casoria;ASL Napoli 2 Nord
+PAZ01084;F;1970-02-19;Casal di Principe;ASL Caserta
+PAZ01085;F;1942-07-09;Casavatore;ASL Napoli 2 Nord
+PAZ01086;M;1995-11-22;San Giovanni a Piro;ASL Salerno
+PAZ01087;F;1971-12-08;Buonalbergo;ASL Benevento
+PAZ01088;M;2024-04-16;Napoli;ASL Napoli 1 Centro
+PAZ01089;F;1967-04-13;Napoli;ASL Napoli 1 Centro
+PAZ01090;M;1951-10-14;Torre del Greco;ASL Napoli 3 Sud
+PAZ01091;M;1945-12-12;Ercolano;ASL Napoli 3 Sud
+PAZ01092;M;2002-03-02;Somma Vesuviana;ASL Napoli 3 Sud
+PAZ01093;F;1959-11-07;Castelfranci;ASL Avellino
+PAZ01094;F;1961-03-02;Acerra;ASL Napoli 2 Nord
+PAZ01095;M;1968-04-29;Napoli;ASL Napoli 1 Centro
+PAZ01096;M;1990-10-21;Pompei;ASL Napoli 3 Sud
+PAZ01097;F;1994-11-15;Frattamaggiore;ASL Napoli 2 Nord
+PAZ01098;M;1965-01-08;Ercolano;ASL Napoli 3 Sud
+PAZ01099;F;1979-12-10;Napoli;ASL Napoli 1 Centro
+PAZ01100;F;1960-04-06;Casamarciano;ASL Napoli 3 Sud
+PAZ01101;F;1955-10-04;Marigliano;ASL Napoli 3 Sud
+PAZ01102;M;1958-06-03;Pomigliano d'Arco;ASL Napoli 3 Sud
+PAZ01103;M;05/03/1970;Cava de' Tirreni;ASL Salerno
+PAZ01104;M;1966-08-31;Casoria;ASL Napoli 2 Nord
+PAZ01105;M;1955-06-22;Scafati;ASL Salerno
+PAZ01106;M;1965-02-17;Napoli;ASL Napoli 1 Centro
+PAZ01107;M;2020-07-16;Napoli;ASL Napoli 1 Centro
+PAZ01108;F;1967-11-11;Acerno;ASL Salerno
+PAZ01109;M;1999-08-22;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ01110;M;1959-03-12;Cercola;ASL Napoli 3 Sud
+PAZ01111;M;2002-03-31;Anacapri;ASL Napoli 1 Centro
+PAZ01112;M;2005-04-19;Napoli;ASL Napoli 1 Centro
+PAZ01113;M;1963-03-27;Trentola Ducenta;ASL Caserta
+PAZ01114;F;1947-07-09;Mercato San Severino;ASL Salerno
+PAZ01115;M;1995-09-10;Terzigno;ASL Napoli 3 Sud
+PAZ01116;M;1981-02-13;Frignano;ASL Caserta
+PAZ01117;F;1960-06-30;Montella;ASL Avellino
+PAZ01118;F;1984-08-03;Boscoreale;ASL Napoli 3 Sud
+PAZ01119;M;1973-05-23;Montoro;ASL Avellino
+PAZ01120;F;1956-08-05;Caivano;ASL Napoli 2 Nord
+PAZ01121;F;1951-10-03;Capri;ASL Napoli 1 Centro
+PAZ01122;M;1971-03-02;Napoli;ASL Napoli 1 Centro
+PAZ01123;F;1954-09-15;Quarto;ASL Napoli 2 Nord
+PAZ01124;M;1978-11-30;San Giuseppe Vesuviano;ASL Napoli 3 Sud
+PAZ01125;F;17/06/1968;San Marcellino;ASL Caserta
+PAZ01126;F;1987-07-11;Montesarchio;ASL Benevento
+PAZ01127;M;1953-02-13;Arzano;ASL Napoli 2 Nord
+PAZ01128;M;1957-01-09;Campolattaro;ASL Benevento
+PAZ01129;F;1957-03-04;Mugnano di Napoli;ASL Napoli 2 Nord
+PAZ01130;M;1980-03-27;Teano;ASL Caserta
+PAZ01131;M;1948-08-03;Salerno;ASL Salerno
+PAZ01132;M;2006-01-06;Eboli;ASL Salerno
+PAZ01133;F;1961-11-18;Montecorvino Rovella;ASL Salerno
+PAZ01134;M;1965-05-13;Castellammare di Stabia;ASL Napoli 3 Sud
+PAZ01135;M;1970-10-11;Casalnuovo di Napoli;ASL Napoli 2 Nord
+PAZ01136;M;2018-06-03;Palomonte;ASL Salerno
+PAZ01137;F;1973-08-13;San Giorgio a Cremano;ASL Napoli 3 Sud
+PAZ01138;M;1942-02-08;Cervinara;ASL Avellino
+PAZ01139;M;1969-01-21;Grottolella;ASL Avellino
+PAZ01140;F;01/04/1967;Angri;ASL Salerno
+PAZ01141;F;1988-10-22;Nocera Inferiore;ASL Salerno
+PAZ01142;M;1943-09-17;Anacapri;ASL Napoli 1 Centro
+PAZ01143;F;1979-06-12;Sant'Arpino;ASL Caserta
+PAZ01144;M;1958-10-13;Mugnano di Napoli;ASL Napoli 2 Nord
+PAZ01145;F;1953-02-01;Frattamaggiore;ASL Napoli 2 Nord
+PAZ01146;F;1979-02-14;Napoli;ASL Napoli 1 Centro
+PAZ01147;F;1982-01-02;Caivano;ASL Napoli 2 Nord
+PAZ01148;F;1942-07-28;Eboli;ASL Salerno
+PAZ01149;M;1975-11-13;Sanza;ASL Salerno
+PAZ01150;M;1960-03-31;Volla;ASL Napoli 3 Sud
+PAZ01151;F;1979-09-02;Somma Vesuviana;ASL Napoli 3 Sud
+PAZ01152;M;1994-12-22;Pompei;ASL Napoli 3 Sud
+PAZ01153;M;1988-11-09;Napoli;ASL Napoli 1 Centro
+PAZ01154;M;1983-01-27;Sassano;ASL Salerno
+PAZ01155;M;1967-04-29;Somma Vesuviana;ASL Napoli 3 Sud
+PAZ01156;M;1985-03-24;Acerra;ASL Napoli 2 Nord
+PAZ01157;F;1975-05-17;Napoli;ASL Napoli 1 Centro
+PAZ01158;M;1975-12-16;Somma Vesuviana;ASL Napoli 3 Sud
+PAZ01159;F;2001-09-01;Sant'Antimo;ASL Napoli 2 Nord
+PAZ01160;M;1966-11-08;Torre del Greco;ASL Napoli 3 Sud
+PAZ01161;F;1986-03-22;Torre del Greco;ASL Napoli 3 Sud
+PAZ01162;F;1980-05-21;Volla;ASL Napoli 3 Sud
+PAZ01163;M;1955-07-22;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ01164;M;1990-01-19;Pomigliano d'Arco;ASL Napoli 3 Sud
+PAZ01165;F;1975-10-24;Napoli;ASL Napoli 1 Centro
+PAZ01166;F;1945-04-29;Napoli;ASL Napoli 1 Centro
+PAZ01167;F;24/04/2004;Lettere;ASL Napoli 3 Sud
+PAZ01168;M;1981-03-01;Napoli;ASL Napoli 1 Centro
+PAZ01169;F;1974-06-30;Napoli;ASL Napoli 1 Centro
+PAZ01170;M;1955-06-14;Pietrelcina;ASL Benevento
+PAZ01171;F;1998-07-20;Napoli;ASL Napoli 1 Centro
+PAZ01172;F;1975-07-14;Quarto;ASL Napoli 2 Nord
+PAZ01173;M;1952-12-03;Sala Consilina;ASL Salerno
+PAZ01174;F;1988-11-28;Scafati;ASL Salerno
+PAZ01175;F;1954-10-29;Battipaglia;ASL Salerno
+PAZ01176;M;1972-01-08;Mercato San Severino;ASL Salerno
+PAZ01177;M;2005-07-01;Piano di Sorrento;ASL Napoli 3 Sud
+PAZ01178;M;1943-12-10;Quarto;ASL Napoli 2 Nord
+PAZ01179;M;2024-04-09;Nocera Inferiore;ASL Salerno
+PAZ01180;F;1976-11-30;Novi Velia;ASL Salerno
+PAZ01181;M;1990-04-12;Capaccio Paestum;ASL Salerno
+PAZ01182;M;1951-08-21;Napoli;ASL Napoli 1 Centro
+PAZ01183;F;26/01/1978;Fragneto Monforte;ASL Benevento
+PAZ01184;M;2016-09-02;Benevento;ASL Benevento
+PAZ01185;M;1956-11-25;Santa Maria Capua Vetere;ASL Caserta
+PAZ01186;M;22/09/1978;Napoli;ASL Napoli 1 Centro
+PAZ01187;F;1963-08-12;Napoli;ASL Napoli 1 Centro
+PAZ01188;M;1980-10-06;Santa Maria la Carità;ASL Napoli 3 Sud
+PAZ01189;M;07/11/1961;Massa Lubrense;ASL Napoli 3 Sud
+PAZ01190;M;1976-12-03;Napoli;ASL Napoli 1 Centro
+PAZ01191;M;1977-07-15;San Bartolomeo in Galdo;ASL Benevento
+PAZ01192;F;1974-03-27;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ01193;F;1971-11-28;Angri;ASL Salerno
+PAZ01194;M;1965-09-08;Frattaminore;ASL Napoli 2 Nord
+PAZ01195;F;1969-01-23;Pomigliano d'Arco;ASL Napoli 3 Sud
+PAZ01196;M;1969-01-10;San Felice a Cancello;ASL Caserta
+PAZ01197;F;1998-11-29;Napoli;ASL Napoli 1 Centro
+PAZ01198;F;1965-10-05;Aversa;ASL Caserta
+PAZ01199;F;1973-06-16;San Marco dei Cavoti;ASL Benevento
+PAZ01200;M;1961-08-01;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ01201;F;1977-01-12;Cava de' Tirreni;ASL Salerno
+PAZ01202;F;1949-09-30;Arzano;ASL Napoli 2 Nord
+PAZ01203;M;1992-05-06;Marcianise;ASL Caserta
+PAZ01204;M;1948-09-02;Napoli;ASL Napoli 1 Centro
+PAZ01205;F;1982-09-10;Salerno;ASL Salerno
+PAZ01206;M;1986-05-01;Melito di Napoli;ASL Napoli 2 Nord
+PAZ01207;M;1952-09-14;Napoli;ASL Napoli 1 Centro
+PAZ01208;M;1965-05-23;Villamaina;ASL Avellino
+PAZ01209;M;1976-07-02;Casavatore;ASL Napoli 2 Nord
+PAZ01210;M;1976-10-07;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ01211;F;29/03/1958;Melito di Napoli;ASL Napoli 2 Nord
+PAZ01212;F;1972-11-14;Villaricca;ASL Napoli 2 Nord
+PAZ01213;M;2010-12-18;Caivano;ASL Napoli 2 Nord
+PAZ01214;F;2001-04-23;Napoli;ASL Napoli 1 Centro
+PAZ01215;F;1971-01-02;Qualiano;ASL Napoli 2 Nord
+PAZ01216;F;1974-01-08;Casoria;ASL Napoli 2 Nord
+PAZ01217;M;1975-03-04;Arzano;ASL Napoli 2 Nord
+PAZ01218;M;1969-11-23;Nocera Inferiore;ASL Salerno
+PAZ01219;M;1968-07-09;Bacoli;ASL Napoli 2 Nord
+PAZ01220;F;1976-11-29;Pontecagnano Faiano;ASL Salerno
+PAZ01221;F;1964-12-10;Nola;ASL Napoli 3 Sud
+PAZ01222;M;2015-09-27;Nocera Inferiore;ASL Salerno
+PAZ01223;M;1987-05-11;Torre del Greco;ASL Napoli 3 Sud
+PAZ01224;F;1942-07-31;Vico Equense;ASL Napoli 3 Sud
+PAZ01225;F;1985-01-22;Boscoreale;ASL Napoli 3 Sud
+PAZ01226;F;1982-03-19;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ01227;F;1996-07-19;Napoli;ASL Napoli 1 Centro
+PAZ01228;M;1949-03-14;Frattamaggiore;ASL Napoli 2 Nord
+PAZ01229;F;1978-03-11;Marano di Napoli;ASL Napoli 2 Nord
+PAZ01230;F;1965-09-21;Marano di Napoli;ASL Napoli 2 Nord
+PAZ01231;M;2015-05-03;Amalfi;ASL Salerno
+PAZ01232;M;2002-08-20;Sant'Antimo;ASL Napoli 2 Nord
+PAZ01233;M;1977-07-01;Aversa;ASL Caserta
+PAZ01234;M;1989-04-07;Celle di Bulgheria;ASL Salerno
+PAZ01235;F;1960-04-02;Portici;ASL Napoli 3 Sud
+PAZ01236;F;1989-03-07;Portici;ASL Napoli 3 Sud
+PAZ01237;F;1963-11-18;San Giorgio a Cremano;ASL Napoli 3 Sud
+PAZ01238;F;13/10/1963;Roccapiemonte;ASL Salerno
+PAZ01239;M;1965-08-26;Napoli;ASL Napoli 1 Centro
+PAZ01240;M;1973-01-28;Napoli;ASL Napoli 1 Centro
+PAZ01241;M;2020-07-10;Pollena Trocchia;ASL Napoli 3 Sud
+PAZ01242;F;1963-05-28;Portici;ASL Napoli 3 Sud
+PAZ01243;F;1960-07-17;Pontecagnano Faiano;ASL Salerno
+PAZ01244;F;1963-09-20;Roccapiemonte;ASL Salerno
+PAZ01245;M;1978-11-09;Sant'Anastasia;ASL Napoli 3 Sud
+PAZ01246;M;1962-04-29;Napoli;ASL Napoli 1 Centro
+PAZ01247;F;1970-12-06;Napoli;ASL Napoli 1 Centro
+PAZ01248;F;1964-12-26;Pontecagnano Faiano;ASL Salerno
+PAZ01249;F;1999-06-15;Pomigliano d'Arco;ASL Napoli 3 Sud
+PAZ01250;F;1949-08-30;Caivano;ASL Napoli 2 Nord
+PAZ01251;F;1958-01-01;Villa Literno;ASL Caserta
+PAZ01252;M;1943-02-26;Sant'Antonio Abate;ASL Napoli 3 Sud
+PAZ01253;M;2007-02-28;Napoli;ASL Napoli 1 Centro
+PAZ01254;M;1966-04-30;Airola;ASL Benevento
+PAZ01255;F;2016-07-29;Angri;ASL Salerno
+PAZ01256;F;1949-12-29;Mercato San Severino;ASL Salerno
+PAZ01257;F;1958-04-11;Napoli;ASL Napoli 1 Centro
+PAZ01258;F;1953-01-12;Quarto;ASL Napoli 2 Nord
+PAZ01259;F;1942-07-31;Capodrise;ASL Caserta
+PAZ01260;F;1953-05-02;Quarto;ASL Napoli 2 Nord
+PAZ01261;M;1976-01-06;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ01262;F;1990-10-21;Napoli;ASL Napoli 1 Centro
+PAZ01263;M;1964-02-09;Marano di Napoli;ASL Napoli 2 Nord
+PAZ01264;M;1950-01-04;San Potito Sannitico;ASL Caserta
+PAZ01265;M;2008-05-09;Somma Vesuviana;ASL Napoli 3 Sud
+PAZ01266;M;2001-05-26;Torre Annunziata;ASL Napoli 3 Sud
+PAZ01267;F;1980-11-02;Nola;ASL Napoli 3 Sud
+PAZ01268;F;1982-08-11;Napoli;ASL Napoli 1 Centro
+PAZ01269;M;1971-09-19;Macerata Campania;ASL Caserta
+PAZ01270;F;1962-11-21;Castellammare di Stabia;ASL Napoli 3 Sud
+PAZ01271;M;2002-04-23;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ01272;F;1985-09-20;Villaricca;ASL Napoli 2 Nord
+PAZ01273;F;1962-04-13;Scala;ASL Salerno
+PAZ01274;F;1947-06-19;Napoli;ASL Napoli 1 Centro
+PAZ01275;M;1995-07-23;Portici;ASL Napoli 3 Sud
+PAZ01276;F;2016-07-16;Eboli;ASL Salerno
+PAZ01277;F;1994-12-24;Napoli;ASL Napoli 1 Centro
+PAZ01278;F;1984-10-27;Napoli;ASL Napoli 1 Centro
+PAZ01279;M;1973-08-19;Pozzuoli;ASL Napoli 2 Nord
+PAZ01280;F;1982-11-02;Pozzuoli;ASL Napoli 2 Nord
+PAZ01281;F;1945-01-26;Crispano;ASL Napoli 2 Nord
+PAZ01282;M;1952-09-19;Caivano;ASL Napoli 2 Nord
+PAZ01283;M;1947-05-02;Brusciano;ASL Napoli 3 Sud
+PAZ01284;F;1957-11-12;Fisciano;ASL Salerno
+PAZ01285;F;1948-04-14;Sant'Antimo;ASL Napoli 2 Nord
+PAZ01286;M;1966-08-09;Aversa;ASL Caserta
+PAZ01287;M;1968-09-29;Battipaglia;ASL Salerno
+PAZ01288;F;1976-04-29;Angri;ASL Salerno
+PAZ01289;F;1985-03-02;Acerra;ASL Napoli 2 Nord
+PAZ01290;M;1949-07-21;Napoli;ASL Napoli 1 Centro
+PAZ01291;F;23/05/1964;Pomigliano d'Arco;ASL Napoli 3 Sud
+PAZ01292;F;1950-01-12;Pietravairano;ASL Caserta
+PAZ01293;M;1973-03-03;Montecorvino Rovella;ASL Salerno
+PAZ01294;M;2002-10-31;Napoli;ASL Napoli 1 Centro
+PAZ01295;M;1995-10-02;Napoli;ASL Napoli 1 Centro
+PAZ01296;F;1981-01-11;Napoli;ASL Napoli 1 Centro
+PAZ01297;F;1970-01-05;Castellammare di Stabia;ASL Napoli 3 Sud
+PAZ01298;F;16/02/1970;Conca della Campania;ASL Caserta
+PAZ01299;M;1993-07-08;Sant'Antimo;ASL Napoli 2 Nord
+PAZ01300;F;1957-07-25;Battipaglia;ASL Salerno
+PAZ01301;F;1973-05-04;Casagiove;ASL Caserta
+PAZ01302;F;1964-01-07;Flumeri;ASL Avellino
+PAZ01303;M;2023-01-10;Casoria;ASL Napoli 2 Nord
+PAZ01304;F;2002-02-17;Salvitelle;ASL Salerno
+PAZ01305;F;1958-11-10;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ01306;M;1992-06-13;Grumo Nevano;ASL Napoli 2 Nord
+PAZ01307;M;1943-11-11;Aquara;ASL Salerno
+PAZ01308;M;2017-07-23;Ariano Irpino;ASL Avellino
+PAZ01309;F;1957-07-18;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ01310;M;01/10/1983;Villaricca;ASL Napoli 2 Nord
+PAZ01311;F;2022-12-30;Napoli;ASL Napoli 1 Centro
+PAZ01312;F;1948-01-29;Baronissi;ASL Salerno
+PAZ01313;M;2024-04-26;Afragola;ASL Napoli 2 Nord
+PAZ01314;M;1957-09-02;Acerra;ASL Napoli 2 Nord
+PAZ01315;F;1967-04-08;Sant'Anastasia;ASL Napoli 3 Sud
+PAZ01316;M;1995-12-16;Torre Annunziata;ASL Napoli 3 Sud
+PAZ01317;F;1962-05-09;Bellizzi;ASL Salerno
+PAZ01318;M;18/12/1960;Lusciano;ASL Caserta
+PAZ01319;M;1974-10-08;Pozzuoli;ASL Napoli 2 Nord
+PAZ01320;M;1984-01-07;Melito di Napoli;ASL Napoli 2 Nord
+PAZ01321;F;18/12/1992;Carinaro;ASL Caserta
+PAZ01322;M;2001-11-18;Marano di Napoli;ASL Napoli 2 Nord
+PAZ01323;M;1982-05-12;Napoli;ASL Napoli 1 Centro
+PAZ01324;M;1959-07-02;Palomonte;ASL Salerno
+PAZ01325;M;1966-10-28;Napoli;ASL Napoli 1 Centro
+PAZ01326;M;1955-10-15;Vibonati;ASL Salerno
+PAZ01327;M;1952-01-19;Maiori;ASL Salerno
+PAZ01328;M;1992-09-03;Barano d'Ischia;ASL Napoli 2 Nord
+PAZ01329;F;1950-09-25;Arzano;ASL Napoli 2 Nord
+PAZ01330;M;19/05/1950;Marcianise;ASL Caserta
+PAZ01331;F;1979-01-11;Mugnano del Cardinale;ASL Avellino
+PAZ01332;M;1983-05-13;Rocca San Felice;ASL Avellino
+PAZ01333;M;1979-11-14;Frattaminore;ASL Napoli 2 Nord
+PAZ01334;F;1972-10-15;Lioni;ASL Avellino
+PAZ01335;M;1942-10-19;Lacedonia;ASL Avellino
+PAZ01336;F;1953-03-16;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ01337;M;2005-04-06;Battipaglia;ASL Salerno
+PAZ01338;M;1977-11-10;Napoli;ASL Napoli 1 Centro
+PAZ01339;M;1957-05-26;Napoli;ASL Napoli 1 Centro
+PAZ01340;F;1948-07-16;Marigliano;ASL Napoli 3 Sud
+PAZ01341;F;1977-10-27;Casoria;ASL Napoli 2 Nord
+PAZ01342;M;2020-01-19;Sanza;ASL Salerno
+PAZ01343;M;1972-03-11;Napoli;ASL Napoli 1 Centro
+PAZ01344;M;1955-09-09;Acerra;ASL Napoli 2 Nord
+PAZ01345;F;1947-05-31;Montecalvo Irpino;ASL Avellino
+PAZ01346;F;1967-08-05;Napoli;ASL Napoli 1 Centro
+PAZ01347;M;1965-10-13;Napoli;ASL Napoli 1 Centro
+PAZ01348;M;1966-06-30;Arzano;ASL Napoli 2 Nord
+PAZ01349;M;2010-06-22;San Felice a Cancello;ASL Caserta
+PAZ01350;F;1975-04-16;San Valentino Torio;ASL Salerno
+PAZ01351;F;1992-01-23;Acerra;ASL Napoli 2 Nord
+PAZ01352;F;1954-02-02;Napoli;ASL Napoli 1 Centro
+PAZ01353;M;1986-03-01;Brusciano;ASL Napoli 3 Sud
+PAZ01354;M;1980-02-27;Torre del Greco;ASL Napoli 3 Sud
+PAZ01355;F;1978-10-28;Teverola;ASL Caserta
+PAZ01356;F;1967-03-08;Afragola;ASL Napoli 2 Nord
+PAZ01357;M;1971-09-04;Baia e Latina;ASL Caserta
+PAZ01358;F;1957-10-25;Ercolano;ASL Napoli 3 Sud
+PAZ01359;M;2022-05-18;Napoli;ASL Napoli 1 Centro
+PAZ01360;M;1966-08-18;Marano di Napoli;ASL Napoli 2 Nord
+PAZ01361;M;1969-01-16;Somma Vesuviana;ASL Napoli 3 Sud
+PAZ01362;M;1983-04-15;Ischia;ASL Napoli 2 Nord
+PAZ01363;M;1945-03-29;Napoli;ASL Napoli 1 Centro
+PAZ01364;F;1967-04-01;Sant'Angelo a Cupolo;ASL Benevento
+PAZ01365;F;1987-09-29;Afragola;ASL Napoli 2 Nord
+PAZ01366;M;1964-09-29;Cava de' Tirreni;ASL Salerno
+PAZ01367;M;1970-07-13;Pagani;ASL Salerno
+PAZ01368;F;1984-06-06;Pagani;ASL Salerno
+PAZ01369;M;1956-08-31;Napoli;ASL Napoli 1 Centro
+PAZ01370;M;1976-03-31;Sorrento;ASL Napoli 3 Sud
+PAZ01371;M;1972-12-28;Ceppaloni;ASL Benevento
+PAZ01372;F;1977-02-05;Napoli;ASL Napoli 1 Centro
+PAZ01373;F;1980-05-08;Napoli;ASL Napoli 1 Centro
+PAZ01374;F;1993-06-26;Poggiomarino;ASL Napoli 3 Sud
+PAZ01375;F;1970-01-22;Ceraso;ASL Salerno
+PAZ01376;M;1942-08-06;Acerra;ASL Napoli 2 Nord
+PAZ01377;F;1965-10-07;Napoli;ASL Napoli 1 Centro
+PAZ01378;M;1950-03-12;Cicciano;ASL Napoli 3 Sud
+PAZ01379;M;1969-05-25;Petina;ASL Salerno
+PAZ01380;M;23/12/1958;Morcone;ASL Benevento
+PAZ01381;M;1944-09-01;Caivano;ASL Napoli 2 Nord
+PAZ01382;M;1986-10-28;Somma Vesuviana;ASL Napoli 3 Sud
+PAZ01383;F;1969-08-05;Acerra;ASL Napoli 2 Nord
+PAZ01384;M;1960-02-11;Napoli;ASL Napoli 1 Centro
+PAZ01385;F;1956-12-25;Caivano;ASL Napoli 2 Nord
+PAZ01386;F;1980-03-12;Orta di Atella;ASL Caserta
+PAZ01387;M;1982-02-21;Cardito;ASL Napoli 2 Nord
+PAZ01388;F;1995-09-29;Brusciano;ASL Napoli 3 Sud
+PAZ01389;F;1974-03-25;Giffoni Valle Piana;ASL Salerno
+PAZ01390;F;1971-03-14;Mirabella Eclano;ASL Avellino
+PAZ01391;F;1990-04-17;Vico Equense;ASL Napoli 3 Sud
+PAZ01392;F;2006-01-20;Quadrelle;ASL Avellino
+PAZ01393;F;1944-09-02;Gricignano di Aversa;ASL Caserta
+PAZ01394;F;1989-05-21;Napoli;ASL Napoli 1 Centro
+PAZ01395;F;1951-02-24;Napoli;ASL Napoli 1 Centro
+PAZ01396;F;1994-05-26;Napoli;ASL Napoli 1 Centro
+PAZ01397;F;1948-08-12;Casoria;ASL Napoli 2 Nord
+PAZ01398;M;2011-09-16;Nola;ASL Napoli 3 Sud
+PAZ01399;F;1945-08-31;Pomigliano d'Arco;ASL Napoli 3 Sud
+PAZ01400;M;2007-06-21;Cercola;ASL Napoli 3 Sud
+PAZ01401;F;1983-09-14;Aversa;ASL Caserta
+PAZ01402;F;2006-04-01;Aversa;ASL Caserta
+PAZ01403;F;1993-12-27;Mercato San Severino;ASL Salerno
+PAZ01404;M;1952-12-14;Casalnuovo di Napoli;ASL Napoli 2 Nord
+PAZ01405;M;1971-07-16;Napoli;ASL Napoli 1 Centro
+PAZ01406;M;2020-02-16;Lacco Ameno;ASL Napoli 2 Nord
+PAZ01407;M;1946-02-26;Portici;ASL Napoli 3 Sud
+PAZ01408;F;1976-04-23;Napoli;ASL Napoli 1 Centro
+PAZ01409;F;1957-10-16;Villaricca;ASL Napoli 2 Nord
+PAZ01410;M;1966-05-26;Colliano;ASL Salerno
+PAZ01411;F;1985-08-16;Marcianise;ASL Caserta
+PAZ01412;F;1950-05-05;Arzano;ASL Napoli 2 Nord
+PAZ01413;F;1945-01-14;Santa Maria Capua Vetere;ASL Caserta
+PAZ01414;F;1975-09-26;Sassano;ASL Salerno
+PAZ01415;F;1957-02-08;Nusco;ASL Avellino
+PAZ01416;F;1986-05-01;Napoli;ASL Napoli 1 Centro
+PAZ01417;M;08/02/1980;Paduli;ASL Benevento
+PAZ01418;F;1958-10-20;Afragola;ASL Napoli 2 Nord
+PAZ01419;M;1957-12-15;Apice;ASL Benevento
+PAZ01420;M;1983-04-15;Pozzuoli;ASL Napoli 2 Nord
+PAZ01421;M;1997-08-28;Sant'Antonio Abate;ASL Napoli 3 Sud
+PAZ01422;F;1957-11-10;Pannarano;ASL Benevento
+PAZ01423;F;1990-10-09;Cava de' Tirreni;ASL Salerno
+PAZ01424;M;1966-09-09;Napoli;ASL Napoli 1 Centro
+PAZ01425;M;1958-07-01;Laurino;ASL Salerno
+PAZ01426;F;1976-05-19;Arzano;ASL Napoli 2 Nord
+PAZ01427;M;1998-07-06;Marano di Napoli;ASL Napoli 2 Nord
+PAZ01428;M;1945-07-16;Bagnoli Irpino;ASL Avellino
+PAZ01429;F;19/11/2000;Castellammare di Stabia;ASL Napoli 3 Sud
+PAZ01430;M;1949-10-13;Gragnano;ASL Napoli 3 Sud
+PAZ01431;M;2017-10-09;San Sebastiano al Vesuvio;ASL Napoli 3 Sud
+PAZ01432;F;1967-03-15;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ01433;F;1967-10-03;Sant'Angelo dei Lombardi;ASL Avellino
+PAZ01434;F;1948-02-05;Ponte;ASL Benevento
+PAZ01435;F;1968-01-16;Casapulla;ASL Caserta
+PAZ01436;F;1958-03-24;Casoria;ASL Napoli 2 Nord
+PAZ01437;M;2004-08-28;Qualiano;ASL Napoli 2 Nord
+PAZ01438;M;1998-12-02;San Giorgio del Sannio;ASL Benevento
+PAZ01439;F;1970-12-25;Napoli;ASL Napoli 1 Centro
+PAZ01440;M;1975-07-24;Vico Equense;ASL Napoli 3 Sud
+PAZ01441;M;2020-04-27;Caivano;ASL Napoli 2 Nord
+PAZ01442;F;1961-10-09;Cervinara;ASL Avellino
+PAZ01443;M;1957-06-06;Napoli;ASL Napoli 1 Centro
+PAZ01444;M;1997-05-30;San Pietro Infine;ASL Caserta
+PAZ01445;M;1995-06-09;Napoli;ASL Napoli 1 Centro
+PAZ01446;M;1973-09-09;Napoli;ASL Napoli 1 Centro
+PAZ01447;M;2010-10-04;Avellino;ASL Avellino
+PAZ01448;F;1950-08-09;Melito di Napoli;ASL Napoli 2 Nord
+PAZ01449;M;1971-05-29;Scafati;ASL Salerno
+PAZ01450;F;1961-04-05;Salerno;ASL Salerno
+PAZ01451;M;1963-05-30;Airola;ASL Benevento
+PAZ01452;F;2006-11-01;Battipaglia;ASL Salerno
+PAZ01453;M;1955-05-02;Napoli;ASL Napoli 1 Centro
+PAZ01454;F;1967-03-16;San Giorgio a Cremano;ASL Napoli 3 Sud
+PAZ01455;M;1965-09-21;Melito di Napoli;ASL Napoli 2 Nord
+PAZ01456;M;1992-11-07;Cercola;ASL Napoli 3 Sud
+PAZ01457;F;1967-03-19;Napoli;ASL Napoli 1 Centro
+PAZ01458;M;1941-11-08;Napoli;ASL Napoli 1 Centro
+PAZ01459;M;1952-05-20;Lettere;ASL Napoli 3 Sud
+PAZ01460;M;1954-08-12;Napoli;ASL Napoli 1 Centro
+PAZ01461;M;1956-04-17;Napoli;ASL Napoli 1 Centro
+PAZ01462;F;05/03/1970;Acerra;ASL Napoli 2 Nord
+PAZ01463;M;1975-10-22;Casoria;ASL Napoli 2 Nord
+PAZ01464;F;1959-03-21;Prata Sannita;ASL Caserta
+PAZ01465;M;1970-03-16;Cimitile;ASL Napoli 3 Sud
+PAZ01466;F;1980-10-12;Pignataro Maggiore;ASL Caserta
+PAZ01467;F;1948-03-16;Striano;ASL Napoli 3 Sud
+PAZ01468;F;15/11/1984;Salerno;ASL Salerno
+PAZ01469;F;1998-01-13;Napoli;ASL Napoli 1 Centro
+PAZ01470;F;1969-09-25;Napoli;ASL Napoli 1 Centro
+PAZ01471;M;1973-07-18;Sorrento;ASL Napoli 3 Sud
+PAZ01472;F;1965-09-05;Pellezzano;ASL Salerno
+PAZ01473;F;1974-11-12;Afragola;ASL Napoli 2 Nord
+PAZ01474;M;1978-08-31;Torella dei Lombardi;ASL Avellino
+PAZ01475;M;1957-06-04;Castellammare di Stabia;ASL Napoli 3 Sud
+PAZ01476;F;1969-05-01;Pignataro Maggiore;ASL Caserta
+PAZ01477;M;1965-02-05;Eboli;ASL Salerno
+PAZ01478;F;1984-08-24;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ01479;M;1977-10-22;Altavilla Irpina;ASL Avellino
+PAZ01480;F;1961-05-20;Napoli;ASL Napoli 1 Centro
+PAZ01481;M;1958-11-11;Bacoli;ASL Napoli 2 Nord
+PAZ01482;M;1972-02-10;Avella;ASL Avellino
+PAZ01483;M;1980-04-03;Napoli;ASL Napoli 1 Centro
+PAZ01484;F;2007-03-06;Frattamaggiore;ASL Napoli 2 Nord
+PAZ01485;F;1965-10-12;San Pietro Infine;ASL Caserta
+PAZ01486;F;2005-07-09;Napoli;ASL Napoli 1 Centro
+PAZ01487;M;1983-12-11;Arzano;ASL Napoli 2 Nord
+PAZ01488;F;2005-09-06;Castel San Giorgio;ASL Salerno
+PAZ01489;F;1959-07-20;Portici;ASL Napoli 3 Sud
+PAZ01490;M;1970-05-24;Napoli;ASL Napoli 1 Centro
+PAZ01491;F;1962-03-23;Castellammare di Stabia;ASL Napoli 3 Sud
+PAZ01492;F;1972-07-07;Avellino;ASL Avellino
+PAZ01493;F;1985-12-03;Napoli;ASL Napoli 1 Centro
+PAZ01494;M;1987-04-22;Afragola;ASL Napoli 2 Nord
+PAZ01495;M;08/09/1953;San Marcellino;ASL Caserta
+PAZ01496;F;17/08/1992;Napoli;ASL Napoli 1 Centro
+PAZ01497;M;1985-02-20;Portici;ASL Napoli 3 Sud
+PAZ01498;M;1979-02-23;Napoli;ASL Napoli 1 Centro
+PAZ01499;M;1983-09-16;Meta;ASL Napoli 3 Sud
+PAZ01500;M;1959-12-29;Torre del Greco;ASL Napoli 3 Sud
+PAZ01501;F;1971-05-23;Vallo della Lucania;ASL Salerno
+PAZ01502;M;1992-05-13;San Felice a Cancello;ASL Caserta
+PAZ01503;M;1961-10-12;Napoli;ASL Napoli 1 Centro
+PAZ01504;M;1987-07-13;Napoli;ASL Napoli 1 Centro
+PAZ01505;M;1974-09-13;Castellammare di Stabia;ASL Napoli 3 Sud
+PAZ01506;F;1975-04-04;Marano di Napoli;ASL Napoli 2 Nord
+PAZ01507;M;1977-10-31;Nusco;ASL Avellino
+PAZ01508;M;1942-11-25;Forio;ASL Napoli 2 Nord
+PAZ01509;F;22/03/1945;Trentola Ducenta;ASL Caserta
+PAZ01510;M;1976-11-28;Marano di Napoli;ASL Napoli 2 Nord
+PAZ01511;F;1976-01-07;San Gennaro Vesuviano;ASL Napoli 3 Sud
+PAZ01512;F;1998-02-06;Napoli;ASL Napoli 1 Centro
+PAZ01513;M;1973-01-01;Marano di Napoli;ASL Napoli 2 Nord
+PAZ01514;M;1959-02-23;Aquilonia;ASL Avellino
+PAZ01515;F;1991-07-18;Macerata Campania;ASL Caserta
+PAZ01516;M;2015-04-27;Napoli;ASL Napoli 1 Centro
+PAZ01517;M;1996-06-17;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ01518;M;1997-02-12;Salerno;ASL Salerno
+PAZ01519;M;1956-02-14;Napoli;ASL Napoli 1 Centro
+PAZ01520;M;1960-01-19;Casoria;ASL Napoli 2 Nord
+PAZ01521;M;1991-07-07;Acerra;ASL Napoli 2 Nord
+PAZ01522;F;1971-05-15;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ01523;F;1992-11-06;Avellino;ASL Avellino
+PAZ01524;M;1944-05-08;Boscoreale;ASL Napoli 3 Sud
+PAZ01525;F;29/05/1957;Palma Campania;ASL Napoli 3 Sud
+PAZ01526;M;1984-12-17;Cava de' Tirreni;ASL Salerno
+PAZ01527;M;1957-07-21;Napoli;ASL Napoli 1 Centro
+PAZ01528;M;1960-05-12;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ01529;M;1949-03-28;Palomonte;ASL Salerno
+PAZ01530;M;1957-08-14;Napoli;ASL Napoli 1 Centro
+PAZ01531;M;1965-03-17;Sarno;ASL Salerno
+PAZ01532;M;1957-12-17;Casagiove;ASL Caserta
+PAZ01533;F;1995-07-26;Morcone;ASL Benevento
+PAZ01534;M;1956-10-05;Quarto;ASL Napoli 2 Nord
+PAZ01535;F;1963-06-14;Nola;ASL Napoli 3 Sud
+PAZ01536;M;1984-04-03;Casoria;ASL Napoli 2 Nord
+PAZ01537;F;1949-01-27;Monteforte Irpino;ASL Avellino
+PAZ01538;F;1962-01-25;Pontecagnano Faiano;ASL Salerno
+PAZ01539;M;1965-10-19;Napoli;ASL Napoli 1 Centro
+PAZ01540;F;1971-12-11;Cicciano;ASL Napoli 3 Sud
+PAZ01541;M;1983-07-26;Napoli;ASL Napoli 1 Centro
+PAZ01542;M;2024-06-01;Atripalda;ASL Avellino
+PAZ01543;M;1982-09-03;Pozzuoli;ASL Napoli 2 Nord
+PAZ01544;F;2007-05-17;Sparanise;ASL Caserta
+PAZ01545;F;1981-07-07;Perdifumo;ASL Salerno
+PAZ01546;M;1997-03-08;Acerra;ASL Napoli 2 Nord
+PAZ01547;F;1973-07-09;Torre del Greco;ASL Napoli 3 Sud
+PAZ01548;M;1995-02-09;Afragola;ASL Napoli 2 Nord
+PAZ01549;M;1997-01-21;Torre Annunziata;ASL Napoli 3 Sud
+PAZ01550;M;1997-09-13;Trecase;ASL Napoli 3 Sud
+PAZ01551;F;1996-05-03;Maddaloni;ASL Caserta
+PAZ01552;F;1968-01-31;Casalnuovo di Napoli;ASL Napoli 2 Nord
+PAZ01553;M;1997-03-28;Rocca San Felice;ASL Avellino
+PAZ01554;F;1944-08-05;Sarno;ASL Salerno
+PAZ01555;F;1966-01-25;Napoli;ASL Napoli 1 Centro
+PAZ01556;M;2000-06-18;Portici;ASL Napoli 3 Sud
+PAZ01557;F;1999-12-16;Melito di Napoli;ASL Napoli 2 Nord
+PAZ01558;F;1972-09-08;Castellammare di Stabia;ASL Napoli 3 Sud
+PAZ01559;M;1946-06-16;Gallo Matese;ASL Caserta
+PAZ01560;F;14/08/1942;Avella;ASL Avellino
+PAZ01561;F;1970-03-01;Caivano;ASL Napoli 2 Nord
+PAZ01562;F;2010-03-15;Napoli;ASL Napoli 1 Centro
+PAZ01563;M;1963-02-06;Napoli;ASL Napoli 1 Centro
+PAZ01564;F;1979-05-16;Torre del Greco;ASL Napoli 3 Sud
+PAZ01565;F;1946-08-22;Montecalvo Irpino;ASL Avellino
+PAZ01566;F;1943-03-25;Casoria;ASL Napoli 2 Nord
+PAZ01567;F;1993-02-23;Torre Annunziata;ASL Napoli 3 Sud
+PAZ01568;M;1975-10-19;Santa Maria a Vico;ASL Caserta
+PAZ01569;F;1958-06-23;Santa Maria la Carità;ASL Napoli 3 Sud
+PAZ01570;M;2018-05-09;Napoli;ASL Napoli 1 Centro
+PAZ01571;F;05/06/1957;Contursi Terme;ASL Salerno
+PAZ01572;M;1975-11-15;Cellole;ASL Caserta
+PAZ01573;F;1959-08-10;Salerno;ASL Salerno
+PAZ01574;M;1950-09-03;Napoli;ASL Napoli 1 Centro
+PAZ01575;M;1982-10-10;Buonalbergo;ASL Benevento
+PAZ01576;F;1959-09-07;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ01577;F;1969-10-13;Sant'Agata de' Goti;ASL Benevento
+PAZ01578;F;1986-02-25;Montemarano;ASL Avellino
+PAZ01579;F;1994-05-06;Pozzuoli;ASL Napoli 2 Nord
+PAZ01580;M;1981-06-05;Sant'Arpino;ASL Caserta
+PAZ01581;F;1972-02-17;Acerra;ASL Napoli 2 Nord
+PAZ01582;M;19/08/1949;Bagnoli Irpino;ASL Avellino
+PAZ01583;M;1958-04-18;Maiori;ASL Salerno
+PAZ01584;F;2004-01-04;Solofra;ASL Avellino
+PAZ01585;M;2014-09-13;Cercola;ASL Napoli 3 Sud
+PAZ01586;M;2017-11-11;Casalbore;ASL Avellino
+PAZ01587;F;1982-10-22;Roccadaspide;ASL Salerno
+PAZ01588;F;1972-05-16;Torre del Greco;ASL Napoli 3 Sud
+PAZ01589;F;06/08/1991;Torre del Greco;ASL Napoli 3 Sud
+PAZ01590;M;13/09/1968;Casalnuovo di Napoli;ASL Napoli 2 Nord
+PAZ01591;F;31/10/1944;Eboli;ASL Salerno
+PAZ01592;M;1980-12-20;Brusciano;ASL Napoli 3 Sud
+PAZ01593;F;1959-05-11;Salerno;ASL Salerno
+PAZ01594;F;1969-11-14;Lauro;ASL Avellino
+PAZ01595;F;1958-10-16;Napoli;ASL Napoli 1 Centro
+PAZ01596;F;2007-02-11;Ischia;ASL Napoli 2 Nord
+PAZ01597;M;2010-10-11;Camerota;ASL Salerno
+PAZ01598;F;1983-09-15;Sala Consilina;ASL Salerno
+PAZ01599;M;1961-03-16;Pozzuoli;ASL Napoli 2 Nord
+PAZ01600;F;1979-08-01;Nola;ASL Napoli 3 Sud
+PAZ01601;F;1954-03-10;Qualiano;ASL Napoli 2 Nord
+PAZ01602;F;1957-04-25;Sant'Antimo;ASL Napoli 2 Nord
+PAZ01603;F;1967-01-20;Cusano Mutri;ASL Benevento
+PAZ01604;F;1967-03-10;Pozzuoli;ASL Napoli 2 Nord
+PAZ01605;F;1993-01-01;Frignano;ASL Caserta
+PAZ01606;M;1950-12-06;Marcianise;ASL Caserta
+PAZ01607;M;1967-08-08;Pagani;ASL Salerno
+PAZ01608;M;2023-11-01;Napoli;ASL Napoli 1 Centro
+PAZ01609;F;1989-12-16;Montecorvino Rovella;ASL Salerno
+PAZ01610;M;1990-01-14;Pozzuoli;ASL Napoli 2 Nord
+PAZ01611;M;1974-10-19;Monte di Procida;ASL Napoli 2 Nord
+PAZ01612;M;12/02/1980;Casavatore;ASL Napoli 2 Nord
+PAZ01613;F;1955-04-11;Pietrelcina;ASL Benevento
+PAZ01614;F;1957-06-05;Battipaglia;ASL Salerno
+PAZ01615;F;1976-08-28;Sant'Egidio del Monte Albino;ASL Salerno
+PAZ01616;M;1969-03-08;Torre del Greco;ASL Napoli 3 Sud
+PAZ01617;F;1984-04-11;Melito di Napoli;ASL Napoli 2 Nord
+PAZ01618;F;1987-07-26;Cercola;ASL Napoli 3 Sud
+PAZ01619;M;1975-11-13;Napoli;ASL Napoli 1 Centro
+PAZ01620;F;1960-12-27;Afragola;ASL Napoli 2 Nord
+PAZ01621;F;1963-11-23;Napoli;ASL Napoli 1 Centro
+PAZ01622;F;1965-04-28;Eboli;ASL Salerno
+PAZ01623;F;1941-11-25;Agropoli;ASL Salerno
+PAZ01624;M;1964-07-20;Napoli;ASL Napoli 1 Centro
+PAZ01625;M;1981-06-29;Curti;ASL Caserta
+PAZ01626;M;1985-08-06;Casalnuovo di Napoli;ASL Napoli 2 Nord
+PAZ01627;F;1967-09-23;Casaluce;ASL Caserta
+PAZ01628;F;1976-01-07;Sant'Angelo a Cupolo;ASL Benevento
+PAZ01629;M;2010-03-10;Pietradefusi;ASL Avellino
+PAZ01630;F;02/06/1965;Ariano Irpino;ASL Avellino
+PAZ01631;F;1964-03-21;Napoli;ASL Napoli 1 Centro
+PAZ01632;M;1970-03-21;Capua;ASL Caserta
+PAZ01633;F;1977-06-16;Cautano;ASL Benevento
+PAZ01634;F;1942-04-20;Napoli;ASL Napoli 1 Centro
+PAZ01635;M;1972-05-07;Eboli;ASL Salerno
+PAZ01636;M;1994-03-19;Faicchio;ASL Benevento
+PAZ01637;F;23/10/1956;Pagani;ASL Salerno
+PAZ01638;M;1972-09-02;San Lorenzello;ASL Benevento
+PAZ01639;F;2003-08-29;Macerata Campania;ASL Caserta
+PAZ01640;F;1971-03-08;Napoli;ASL Napoli 1 Centro
+PAZ01641;M;1966-05-18;Capaccio Paestum;ASL Salerno
+PAZ01642;M;2015-05-30;Montecorvino Rovella;ASL Salerno
+PAZ01643;M;1967-01-16;Castello di Cisterna;ASL Napoli 3 Sud
+PAZ01644;F;1964-07-17;Montoro;ASL Avellino
+PAZ01645;M;1957-11-29;Benevento;ASL Benevento
+PAZ01646;F;1978-02-01;San Paolo Bel Sito;ASL Napoli 3 Sud
+PAZ01647;M;1963-09-29;Napoli;ASL Napoli 1 Centro
+PAZ01648;M;1974-01-21;Cimitile;ASL Napoli 3 Sud
+PAZ01649;M;1964-03-09;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ01650;F;1989-06-06;Pomigliano d'Arco;ASL Napoli 3 Sud
+PAZ01651;F;1956-11-03;Mondragone;ASL Caserta
+PAZ01652;M;2004-02-17;Frattamaggiore;ASL Napoli 2 Nord
+PAZ01653;F;1982-09-14;Napoli;ASL Napoli 1 Centro
+PAZ01654;F;1953-03-04;Volla;ASL Napoli 3 Sud
+PAZ01655;M;1981-11-02;Eboli;ASL Salerno
+PAZ01656;F;15/01/1953;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ01657;F;1942-12-17;Portici;ASL Napoli 3 Sud
+PAZ01658;M;2020-08-23;Qualiano;ASL Napoli 2 Nord
+PAZ01659;M;2024-05-19;Vairano Patenora;ASL Caserta
+PAZ01660;F;1966-04-10;Oliveto Citra;ASL Salerno
+PAZ01661;M;1984-12-16;Pagani;ASL Salerno
+PAZ01662;F;1948-07-26;Napoli;ASL Napoli 1 Centro
+PAZ01663;F;1996-09-27;Avellino;ASL Avellino
+PAZ01664;M;2011-10-14;Napoli;ASL Napoli 1 Centro
+PAZ01665;F;1954-09-03;Casoria;ASL Napoli 2 Nord
+PAZ01666;F;1999-03-07;Napoli;ASL Napoli 1 Centro
+PAZ01667;F;1961-01-06;Caiazzo;ASL Caserta
+PAZ01668;F;1947-09-22;Marigliano;ASL Napoli 3 Sud
+PAZ01669;F;1958-02-16;Maddaloni;ASL Caserta
+PAZ01670;M;1980-08-19;San Gennaro Vesuviano;ASL Napoli 3 Sud
+PAZ01671;M;2013-09-05;Giffoni Sei Casali;ASL Salerno
+PAZ01672;M;03/04/1957;Napoli;ASL Napoli 1 Centro
+PAZ01673;F;1995-08-04;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ01674;M;1963-10-10;Caserta;ASL Caserta
+PAZ01675;F;1982-02-06;Casalnuovo di Napoli;ASL Napoli 2 Nord
+PAZ01676;M;1955-07-20;Pozzuoli;ASL Napoli 2 Nord
+PAZ01677;M;2002-03-08;Benevento;ASL Benevento
+PAZ01678;M;1982-01-16;Somma Vesuviana;ASL Napoli 3 Sud
+PAZ01679;M;1966-09-22;Ercolano;ASL Napoli 3 Sud
+PAZ01680;F;1969-09-17;Napoli;ASL Napoli 1 Centro
+PAZ01681;M;1996-12-25;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ01682;F;2004-05-01;Castel San Giorgio;ASL Salerno
+PAZ01683;M;1978-01-07;Brusciano;ASL Napoli 3 Sud
+PAZ01684;F;1973-12-02;Napoli;ASL Napoli 1 Centro
+PAZ01685;F;1964-07-31;Ariano Irpino;ASL Avellino
+PAZ01686;M;1973-03-17;Scafati;ASL Salerno
+PAZ01687;M;1962-07-10;Pollena Trocchia;ASL Napoli 3 Sud
+PAZ01688;M;1957-06-07;Volla;ASL Napoli 3 Sud
+PAZ01689;F;1959-05-02;Acerra;ASL Napoli 2 Nord
+PAZ01690;M;1997-09-14;Caivano;ASL Napoli 2 Nord
+PAZ01691;M;1963-06-01;Monte di Procida;ASL Napoli 2 Nord
+PAZ01692;M;1955-10-12;Castellammare di Stabia;ASL Napoli 3 Sud
+PAZ01693;F;1960-11-12;Stio;ASL Salerno
+PAZ01694;F;1943-05-31;Marano di Napoli;ASL Napoli 2 Nord
+PAZ01695;F;1960-06-06;Roccamonfina;ASL Caserta
+PAZ01696;M;1952-10-29;Portici;ASL Napoli 3 Sud
+PAZ01697;F;1961-05-03;Casalbuono;ASL Salerno
+PAZ01698;F;1960-08-17;Nocera Superiore;ASL Salerno
+PAZ01699;M;1981-10-21;Marigliano;ASL Napoli 3 Sud
+PAZ01700;M;1975-11-26;Roccarainola;ASL Napoli 3 Sud
+PAZ01701;F;1982-08-07;Napoli;ASL Napoli 1 Centro
+PAZ01702;M;2017-05-05;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ01703;F;1960-09-09;Napoli;ASL Napoli 1 Centro
+PAZ01704;F;02/01/1961;Pozzuoli;ASL Napoli 2 Nord
+PAZ01705;M;1992-08-19;Napoli;ASL Napoli 1 Centro
+PAZ01706;M;1945-12-26;Portici;ASL Napoli 3 Sud
+PAZ01707;F;2008-03-09;Sarno;ASL Salerno
+PAZ01708;M;1961-07-05;Pontelatone;ASL Caserta
+PAZ01709;M;1980-07-31;Napoli;ASL Napoli 1 Centro
+PAZ01710;M;13/05/2004;Montesarchio;ASL Benevento
+PAZ01711;F;1952-02-22;Ischia;ASL Napoli 2 Nord
+PAZ01712;F;15/06/1977;Striano;ASL Napoli 3 Sud
+PAZ01713;M;19/09/1983;Crispano;ASL Napoli 2 Nord
+PAZ01714;F;1981-07-09;Napoli;ASL Napoli 1 Centro
+PAZ01715;M;1980-07-03;Casapulla;ASL Caserta
+PAZ01716;F;1956-07-31;Teggiano;ASL Salerno
+PAZ01717;F;1980-07-15;Battipaglia;ASL Salerno
+PAZ01718;M;24/12/1972;Sorrento;ASL Napoli 3 Sud
+PAZ01719;F;1969-04-19;Pomigliano d'Arco;ASL Napoli 3 Sud
+PAZ01720;M;1956-05-21;Roccamonfina;ASL Caserta
+PAZ01721;M;2011-04-14;Napoli;ASL Napoli 1 Centro
+PAZ01722;F;1975-04-06;Pontecagnano Faiano;ASL Salerno
+PAZ01723;M;2023-03-31;Napoli;ASL Napoli 1 Centro
+PAZ01724;F;1948-12-17;Letino;ASL Caserta
+PAZ01725;M;1945-11-19;Caserta;ASL Caserta
+PAZ01726;M;2002-06-06;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ01727;F;02/01/1996;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ01728;F;1947-09-12;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ01729;F;11/06/1971;Acerra;ASL Napoli 2 Nord
+PAZ01730;F;1957-06-02;Terzigno;ASL Napoli 3 Sud
+PAZ01731;F;1971-07-19;Casamarciano;ASL Napoli 3 Sud
+PAZ01732;M;1985-09-01;Caiazzo;ASL Caserta
+PAZ01733;M;1977-07-21;Nola;ASL Napoli 3 Sud
+PAZ01734;F;1953-10-11;Lauro;ASL Avellino
+PAZ01735;M;1947-12-31;Castellammare di Stabia;ASL Napoli 3 Sud
+PAZ01736;F;1971-04-15;Portici;ASL Napoli 3 Sud
+PAZ01737;M;2014-11-27;Salerno;ASL Salerno
+PAZ01738;M;2006-12-08;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ01739;M;1951-05-19;Brusciano;ASL Napoli 3 Sud
+PAZ01740;F;1946-08-21;San Marzano sul Sarno;ASL Salerno
+PAZ01741;F;1998-04-08;Frattamaggiore;ASL Napoli 2 Nord
+PAZ01742;M;1969-03-04;Poggiomarino;ASL Napoli 3 Sud
+PAZ01743;F;1963-10-29;Cava de' Tirreni;ASL Salerno
+PAZ01744;F;25/05/1978;Sant'Angelo all'Esca;ASL Avellino
+PAZ01745;M;1957-01-28;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ01746;F;1969-01-15;Mondragone;ASL Caserta
+PAZ01747;M;1973-01-20;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ01748;F;1991-02-12;Cesinali;ASL Avellino
+PAZ01749;M;1947-01-01;Grottolella;ASL Avellino
+PAZ01750;M;1955-04-03;Caivano;ASL Napoli 2 Nord
+PAZ01751;F;29/09/1961;Fragneto l'Abate;ASL Benevento
+PAZ01752;M;1964-04-18;Fisciano;ASL Salerno
+PAZ01753;M;1980-09-13;Quarto;ASL Napoli 2 Nord
+PAZ01754;M;1970-12-04;Napoli;ASL Napoli 1 Centro
+PAZ01755;M;1985-11-18;Portici;ASL Napoli 3 Sud
+PAZ01756;F;1979-05-11;Guardia Sanframondi;ASL Benevento
+PAZ01757;F;1967-11-15;Afragola;ASL Napoli 2 Nord
+PAZ01758;F;2006-07-17;Boscoreale;ASL Napoli 3 Sud
+PAZ01759;F;1959-10-15;Casoria;ASL Napoli 2 Nord
+PAZ01760;F;1956-11-15;Palma Campania;ASL Napoli 3 Sud
+PAZ01761;M;2003-08-06;Arzano;ASL Napoli 2 Nord
+PAZ01762;M;1961-07-26;Napoli;ASL Napoli 1 Centro
+PAZ01763;M;1984-12-05;Sant'Agnello;ASL Napoli 3 Sud
+PAZ01764;F;1952-06-14;Sarno;ASL Salerno
+PAZ01765;M;2002-12-06;Casalnuovo di Napoli;ASL Napoli 2 Nord
+PAZ01766;F;1981-02-01;San Felice a Cancello;ASL Caserta
+PAZ01767;F;1955-10-05;Torre Annunziata;ASL Napoli 3 Sud
+PAZ01768;F;1993-09-09;Cardito;ASL Napoli 2 Nord
+PAZ01769;F;1980-01-30;Caivano;ASL Napoli 2 Nord
+PAZ01770;F;2007-08-25;Acerra;ASL Napoli 2 Nord
+PAZ01771;M;1985-08-29;Monte di Procida;ASL Napoli 2 Nord
+PAZ01772;F;1991-04-15;Napoli;ASL Napoli 1 Centro
+PAZ01773;F;1971-02-18;Napoli;ASL Napoli 1 Centro
+PAZ01774;F;1976-08-28;Sorrento;ASL Napoli 3 Sud
+PAZ01775;M;1984-01-30;Sarno;ASL Salerno
+PAZ01776;F;1997-10-22;Succivo;ASL Caserta
+PAZ01777;M;1968-09-18;Aquilonia;ASL Avellino
+PAZ01778;F;1944-01-24;Caposele;ASL Avellino
+PAZ01779;M;1994-01-06;Napoli;ASL Napoli 1 Centro
+PAZ01780;M;1984-11-28;Napoli;ASL Napoli 1 Centro
+PAZ01781;M;1981-04-08;Caserta;ASL Caserta
+PAZ01782;F;2007-04-18;Sant'Anastasia;ASL Napoli 3 Sud
+PAZ01783;F;24/03/2004;Afragola;ASL Napoli 2 Nord
+PAZ01784;F;1950-07-28;Pagani;ASL Salerno
+PAZ01785;M;1969-10-09;Villaricca;ASL Napoli 2 Nord
+PAZ01786;M;1950-06-01;San Nicola Baronia;ASL Avellino
+PAZ01787;M;2004-08-22;Arzano;ASL Napoli 2 Nord
+PAZ01788;M;1966-08-08;Napoli;ASL Napoli 1 Centro
+PAZ01789;F;1974-02-22;Bucciano;ASL Benevento
+PAZ01790;M;1968-05-15;Napoli;ASL Napoli 1 Centro
+PAZ01791;F;1999-12-20;Arzano;ASL Napoli 2 Nord
+PAZ01792;F;1958-02-19;Salerno;ASL Salerno
+PAZ01793;M;1953-02-20;Afragola;ASL Napoli 2 Nord
+PAZ01794;M;1976-11-27;Napoli;ASL Napoli 1 Centro
+PAZ01795;F;14/05/1980;Napoli;ASL Napoli 1 Centro
+PAZ01796;M;1967-04-16;Napoli;ASL Napoli 1 Centro
+PAZ01797;F;24/04/1971;Benevento;ASL Benevento
+PAZ01798;M;1943-12-10;Marigliano;ASL Napoli 3 Sud
+PAZ01799;F;1971-04-06;Scafati;ASL Salerno
+PAZ01800;M;1944-08-09;Napoli;ASL Napoli 1 Centro
+PAZ01801;M;2014-05-12;Napoli;ASL Napoli 1 Centro
+PAZ01802;F;1987-08-16;Napoli;ASL Napoli 1 Centro
+PAZ01803;M;1943-05-26;Pagani;ASL Salerno
+PAZ01804;M;1950-07-10;Capua;ASL Caserta
+PAZ01805;M;1958-06-09;Nola;ASL Napoli 3 Sud
+PAZ01806;F;1993-11-15;Mariglianella;ASL Napoli 3 Sud
+PAZ01807;M;1975-01-16;Caivano;ASL Napoli 2 Nord
+PAZ01808;M;14/05/1979;Sant'Egidio del Monte Albino;ASL Salerno
+PAZ01809;F;1958-12-02;Napoli;ASL Napoli 1 Centro
+PAZ01810;M;1982-03-03;Bacoli;ASL Napoli 2 Nord
+PAZ01811;M;1989-06-01;Napoli;ASL Napoli 1 Centro
+PAZ01812;M;03/12/1974;Cardito;ASL Napoli 2 Nord
+PAZ01813;M;1983-03-10;San Paolo Bel Sito;ASL Napoli 3 Sud
+PAZ01814;F;09/03/1978;Pratola Serra;ASL Avellino
+PAZ01815;M;1996-03-31;Roccarainola;ASL Napoli 3 Sud
+PAZ01816;M;1967-02-08;Casapulla;ASL Caserta
+PAZ01817;F;1982-09-16;San Giorgio a Cremano;ASL Napoli 3 Sud
+PAZ01818;M;2000-04-08;Casoria;ASL Napoli 2 Nord
+PAZ01819;M;2000-12-11;Gragnano;ASL Napoli 3 Sud
+PAZ01820;F;1985-06-07;Portici;ASL Napoli 3 Sud
+PAZ01821;F;1962-09-16;Eboli;ASL Salerno
+PAZ01822;M;2012-09-28;Pontecagnano Faiano;ASL Salerno
+PAZ01823;F;1967-07-12;Frigento;ASL Avellino
+PAZ01824;M;1962-09-23;Castel Volturno;ASL Caserta
+PAZ01825;F;1962-07-26;Salerno;ASL Salerno
+PAZ01826;F;1988-08-03;Mondragone;ASL Caserta
+PAZ01827;F;1966-12-25;Avellino;ASL Avellino
+PAZ01828;F;1960-11-27;Arzano;ASL Napoli 2 Nord
+PAZ01829;M;1964-01-03;Arzano;ASL Napoli 2 Nord
+PAZ01830;M;08/09/1974;Napoli;ASL Napoli 1 Centro
+PAZ01831;F;1961-08-11;Napoli;ASL Napoli 1 Centro
+PAZ01832;F;1960-03-28;Solopaca;ASL Benevento
+PAZ01833;F;1997-03-05;San Marcellino;ASL Caserta
+PAZ01834;M;1975-05-13;Avellino;ASL Avellino
+PAZ01835;F;1979-05-04;Bacoli;ASL Napoli 2 Nord
+PAZ01836;F;1959-03-18;San Felice a Cancello;ASL Caserta
+PAZ01837;M;2019-08-05;Napoli;ASL Napoli 1 Centro
+PAZ01838;M;1981-06-15;Morcone;ASL Benevento
+PAZ01839;F;1985-07-06;Napoli;ASL Napoli 1 Centro
+PAZ01840;F;1979-06-04;Ricigliano;ASL Salerno
+PAZ01841;M;1952-06-13;Saviano;ASL Napoli 3 Sud
+PAZ01842;M;1970-11-18;Castellammare di Stabia;ASL Napoli 3 Sud
+PAZ01843;F;1947-01-24;Eboli;ASL Salerno
+PAZ01844;M;1959-11-27;Bonea;ASL Benevento
+PAZ01845;M;1984-08-06;Napoli;ASL Napoli 1 Centro
+PAZ01846;F;1997-09-12;Napoli;ASL Napoli 1 Centro
+PAZ01847;M;1979-05-23;Bisaccia;ASL Avellino
+PAZ01848;M;2010-12-12;Crispano;ASL Napoli 2 Nord
+PAZ01849;F;1981-07-03;Massa Lubrense;ASL Napoli 3 Sud
+PAZ01850;F;1979-10-01;Somma Vesuviana;ASL Napoli 3 Sud
+PAZ01851;M;1958-11-01;Solofra;ASL Avellino
+PAZ01852;M;1972-12-15;Battipaglia;ASL Salerno
+PAZ01853;F;1965-09-17;Casaluce;ASL Caserta
+PAZ01854;F;1969-09-02;Morcone;ASL Benevento
+PAZ01855;F;2007-09-12;Napoli;ASL Napoli 1 Centro
+PAZ01856;F;2007-07-09;Ercolano;ASL Napoli 3 Sud
+PAZ01857;M;16/07/1974;Casamicciola Terme;ASL Napoli 2 Nord
+PAZ01858;M;1976-08-16;Padula;ASL Salerno
+PAZ01859;M;1998-12-08;Napoli;ASL Napoli 1 Centro
+PAZ01860;M;2010-09-19;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ01861;M;1957-02-16;Arzano;ASL Napoli 2 Nord
+PAZ01862;F;1991-11-14;Napoli;ASL Napoli 1 Centro
+PAZ01863;M;1958-05-13;Ascea;ASL Salerno
+PAZ01864;M;1948-03-16;Mercogliano;ASL Avellino
+PAZ01865;M;1972-08-05;Napoli;ASL Napoli 1 Centro
+PAZ01866;F;1986-09-21;Napoli;ASL Napoli 1 Centro
+PAZ01867;M;1975-01-15;Montoro;ASL Avellino
+PAZ01868;M;2017-04-14;Eboli;ASL Salerno
+PAZ01869;F;22/04/1950;Avellino;ASL Avellino
+PAZ01870;M;1948-02-26;Salerno;ASL Salerno
+PAZ01871;F;2019-04-16;Avellino;ASL Avellino
+PAZ01872;F;2006-05-02;Pannarano;ASL Benevento
+PAZ01873;F;2003-01-05;Acerra;ASL Napoli 2 Nord
+PAZ01874;F;1971-05-09;Napoli;ASL Napoli 1 Centro
+PAZ01875;F;1964-09-22;Castellammare di Stabia;ASL Napoli 3 Sud
+PAZ01876;F;1988-03-09;Paternopoli;ASL Avellino
+PAZ01877;M;1992-08-09;Frattaminore;ASL Napoli 2 Nord
+PAZ01878;F;1974-07-03;Montecorvino Rovella;ASL Salerno
+PAZ01879;F;1952-12-11;Arzano;ASL Napoli 2 Nord
+PAZ01880;M;1946-01-09;Frattaminore;ASL Napoli 2 Nord
+PAZ01881;F;1954-05-21;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ01882;M;1957-06-14;Napoli;ASL Napoli 1 Centro
+PAZ01883;M;1991-06-23;Sala Consilina;ASL Salerno
+PAZ01884;F;1947-10-23;Portici;ASL Napoli 3 Sud
+PAZ01885;M;1955-05-12;Fisciano;ASL Salerno
+PAZ01886;F;1988-03-01;Frattamaggiore;ASL Napoli 2 Nord
+PAZ01887;F;1994-11-02;Boscoreale;ASL Napoli 3 Sud
+PAZ01888;F;1958-12-27;Comiziano;ASL Napoli 3 Sud
+PAZ01889;F;1977-07-16;Mercato San Severino;ASL Salerno
+PAZ01890;F;2003-07-11;Somma Vesuviana;ASL Napoli 3 Sud
+PAZ01891;M;1969-08-02;Frigento;ASL Avellino
+PAZ01892;F;1984-01-21;Ischia;ASL Napoli 2 Nord
+PAZ01893;F;1974-09-18;Quarto;ASL Napoli 2 Nord
+PAZ01894;M;1942-04-02;Cava de' Tirreni;ASL Salerno
+PAZ01895;M;1943-01-06;Nocera Superiore;ASL Salerno
+PAZ01896;M;1980-08-29;Benevento;ASL Benevento
+PAZ01897;M;1952-10-02;Rotondi;ASL Avellino
+PAZ01898;F;19/07/1958;Lusciano;ASL Caserta
+PAZ01899;F;1969-05-06;Arzano;ASL Napoli 2 Nord
+PAZ01900;F;1981-05-25;Sarno;ASL Salerno
+PAZ01901;M;1969-10-06;Lusciano;ASL Caserta
+PAZ01902;M;1967-09-04;Avellino;ASL Avellino
+PAZ01903;M;1969-12-28;Salerno;ASL Salerno
+PAZ01904;M;1991-08-09;Boscoreale;ASL Napoli 3 Sud
+PAZ01905;F;1946-06-26;Napoli;ASL Napoli 1 Centro
+PAZ01906;F;1947-09-22;San Giorgio a Cremano;ASL Napoli 3 Sud
+PAZ01907;F;1999-08-20;Aversa;ASL Caserta
+PAZ01908;F;1960-02-11;Napoli;ASL Napoli 1 Centro
+PAZ01909;F;1964-11-12;Monteforte Irpino;ASL Avellino
+PAZ01910;M;1991-10-20;Maddaloni;ASL Caserta
+PAZ01911;M;1952-08-29;Cercola;ASL Napoli 3 Sud
+PAZ01912;F;1952-12-01;Napoli;ASL Napoli 1 Centro
+PAZ01913;M;1970-05-14;Sassano;ASL Salerno
+PAZ01914;F;1947-05-12;San Giorgio a Cremano;ASL Napoli 3 Sud
+PAZ01915;F;1976-03-10;Grumo Nevano;ASL Napoli 2 Nord
+PAZ01916;F;1982-09-13;Aversa;ASL Caserta
+PAZ01917;F;1975-05-31;Torre Annunziata;ASL Napoli 3 Sud
+PAZ01918;M;2000-02-08;Napoli;ASL Napoli 1 Centro
+PAZ01919;F;1969-04-23;Marano di Napoli;ASL Napoli 2 Nord
+PAZ01920;M;1974-02-20;Tufino;ASL Napoli 3 Sud
+PAZ01921;F;1972-09-10;Torre del Greco;ASL Napoli 3 Sud
+PAZ01922;F;1970-02-16;Montecorvino Pugliano;ASL Salerno
+PAZ01923;M;1993-07-17;Trentola Ducenta;ASL Caserta
+PAZ01924;F;02/08/1984;Napoli;ASL Napoli 1 Centro
+PAZ01925;F;1979-01-11;Avellino;ASL Avellino
+PAZ01926;F;1958-08-22;Marano di Napoli;ASL Napoli 2 Nord
+PAZ01927;M;1946-10-15;San Giorgio a Cremano;ASL Napoli 3 Sud
+PAZ01928;F;1948-04-08;Castiglione del Genovesi;ASL Salerno
+PAZ01929;M;1956-04-22;Napoli;ASL Napoli 1 Centro
+PAZ01930;M;1965-09-26;Salerno;ASL Salerno
+PAZ01931;M;2002-07-18;Meta;ASL Napoli 3 Sud
+PAZ01932;F;1964-09-01;Napoli;ASL Napoli 1 Centro
+PAZ01933;M;20/11/1976;Napoli;ASL Napoli 1 Centro
+PAZ01934;M;1988-08-30;Torre del Greco;ASL Napoli 3 Sud
+PAZ01935;M;2011-11-18;Roccarainola;ASL Napoli 3 Sud
+PAZ01936;M;1982-08-22;Napoli;ASL Napoli 1 Centro
+PAZ01937;M;1953-07-31;Forio;ASL Napoli 2 Nord
+PAZ01938;M;1970-01-19;Mariglianella;ASL Napoli 3 Sud
+PAZ01939;M;1952-06-08;Napoli;ASL Napoli 1 Centro
+PAZ01940;M;1955-11-06;Napoli;ASL Napoli 1 Centro
+PAZ01941;F;1965-01-13;Capua;ASL Caserta
+PAZ01942;F;1951-06-25;Francolise;ASL Caserta
+PAZ01943;F;2001-01-06;Napoli;ASL Napoli 1 Centro
+PAZ01944;M;1946-07-16;Maddaloni;ASL Caserta
+PAZ01945;M;1941-11-17;Napoli;ASL Napoli 1 Centro
+PAZ01946;F;1968-10-08;Teora;ASL Avellino
+PAZ01947;M;1974-05-11;Prata di Principato Ultra;ASL Avellino
+PAZ01948;M;1953-01-24;San Gennaro Vesuviano;ASL Napoli 3 Sud
+PAZ01949;F;04/09/1958;Castellammare di Stabia;ASL Napoli 3 Sud
+PAZ01950;F;1954-08-02;Napoli;ASL Napoli 1 Centro
+PAZ01951;M;14/04/1972;Napoli;ASL Napoli 1 Centro
+PAZ01952;M;2005-11-11;Quarto;ASL Napoli 2 Nord
+PAZ01953;M;1958-05-18;Maddaloni;ASL Caserta
+PAZ01954;M;1978-11-20;Capaccio Paestum;ASL Salerno
+PAZ01955;F;1953-06-19;Maddaloni;ASL Caserta
+PAZ01956;F;13/07/1949;Atripalda;ASL Avellino
+PAZ01957;M;2003-12-06;Ercolano;ASL Napoli 3 Sud
+PAZ01958;F;27/12/1962;Barano d'Ischia;ASL Napoli 2 Nord
+PAZ01959;M;1976-11-23;Grumo Nevano;ASL Napoli 2 Nord
+PAZ01960;F;1945-05-23;Casalnuovo di Napoli;ASL Napoli 2 Nord
+PAZ01961;M;2001-07-19;Napoli;ASL Napoli 1 Centro
+PAZ01962;F;1976-02-03;San Felice a Cancello;ASL Caserta
+PAZ01963;F;1963-10-27;Angri;ASL Salerno
+PAZ01964;M;1985-08-16;Amalfi;ASL Salerno
+PAZ01965;F;1985-10-19;Portici;ASL Napoli 3 Sud
+PAZ01966;M;1979-12-05;Napoli;ASL Napoli 1 Centro
+PAZ01967;F;1985-01-16;Cicciano;ASL Napoli 3 Sud
+PAZ01968;F;1985-08-21;Napoli;ASL Napoli 1 Centro
+PAZ01969;F;1976-12-03;Villaricca;ASL Napoli 2 Nord
+PAZ01970;M;1967-10-23;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ01971;F;1993-02-25;Poggiomarino;ASL Napoli 3 Sud
+PAZ01972;M;1951-12-27;Mariglianella;ASL Napoli 3 Sud
+PAZ01973;F;23/01/1999;Santa Maria Capua Vetere;ASL Caserta
+PAZ01974;F;1973-12-29;Sarno;ASL Salerno
+PAZ01975;M;1979-05-08;Napoli;ASL Napoli 1 Centro
+PAZ01976;F;1978-08-17;Torre Annunziata;ASL Napoli 3 Sud
+PAZ01977;F;1971-01-28;Napoli;ASL Napoli 1 Centro
+PAZ01978;F;1961-07-05;Montecorvino Rovella;ASL Salerno
+PAZ01979;F;1961-07-13;Monte di Procida;ASL Napoli 2 Nord
+PAZ01980;F;1966-07-24;Monteforte Irpino;ASL Avellino
+PAZ01981;M;1960-04-20;Volla;ASL Napoli 3 Sud
+PAZ01982;M;1956-09-30;Castellammare di Stabia;ASL Napoli 3 Sud
+PAZ01983;M;2005-09-14;Faicchio;ASL Benevento
+PAZ01984;M;1983-12-27;Calvizzano;ASL Napoli 2 Nord
+PAZ01985;F;1980-03-14;Pozzuoli;ASL Napoli 2 Nord
+PAZ01986;F;1971-07-13;Salerno;ASL Salerno
+PAZ01987;F;1984-05-04;San Giuseppe Vesuviano;ASL Napoli 3 Sud
+PAZ01988;M;2018-01-28;Villaricca;ASL Napoli 2 Nord
+PAZ01989;F;15/12/1978;Marano di Napoli;ASL Napoli 2 Nord
+PAZ01990;M;1952-08-23;Napoli;ASL Napoli 1 Centro
+PAZ01991;M;1957-01-14;Pagani;ASL Salerno
+PAZ01992;M;16/06/2014;Capaccio Paestum;ASL Salerno
+PAZ01993;F;1954-04-12;Bellona;ASL Caserta
+PAZ01994;F;1975-01-08;Montoro;ASL Avellino
+PAZ01995;F;1943-11-21;Sassinoro;ASL Benevento
+PAZ01996;M;1999-07-27;Tora e Piccilli;ASL Caserta
+PAZ01997;M;1997-07-28;Napoli;ASL Napoli 1 Centro
+PAZ01998;F;1986-10-13;Lacco Ameno;ASL Napoli 2 Nord
+PAZ01999;M;2013-03-18;Quarto;ASL Napoli 2 Nord
+PAZ02000;M;1959-07-19;Cervinara;ASL Avellino
+PAZ02001;F;1957-07-28;Napoli;ASL Napoli 1 Centro
+PAZ02002;M;1948-10-28;Crispano;ASL Napoli 2 Nord
+PAZ02003;M;1948-09-09;Minori;ASL Salerno
+PAZ02004;M;1959-11-08;Brusciano;ASL Napoli 3 Sud
+PAZ02005;F;01/04/1942;Cervinara;ASL Avellino
+PAZ02006;M;2022-05-23;Napoli;ASL Napoli 1 Centro
+PAZ02007;F;1966-08-10;Grumo Nevano;ASL Napoli 2 Nord
+PAZ02008;F;1972-06-14;Avellino;ASL Avellino
+PAZ02009;F;2008-07-07;Sant'Egidio del Monte Albino;ASL Salerno
+PAZ02010;M;1976-06-18;Pozzuoli;ASL Napoli 2 Nord
+PAZ02011;M;1973-06-21;Napoli;ASL Napoli 1 Centro
+PAZ02012;M;2018-04-02;Battipaglia;ASL Salerno
+PAZ02013;F;1976-07-05;Napoli;ASL Napoli 1 Centro
+PAZ02014;F;1985-10-02;Palma Campania;ASL Napoli 3 Sud
+PAZ02015;M;1979-03-27;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ02016;F;1998-06-21;Acerra;ASL Napoli 2 Nord
+PAZ02017;M;2013-10-11;Arzano;ASL Napoli 2 Nord
+PAZ02018;F;1952-12-26;Sorrento;ASL Napoli 3 Sud
+PAZ02019;F;1962-04-23;Napoli;ASL Napoli 1 Centro
+PAZ02020;M;1977-02-18;Striano;ASL Napoli 3 Sud
+PAZ02021;F;1969-04-30;Castelfranci;ASL Avellino
+PAZ02022;M;2022-11-25;Casoria;ASL Napoli 2 Nord
+PAZ02023;F;2006-04-07;Pozzuoli;ASL Napoli 2 Nord
+PAZ02024;M;1985-10-16;Venticano;ASL Avellino
+PAZ02025;F;1951-03-11;Napoli;ASL Napoli 1 Centro
+PAZ02026;M;1979-08-17;Meta;ASL Napoli 3 Sud
+PAZ02027;M;31/03/1977;Atripalda;ASL Avellino
+PAZ02028;F;1981-06-09;Napoli;ASL Napoli 1 Centro
+PAZ02029;F;1970-11-17;Napoli;ASL Napoli 1 Centro
+PAZ02030;F;1974-10-14;San Felice a Cancello;ASL Caserta
+PAZ02031;M;1949-10-31;Ariano Irpino;ASL Avellino
+PAZ02032;M;16/10/1976;Napoli;ASL Napoli 1 Centro
+PAZ02033;F;1960-02-08;Napoli;ASL Napoli 1 Centro
+PAZ02034;M;1954-05-16;Casandrino;ASL Napoli 2 Nord
+PAZ02035;F;1976-11-08;Napoli;ASL Napoli 1 Centro
+PAZ02036;F;24/01/1950;Forio;ASL Napoli 2 Nord
+PAZ02037;F;1966-12-28;Nola;ASL Napoli 3 Sud
+PAZ02038;M;1998-09-27;Melito di Napoli;ASL Napoli 2 Nord
+PAZ02039;F;1976-10-13;Napoli;ASL Napoli 1 Centro
+PAZ02040;M;1958-03-04;Pagani;ASL Salerno
+PAZ02041;F;1962-12-24;Pozzuoli;ASL Napoli 2 Nord
+PAZ02042;M;1974-09-17;Salerno;ASL Salerno
+PAZ02043;M;1958-03-19;Qualiano;ASL Napoli 2 Nord
+PAZ02044;M;1973-03-08;Capodrise;ASL Caserta
+PAZ02045;F;1985-06-11;Avellino;ASL Avellino
+PAZ02046;M;1971-04-09;Casavatore;ASL Napoli 2 Nord
+PAZ02047;F;1952-09-11;Napoli;ASL Napoli 1 Centro
+PAZ02048;F;1956-07-26;Grumo Nevano;ASL Napoli 2 Nord
+PAZ02049;F;1955-01-15;Benevento;ASL Benevento
+PAZ02050;M;2003-12-05;Capaccio Paestum;ASL Salerno
+PAZ02051;M;15/07/2008;Volla;ASL Napoli 3 Sud
+PAZ02052;F;1946-12-03;Corleto Monforte;ASL Salerno
+PAZ02053;M;2016-08-29;Melito di Napoli;ASL Napoli 2 Nord
+PAZ02054;M;2001-10-22;Aversa;ASL Caserta
+PAZ02055;M;1981-06-04;Salerno;ASL Salerno
+PAZ02056;M;1958-02-05;Napoli;ASL Napoli 1 Centro
+PAZ02057;F;1985-03-02;Napoli;ASL Napoli 1 Centro
+PAZ02058;M;1954-06-21;Scafati;ASL Salerno
+PAZ02059;F;1961-04-20;Cava de' Tirreni;ASL Salerno
+PAZ02060;F;1967-10-25;San Giorgio a Cremano;ASL Napoli 3 Sud
+PAZ02061;M;1985-07-24;Ercolano;ASL Napoli 3 Sud
+PAZ02062;M;1966-06-07;Castellammare di Stabia;ASL Napoli 3 Sud
+PAZ02063;F;1969-12-29;Salerno;ASL Salerno
+PAZ02064;M;1952-02-15;Napoli;ASL Napoli 1 Centro
+PAZ02065;M;2011-06-11;Massa di Somma;ASL Napoli 3 Sud
+PAZ02066;F;1946-01-08;Mercogliano;ASL Avellino
+PAZ02067;F;1969-08-19;Salerno;ASL Salerno
+PAZ02068;F;2024-04-04;Montoro;ASL Avellino
+PAZ02069;M;1985-03-29;Pompei;ASL Napoli 3 Sud
+PAZ02070;M;1981-02-04;Salerno;ASL Salerno
+PAZ02071;F;1966-12-22;Nola;ASL Napoli 3 Sud
+PAZ02072;M;2016-01-09;Napoli;ASL Napoli 1 Centro
+PAZ02073;M;1942-02-16;Battipaglia;ASL Salerno
+PAZ02074;F;1979-02-11;Pontecagnano Faiano;ASL Salerno
+PAZ02075;F;1982-01-31;Benevento;ASL Benevento
+PAZ02076;F;1975-06-08;Battipaglia;ASL Salerno
+PAZ02077;M;2011-07-07;Sant'Andrea di Conza;ASL Avellino
+PAZ02078;F;1961-12-28;Ponte;ASL Benevento
+PAZ02079;M;1945-06-10;Giano Vetusto;ASL Caserta
+PAZ02080;F;1963-09-24;Pomigliano d'Arco;ASL Napoli 3 Sud
+PAZ02081;M;1945-11-22;Acerra;ASL Napoli 2 Nord
+PAZ02082;F;1954-12-03;Boscotrecase;ASL Napoli 3 Sud
+PAZ02083;F;2008-05-07;Napoli;ASL Napoli 1 Centro
+PAZ02084;M;1950-01-11;Macerata Campania;ASL Caserta
+PAZ02085;F;1993-12-01;Napoli;ASL Napoli 1 Centro
+PAZ02086;F;1961-11-18;Casoria;ASL Napoli 2 Nord
+PAZ02087;M;1969-10-01;Barano d'Ischia;ASL Napoli 2 Nord
+PAZ02088;M;1953-12-13;Napoli;ASL Napoli 1 Centro
+PAZ02089;M;02/08/1952;Napoli;ASL Napoli 1 Centro
+PAZ02090;F;1950-01-24;Benevento;ASL Benevento
+PAZ02091;F;1999-03-07;Caivano;ASL Napoli 2 Nord
+PAZ02092;F;1979-05-14;Salerno;ASL Salerno
+PAZ02093;M;1948-05-05;Somma Vesuviana;ASL Napoli 3 Sud
+PAZ02094;F;1981-02-26;Boscotrecase;ASL Napoli 3 Sud
+PAZ02095;F;1977-02-06;Quarto;ASL Napoli 2 Nord
+PAZ02096;F;17/08/1970;Serino;ASL Avellino
+PAZ02097;M;1979-05-27;Afragola;ASL Napoli 2 Nord
+PAZ02098;F;1963-04-18;Aquilonia;ASL Avellino
+PAZ02099;M;2002-11-04;Boscotrecase;ASL Napoli 3 Sud
+PAZ02100;M;1967-07-03;Casoria;ASL Napoli 2 Nord
+PAZ02101;F;2001-11-15;Marano di Napoli;ASL Napoli 2 Nord
+PAZ02102;M;1999-12-12;Napoli;ASL Napoli 1 Centro
+PAZ02103;F;1974-04-25;Vairano Patenora;ASL Caserta
+PAZ02104;M;2024-07-09;Grottolella;ASL Avellino
+PAZ02105;F;1998-06-28;Frattamaggiore;ASL Napoli 2 Nord
+PAZ02106;M;1981-05-06;Napoli;ASL Napoli 1 Centro
+PAZ02107;M;2021-05-25;Napoli;ASL Napoli 1 Centro
+PAZ02108;M;1969-05-03;Frattamaggiore;ASL Napoli 2 Nord
+PAZ02109;M;2022-06-14;Frattamaggiore;ASL Napoli 2 Nord
+PAZ02110;F;1992-09-14;Napoli;ASL Napoli 1 Centro
+PAZ02111;M;1952-11-12;Mercato San Severino;ASL Salerno
+PAZ02112;F;1952-06-29;Cardito;ASL Napoli 2 Nord
+PAZ02113;M;1994-07-12;Giffoni Valle Piana;ASL Salerno
+PAZ02114;F;1977-06-25;Vairano Patenora;ASL Caserta
+PAZ02115;M;20/06/1951;Salerno;ASL Salerno
+PAZ02116;M;1953-11-23;Torre del Greco;ASL Napoli 3 Sud
+PAZ02117;F;1969-11-30;Benevento;ASL Benevento
+PAZ02118;M;2009-12-29;Casoria;ASL Napoli 2 Nord
+PAZ02119;M;1963-07-27;San Giuseppe Vesuviano;ASL Napoli 3 Sud
+PAZ02120;F;1985-01-09;Portici;ASL Napoli 3 Sud
+PAZ02121;M;1969-01-16;Procida;ASL Napoli 2 Nord
+PAZ02122;M;1974-10-08;Cercola;ASL Napoli 3 Sud
+PAZ02123;F;1964-02-08;Corbara;ASL Salerno
+PAZ02124;M;1992-05-17;Trecase;ASL Napoli 3 Sud
+PAZ02125;F;1960-02-23;Mirabella Eclano;ASL Avellino
+PAZ02126;M;1975-12-30;Napoli;ASL Napoli 1 Centro
+PAZ02127;M;1968-01-09;Ariano Irpino;ASL Avellino
+PAZ02128;M;1966-10-16;Frattamaggiore;ASL Napoli 2 Nord
+PAZ02129;F;1969-09-30;Caivano;ASL Napoli 2 Nord
+PAZ02130;M;1974-03-06;Pozzuoli;ASL Napoli 2 Nord
+PAZ02131;M;1959-09-06;Melito di Napoli;ASL Napoli 2 Nord
+PAZ02132;M;1953-09-13;Cava de' Tirreni;ASL Salerno
+PAZ02133;F;1968-10-28;Avellino;ASL Avellino
+PAZ02134;M;1980-09-08;Montoro;ASL Avellino
+PAZ02135;F;1982-08-24;Bacoli;ASL Napoli 2 Nord
+PAZ02136;M;1982-08-24;Acerra;ASL Napoli 2 Nord
+PAZ02137;F;1973-08-06;Casalnuovo di Napoli;ASL Napoli 2 Nord
+PAZ02138;F;1959-05-26;Marcianise;ASL Caserta
+PAZ02139;F;1966-11-08;Pontecagnano Faiano;ASL Salerno
+PAZ02140;M;2001-02-12;Acerra;ASL Napoli 2 Nord
+PAZ02141;F;2022-07-24;Pago del Vallo di Lauro;ASL Avellino
+PAZ02142;F;1968-10-03;Barano d'Ischia;ASL Napoli 2 Nord
+PAZ02143;M;1988-04-07;Forchia;ASL Benevento
+PAZ02144;F;1945-03-18;Bacoli;ASL Napoli 2 Nord
+PAZ02145;M;1958-02-02;Caserta;ASL Caserta
+PAZ02146;M;1957-06-01;Taurasi;ASL Avellino
+PAZ02147;M;1966-08-18;Napoli;ASL Napoli 1 Centro
+PAZ02148;F;1959-02-09;Napoli;ASL Napoli 1 Centro
+PAZ02149;M;1979-10-19;Casaluce;ASL Caserta
+PAZ02150;M;1989-11-29;Battipaglia;ASL Salerno
+PAZ02151;M;1994-02-05;Mercogliano;ASL Avellino
+PAZ02152;M;1945-05-14;Santa Maria a Vico;ASL Caserta
+PAZ02153;M;2012-10-10;Napoli;ASL Napoli 1 Centro
+PAZ02154;M;1992-03-06;Atripalda;ASL Avellino
+PAZ02155;M;18/12/2012;Boscoreale;ASL Napoli 3 Sud
+PAZ02156;M;2010-10-18;Sant'Angelo d'Alife;ASL Caserta
+PAZ02157;F;1975-11-27;Casoria;ASL Napoli 2 Nord
+PAZ02158;F;1949-04-09;Avellino;ASL Avellino
+PAZ02159;F;1988-04-11;Crispano;ASL Napoli 2 Nord
+PAZ02160;F;2002-01-20;Pontecagnano Faiano;ASL Salerno
+PAZ02161;M;1965-06-27;Marcianise;ASL Caserta
+PAZ02162;M;1957-03-16;Buonabitacolo;ASL Salerno
+PAZ02163;M;2010-04-10;Montefalcone di Val Fortore;ASL Benevento
+PAZ02164;F;1967-02-06;Casoria;ASL Napoli 2 Nord
+PAZ02165;M;1965-05-20;Gioia Sannitica;ASL Caserta
+PAZ02166;M;1983-08-12;Casavatore;ASL Napoli 2 Nord
+PAZ02167;M;1970-12-17;Castellammare di Stabia;ASL Napoli 3 Sud
+PAZ02168;F;1979-09-26;Gragnano;ASL Napoli 3 Sud
+PAZ02169;M;2017-08-04;Salerno;ASL Salerno
+PAZ02170;F;13/07/1976;Aversa;ASL Caserta
+PAZ02171;F;1964-05-01;Montecalvo Irpino;ASL Avellino
+PAZ02172;F;1960-11-14;Lettere;ASL Napoli 3 Sud
+PAZ02173;M;1961-11-21;Mugnano di Napoli;ASL Napoli 2 Nord
+PAZ02174;F;1984-07-04;Napoli;ASL Napoli 1 Centro
+PAZ02175;M;2006-09-26;Bracigliano;ASL Salerno
+PAZ02176;M;1980-02-06;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ02177;F;1958-06-08;Napoli;ASL Napoli 1 Centro
+PAZ02178;M;2014-11-03;San Mauro la Bruca;ASL Salerno
+PAZ02179;M;1999-05-20;Napoli;ASL Napoli 1 Centro
+PAZ02180;F;1970-07-07;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ02181;M;24/09/1957;Napoli;ASL Napoli 1 Centro
+PAZ02182;F;1973-09-04;Acerra;ASL Napoli 2 Nord
+PAZ02183;F;1961-10-07;Flumeri;ASL Avellino
+PAZ02184;F;1947-11-22;Napoli;ASL Napoli 1 Centro
+PAZ02185;M;2020-05-11;Amalfi;ASL Salerno
+PAZ02186;F;2006-07-24;Napoli;ASL Napoli 1 Centro
+PAZ02187;F;1985-01-18;Napoli;ASL Napoli 1 Centro
+PAZ02188;M;1991-04-05;Napoli;ASL Napoli 1 Centro
+PAZ02189;M;1996-02-09;San Giorgio del Sannio;ASL Benevento
+PAZ02190;M;1977-03-02;Grumo Nevano;ASL Napoli 2 Nord
+PAZ02191;F;1971-05-15;Pontecagnano Faiano;ASL Salerno
+PAZ02192;F;1953-12-14;Napoli;ASL Napoli 1 Centro
+PAZ02193;F;1971-10-07;Ottaviano;ASL Napoli 3 Sud
+PAZ02194;M;2004-10-02;Napoli;ASL Napoli 1 Centro
+PAZ02195;M;1986-02-24;San Sebastiano al Vesuvio;ASL Napoli 3 Sud
+PAZ02196;F;1971-04-02;San Sebastiano al Vesuvio;ASL Napoli 3 Sud
+PAZ02197;M;1977-01-29;San Leucio del Sannio;ASL Benevento
+PAZ02198;M;1993-12-21;Avellino;ASL Avellino
+PAZ02199;M;30/09/1981;Giffoni Sei Casali;ASL Salerno
+PAZ02200;M;1983-09-18;Napoli;ASL Napoli 1 Centro
+PAZ02201;M;1953-05-11;Afragola;ASL Napoli 2 Nord
+PAZ02202;M;2008-05-31;Qualiano;ASL Napoli 2 Nord
+PAZ02203;F;1945-03-07;Cetara;ASL Salerno
+PAZ02204;M;1971-04-08;Boscoreale;ASL Napoli 3 Sud
+PAZ02205;M;1975-06-14;Lioni;ASL Avellino
+PAZ02206;F;1978-06-16;Napoli;ASL Napoli 1 Centro
+PAZ02207;M;1964-08-13;Castellammare di Stabia;ASL Napoli 3 Sud
+PAZ02208;M;1995-09-07;Portici;ASL Napoli 3 Sud
+PAZ02209;F;1964-11-08;Torre del Greco;ASL Napoli 3 Sud
+PAZ02210;M;1976-05-05;Napoli;ASL Napoli 1 Centro
+PAZ02211;M;1965-10-05;Roccarainola;ASL Napoli 3 Sud
+PAZ02212;F;1962-09-22;Napoli;ASL Napoli 1 Centro
+PAZ02213;M;1974-01-27;Mariglianella;ASL Napoli 3 Sud
+PAZ02214;F;1943-07-10;Ercolano;ASL Napoli 3 Sud
+PAZ02215;M;2007-07-19;Napoli;ASL Napoli 1 Centro
+PAZ02216;F;05/11/1945;Casoria;ASL Napoli 2 Nord
+PAZ02217;M;1974-10-16;Caivano;ASL Napoli 2 Nord
+PAZ02218;M;2017-04-10;Portici;ASL Napoli 3 Sud
+PAZ02219;F;20/03/1946;Tocco Caudio;ASL Benevento
+PAZ02220;M;2000-06-23;Cercola;ASL Napoli 3 Sud
+PAZ02221;M;1947-04-24;Pozzuoli;ASL Napoli 2 Nord
+PAZ02222;F;2001-03-07;Mondragone;ASL Caserta
+PAZ02223;M;13/02/2000;Torre Annunziata;ASL Napoli 3 Sud
+PAZ02224;F;1978-08-23;Napoli;ASL Napoli 1 Centro
+PAZ02225;M;1986-07-26;Napoli;ASL Napoli 1 Centro
+PAZ02226;M;1954-02-28;Marano di Napoli;ASL Napoli 2 Nord
+PAZ02227;M;1967-10-26;Sessa Aurunca;ASL Caserta
+PAZ02228;F;1950-10-08;Napoli;ASL Napoli 1 Centro
+PAZ02229;F;1959-03-30;Benevento;ASL Benevento
+PAZ02230;M;1978-09-20;San Marzano sul Sarno;ASL Salerno
+PAZ02231;M;1979-06-14;Sarno;ASL Salerno
+PAZ02232;M;1992-07-21;Afragola;ASL Napoli 2 Nord
+PAZ02233;F;2003-02-26;Caivano;ASL Napoli 2 Nord
+PAZ02234;F;1962-04-25;Pompei;ASL Napoli 3 Sud
+PAZ02235;M;08/05/2014;Napoli;ASL Napoli 1 Centro
+PAZ02236;F;06/11/1955;Massa Lubrense;ASL Napoli 3 Sud
+PAZ02237;F;1965-09-03;Caggiano;ASL Salerno
+PAZ02238;F;1968-01-27;Napoli;ASL Napoli 1 Centro
+PAZ02239;F;04/07/1947;Sant'Anastasia;ASL Napoli 3 Sud
+PAZ02240;M;1967-01-24;San Giuseppe Vesuviano;ASL Napoli 3 Sud
+PAZ02241;F;2006-06-13;Casola di Napoli;ASL Napoli 3 Sud
+PAZ02242;M;1974-11-12;Maddaloni;ASL Caserta
+PAZ02243;M;1976-06-30;Orta di Atella;ASL Caserta
+PAZ02244;F;1956-11-16;Napoli;ASL Napoli 1 Centro
+PAZ02245;M;2013-10-06;San Giorgio a Cremano;ASL Napoli 3 Sud
+PAZ02246;M;12/11/1968;Portici;ASL Napoli 3 Sud
+PAZ02247;M;1983-08-23;Pomigliano d'Arco;ASL Napoli 3 Sud
+PAZ02248;F;2002-02-06;Napoli;ASL Napoli 1 Centro
+PAZ02249;F;1971-08-24;Sant'Angelo d'Alife;ASL Caserta
+PAZ02250;M;1944-06-21;Nocera Superiore;ASL Salerno
+PAZ02251;F;1971-03-12;Napoli;ASL Napoli 1 Centro
+PAZ02252;F;1971-09-04;Bacoli;ASL Napoli 2 Nord
+PAZ02253;F;20/01/1978;Cava de' Tirreni;ASL Salerno
+PAZ02254;M;26/11/2001;Gragnano;ASL Napoli 3 Sud
+PAZ02255;F;1968-01-29;Pozzuoli;ASL Napoli 2 Nord
+PAZ02256;F;2002-12-06;Acerra;ASL Napoli 2 Nord
+PAZ02257;M;1965-01-18;Atena Lucana;ASL Salerno
+PAZ02258;M;21/08/1958;Marigliano;ASL Napoli 3 Sud
+PAZ02259;F;1945-09-04;Sala Consilina;ASL Salerno
+PAZ02260;M;1982-05-17;Sant'Antimo;ASL Napoli 2 Nord
+PAZ02261;F;2008-05-20;Casoria;ASL Napoli 2 Nord
+PAZ02262;F;1962-07-27;Salerno;ASL Salerno
+PAZ02263;F;1980-03-23;Marano di Napoli;ASL Napoli 2 Nord
+PAZ02264;M;1977-09-30;Mugnano di Napoli;ASL Napoli 2 Nord
+PAZ02265;M;1994-02-09;Villaricca;ASL Napoli 2 Nord
+PAZ02266;F;1970-07-29;Casal di Principe;ASL Caserta
+PAZ02267;M;10/11/1996;Casal Velino;ASL Salerno
+PAZ02268;F;1973-03-03;Napoli;ASL Napoli 1 Centro
+PAZ02269;M;1967-02-28;Napoli;ASL Napoli 1 Centro
+PAZ02270;M;23/04/1954;Afragola;ASL Napoli 2 Nord
+PAZ02271;M;1977-11-21;Eboli;ASL Salerno
+PAZ02272;F;1952-06-26;Torre del Greco;ASL Napoli 3 Sud
+PAZ02273;M;1962-03-26;Arzano;ASL Napoli 2 Nord
+PAZ02274;F;1969-02-26;Aversa;ASL Caserta
+PAZ02275;F;2004-08-12;Casalnuovo di Napoli;ASL Napoli 2 Nord
+PAZ02276;F;2000-10-03;Napoli;ASL Napoli 1 Centro
+PAZ02277;F;1986-04-19;Afragola;ASL Napoli 2 Nord
+PAZ02278;M;1980-01-04;Scafati;ASL Salerno
+PAZ02279;M;2006-01-10;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ02280;M;1957-11-14;Capodrise;ASL Caserta
+PAZ02281;F;1959-05-19;Alvignano;ASL Caserta
+PAZ02282;M;05/11/1955;Benevento;ASL Benevento
+PAZ02283;F;03/12/1975;Padula;ASL Salerno
+PAZ02284;F;03/05/1954;Montoro;ASL Avellino
+PAZ02285;F;1965-11-24;Afragola;ASL Napoli 2 Nord
+PAZ02286;M;1988-03-31;Napoli;ASL Napoli 1 Centro
+PAZ02287;M;2004-11-19;Napoli;ASL Napoli 1 Centro
+PAZ02288;F;1960-09-14;Napoli;ASL Napoli 1 Centro
+PAZ02289;F;2005-06-02;Torre Annunziata;ASL Napoli 3 Sud
+PAZ02290;M;2002-12-14;Meta;ASL Napoli 3 Sud
+PAZ02291;F;1976-07-17;Montella;ASL Avellino
+PAZ02292;F;1988-09-03;Ceppaloni;ASL Benevento
+PAZ02293;F;1964-12-27;Torre del Greco;ASL Napoli 3 Sud
+PAZ02294;M;1986-02-21;Perdifumo;ASL Salerno
+PAZ02295;F;2001-02-16;Napoli;ASL Napoli 1 Centro
+PAZ02296;M;1966-12-08;Avellino;ASL Avellino
+PAZ02297;M;04/09/2022;Napoli;ASL Napoli 1 Centro
+PAZ02298;F;2003-05-02;Battipaglia;ASL Salerno
+PAZ02299;M;1946-08-09;Salerno;ASL Salerno
+PAZ02300;M;1974-06-17;San Valentino Torio;ASL Salerno
+PAZ02301;F;1965-01-31;Napoli;ASL Napoli 1 Centro
+PAZ02302;F;1973-01-22;San Gennaro Vesuviano;ASL Napoli 3 Sud
+PAZ02303;F;1950-09-29;Casavatore;ASL Napoli 2 Nord
+PAZ02304;F;08/02/1982;Roccarainola;ASL Napoli 3 Sud
+PAZ02305;M;11/11/1958;Santa Maria la Carità;ASL Napoli 3 Sud
+PAZ02306;M;1986-08-05;Giffoni Valle Piana;ASL Salerno
+PAZ02307;F;1959-08-30;Afragola;ASL Napoli 2 Nord
+PAZ02308;M;1948-05-03;Casalnuovo di Napoli;ASL Napoli 2 Nord
+PAZ02309;F;13/11/1986;Brusciano;ASL Napoli 3 Sud
+PAZ02310;M;2023-03-06;Capaccio Paestum;ASL Salerno
+PAZ02311;F;1968-10-27;Torre del Greco;ASL Napoli 3 Sud
+PAZ02312;M;1971-12-16;Vico Equense;ASL Napoli 3 Sud
+PAZ02313;F;1964-05-28;Torre del Greco;ASL Napoli 3 Sud
+PAZ02314;F;1974-09-05;Napoli;ASL Napoli 1 Centro
+PAZ02315;F;1977-12-13;Aversa;ASL Caserta
+PAZ02316;M;1966-07-07;Atripalda;ASL Avellino
+PAZ02317;M;2005-01-20;Napoli;ASL Napoli 1 Centro
+PAZ02318;F;1998-01-13;Ottaviano;ASL Napoli 3 Sud
+PAZ02319;F;1975-11-30;Bucciano;ASL Benevento
+PAZ02320;M;1964-02-29;Bellizzi;ASL Salerno
+PAZ02321;M;1954-06-11;Roccabascerana;ASL Avellino
+PAZ02322;M;1994-10-27;Campagna;ASL Salerno
+PAZ02323;M;1959-12-12;Montella;ASL Avellino
+PAZ02324;F;2002-06-25;Napoli;ASL Napoli 1 Centro
+PAZ02325;F;2008-09-22;Nola;ASL Napoli 3 Sud
+PAZ02326;F;1994-04-26;Parete;ASL Caserta
+PAZ02327;M;21/07/1966;Casavatore;ASL Napoli 2 Nord
+PAZ02328;F;1987-10-03;Sant'Anastasia;ASL Napoli 3 Sud
+PAZ02329;M;21/03/1961;Fisciano;ASL Salerno
+PAZ02330;F;1981-09-16;Melito di Napoli;ASL Napoli 2 Nord
+PAZ02331;F;1966-03-01;Maddaloni;ASL Caserta
+PAZ02332;M;2014-05-21;Aiello del Sabato;ASL Avellino
+PAZ02333;M;2017-10-18;Napoli;ASL Napoli 1 Centro
+PAZ02334;M;1976-09-01;Napoli;ASL Napoli 1 Centro
+PAZ02335;F;1962-12-20;Napoli;ASL Napoli 1 Centro
+PAZ02336;F;1960-09-05;San Nicola la Strada;ASL Caserta
+PAZ02337;M;1961-06-13;Scafati;ASL Salerno
+PAZ02338;F;1948-07-18;Napoli;ASL Napoli 1 Centro
+PAZ02339;M;1953-11-25;Giffoni Valle Piana;ASL Salerno
+PAZ02340;F;1980-03-03;Benevento;ASL Benevento
+PAZ02341;M;1950-06-24;Vico Equense;ASL Napoli 3 Sud
+PAZ02342;F;1973-07-31;Napoli;ASL Napoli 1 Centro
+PAZ02343;F;1980-12-27;Napoli;ASL Napoli 1 Centro
+PAZ02344;M;2004-02-18;Rotondi;ASL Avellino
+PAZ02345;F;1949-04-23;Benevento;ASL Benevento
+PAZ02346;F;1954-09-23;Napoli;ASL Napoli 1 Centro
+PAZ02347;M;2014-01-27;Caserta;ASL Caserta
+PAZ02348;M;1945-03-12;Napoli;ASL Napoli 1 Centro
+PAZ02349;M;21/09/1967;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ02350;F;1969-07-21;Sarno;ASL Salerno
+PAZ02351;F;1952-09-12;Mercato San Severino;ASL Salerno
+PAZ02352;F;1949-10-27;Pomigliano d'Arco;ASL Napoli 3 Sud
+PAZ02353;M;2006-12-07;Acerra;ASL Napoli 2 Nord
+PAZ02354;F;1986-09-03;Ariano Irpino;ASL Avellino
+PAZ02355;M;2001-03-15;Napoli;ASL Napoli 1 Centro
+PAZ02356;F;1960-07-11;Battipaglia;ASL Salerno
+PAZ02357;M;1945-12-01;Sant'Antimo;ASL Napoli 2 Nord
+PAZ02358;M;1970-07-02;Pollica;ASL Salerno
+PAZ02359;M;1965-02-05;Caserta;ASL Caserta
+PAZ02360;M;2014-11-25;Tufo;ASL Avellino
+PAZ02361;F;1997-10-19;Portici;ASL Napoli 3 Sud
+PAZ02362;M;2017-11-17;Casola di Napoli;ASL Napoli 3 Sud
+PAZ02363;F;25/10/1967;Castellammare di Stabia;ASL Napoli 3 Sud
+PAZ02364;F;1979-04-18;Limatola;ASL Benevento
+PAZ02365;F;1996-04-16;Casoria;ASL Napoli 2 Nord
+PAZ02366;M;2018-09-21;Roccadaspide;ASL Salerno
+PAZ02367;F;1971-04-19;Marigliano;ASL Napoli 3 Sud
+PAZ02368;M;1952-09-21;Somma Vesuviana;ASL Napoli 3 Sud
+PAZ02369;M;1969-08-18;San Giuseppe Vesuviano;ASL Napoli 3 Sud
+PAZ02370;F;1967-06-16;San Giorgio a Cremano;ASL Napoli 3 Sud
+PAZ02371;M;1958-05-17;Frattamaggiore;ASL Napoli 2 Nord
+PAZ02372;M;1949-10-03;Santa Maria Capua Vetere;ASL Caserta
+PAZ02373;M;1998-06-21;Siano;ASL Salerno
+PAZ02374;F;2000-07-06;Terzigno;ASL Napoli 3 Sud
+PAZ02375;M;2024-09-02;Nola;ASL Napoli 3 Sud
+PAZ02376;M;2008-09-26;Scafati;ASL Salerno
+PAZ02377;M;1948-11-19;Napoli;ASL Napoli 1 Centro
+PAZ02378;F;1962-09-05;Napoli;ASL Napoli 1 Centro
+PAZ02379;F;1964-08-21;Paduli;ASL Benevento
+PAZ02380;M;2001-07-07;San Giuseppe Vesuviano;ASL Napoli 3 Sud
+PAZ02381;F;1983-10-25;Barano d'Ischia;ASL Napoli 2 Nord
+PAZ02382;F;1974-10-14;Marcianise;ASL Caserta
+PAZ02383;M;1942-11-18;Cava de' Tirreni;ASL Salerno
+PAZ02384;F;1980-06-18;Napoli;ASL Napoli 1 Centro
+PAZ02385;M;1992-09-23;Volla;ASL Napoli 3 Sud
+PAZ02386;M;2001-02-14;Baselice;ASL Benevento
+PAZ02387;M;1965-12-28;Fisciano;ASL Salerno
+PAZ02388;F;1989-06-27;Quarto;ASL Napoli 2 Nord
+PAZ02389;F;1947-05-03;Caivano;ASL Napoli 2 Nord
+PAZ02390;M;1991-11-29;Minori;ASL Salerno
+PAZ02391;F;1952-08-17;Napoli;ASL Napoli 1 Centro
+PAZ02392;M;1954-11-08;Napoli;ASL Napoli 1 Centro
+PAZ02393;F;1973-08-09;Avellino;ASL Avellino
+PAZ02394;F;2000-04-10;Napoli;ASL Napoli 1 Centro
+PAZ02395;F;31/03/1968;Monteforte Irpino;ASL Avellino
+PAZ02396;F;1951-07-18;Napoli;ASL Napoli 1 Centro
+PAZ02397;F;1943-11-10;Napoli;ASL Napoli 1 Centro
+PAZ02398;F;22/10/1967;Eboli;ASL Salerno
+PAZ02399;F;1951-03-08;San Salvatore Telesino;ASL Benevento
+PAZ02400;F;2014-05-14;Avellino;ASL Avellino
+PAZ02401;F;1992-06-15;Napoli;ASL Napoli 1 Centro
+PAZ02402;M;1994-11-28;Villa di Briano;ASL Caserta
+PAZ02403;M;1968-12-19;Napoli;ASL Napoli 1 Centro
+PAZ02404;F;25/06/1981;Maddaloni;ASL Caserta
+PAZ02405;F;02/06/1965;Napoli;ASL Napoli 1 Centro
+PAZ02406;M;1983-05-13;San Giuseppe Vesuviano;ASL Napoli 3 Sud
+PAZ02407;M;23/04/1966;Solofra;ASL Avellino
+PAZ02408;F;1944-05-12;Napoli;ASL Napoli 1 Centro
+PAZ02409;M;1980-09-13;Salerno;ASL Salerno
+PAZ02410;F;1959-02-25;Napoli;ASL Napoli 1 Centro
+PAZ02411;M;1983-04-20;Torre del Greco;ASL Napoli 3 Sud
+PAZ02412;F;1978-06-02;Capua;ASL Caserta
+PAZ02413;M;2019-06-06;Scafati;ASL Salerno
+PAZ02414;M;1942-12-13;Napoli;ASL Napoli 1 Centro
+PAZ02415;M;1961-01-09;Caivano;ASL Napoli 2 Nord
+PAZ02416;F;1984-05-13;Siano;ASL Salerno
+PAZ02417;M;1968-10-28;Napoli;ASL Napoli 1 Centro
+PAZ02418;M;2001-12-23;Ottaviano;ASL Napoli 3 Sud
+PAZ02419;M;1942-05-01;Castellammare di Stabia;ASL Napoli 3 Sud
+PAZ02420;F;1960-10-12;Napoli;ASL Napoli 1 Centro
+PAZ02421;F;1989-06-22;Mondragone;ASL Caserta
+PAZ02422;M;1987-05-04;Napoli;ASL Napoli 1 Centro
+PAZ02423;F;1967-11-29;Napoli;ASL Napoli 1 Centro
+PAZ02424;F;1979-09-19;Ercolano;ASL Napoli 3 Sud
+PAZ02425;F;1986-06-21;Frigento;ASL Avellino
+PAZ02426;F;1972-04-18;Avellino;ASL Avellino
+PAZ02427;M;1971-07-15;Cava de' Tirreni;ASL Salerno
+PAZ02428;M;1967-05-14;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ02429;F;1953-02-24;Afragola;ASL Napoli 2 Nord
+PAZ02430;M;1967-05-04;Melito di Napoli;ASL Napoli 2 Nord
+PAZ02431;F;1959-01-11;Pisciotta;ASL Salerno
+PAZ02432;M;23/02/1984;Cicciano;ASL Napoli 3 Sud
+PAZ02433;M;28/12/1978;Afragola;ASL Napoli 2 Nord
+PAZ02434;M;1983-10-07;Tora e Piccilli;ASL Caserta
+PAZ02435;M;2015-05-03;Laurino;ASL Salerno
+PAZ02436;M;1954-03-08;Ariano Irpino;ASL Avellino
+PAZ02437;F;1956-05-13;Parete;ASL Caserta
+PAZ02438;M;1956-07-21;Casoria;ASL Napoli 2 Nord
+PAZ02439;F;06/01/1959;Cicciano;ASL Napoli 3 Sud
+PAZ02440;M;01/02/1978;Nola;ASL Napoli 3 Sud
+PAZ02441;F;1972-10-15;Acerra;ASL Napoli 2 Nord
+PAZ02442;F;1969-08-17;Poggiomarino;ASL Napoli 3 Sud
+PAZ02443;F;2006-05-05;Napoli;ASL Napoli 1 Centro
+PAZ02444;F;1982-08-18;Baronissi;ASL Salerno
+PAZ02445;M;1965-09-05;Teano;ASL Caserta
+PAZ02446;M;1964-06-06;Napoli;ASL Napoli 1 Centro
+PAZ02447;F;1976-03-01;Napoli;ASL Napoli 1 Centro
+PAZ02448;M;2021-09-10;Marigliano;ASL Napoli 3 Sud
+PAZ02449;F;24/05/1965;San Felice a Cancello;ASL Caserta
+PAZ02450;M;1960-07-02;Acerra;ASL Napoli 2 Nord
+PAZ02451;M;1961-07-19;Vico Equense;ASL Napoli 3 Sud
+PAZ02452;F;1990-11-10;Napoli;ASL Napoli 1 Centro
+PAZ02453;F;1948-05-28;Limatola;ASL Benevento
+PAZ02454;F;1976-04-13;Portici;ASL Napoli 3 Sud
+PAZ02455;F;1991-03-26;Portici;ASL Napoli 3 Sud
+PAZ02456;M;1942-01-29;Airola;ASL Benevento
+PAZ02457;F;1962-05-19;Cava de' Tirreni;ASL Salerno
+PAZ02458;M;1962-03-09;Napoli;ASL Napoli 1 Centro
+PAZ02459;M;1963-07-03;Napoli;ASL Napoli 1 Centro
+PAZ02460;F;1973-05-26;San Felice a Cancello;ASL Caserta
+PAZ02461;M;2014-06-03;Vallata;ASL Avellino
+PAZ02462;M;1970-12-29;Napoli;ASL Napoli 1 Centro
+PAZ02463;M;2020-07-06;Angri;ASL Salerno
+PAZ02464;M;2003-05-04;Casoria;ASL Napoli 2 Nord
+PAZ02465;F;2002-11-26;Ottaviano;ASL Napoli 3 Sud
+PAZ02466;M;1973-03-04;Ponte;ASL Benevento
+PAZ02467;F;2004-02-20;Pontecagnano Faiano;ASL Salerno
+PAZ02468;M;1961-09-01;Pozzuoli;ASL Napoli 2 Nord
+PAZ02469;F;1992-08-08;Ercolano;ASL Napoli 3 Sud
+PAZ02470;F;1995-07-22;Villaricca;ASL Napoli 2 Nord
+PAZ02471;M;1944-12-11;Pozzuoli;ASL Napoli 2 Nord
+PAZ02472;F;2002-06-22;Napoli;ASL Napoli 1 Centro
+PAZ02473;F;1974-03-06;Napoli;ASL Napoli 1 Centro
+PAZ02474;M;1980-04-01;Napoli;ASL Napoli 1 Centro
+PAZ02475;F;1976-06-15;Forino;ASL Avellino
+PAZ02476;F;1979-02-18;Volla;ASL Napoli 3 Sud
+PAZ02477;F;1976-06-27;Napoli;ASL Napoli 1 Centro
+PAZ02478;M;1979-11-30;Avella;ASL Avellino
+PAZ02479;M;1960-11-10;Sant'Antimo;ASL Napoli 2 Nord
+PAZ02480;F;1973-12-17;Dugenta;ASL Benevento
+PAZ02481;M;1948-04-11;Benevento;ASL Benevento
+PAZ02482;F;1969-03-01;Scala;ASL Salerno
+PAZ02483;M;1975-02-10;Napoli;ASL Napoli 1 Centro
+PAZ02484;F;1943-09-22;Giffoni Valle Piana;ASL Salerno
+PAZ02485;F;1985-11-28;Angri;ASL Salerno
+PAZ02486;M;1978-05-17;Baselice;ASL Benevento
+PAZ02487;M;1979-09-06;Angri;ASL Salerno
+PAZ02488;F;1986-02-16;Salerno;ASL Salerno
+PAZ02489;M;1978-08-24;Zungoli;ASL Avellino
+PAZ02490;M;1949-11-26;Marcianise;ASL Caserta
+PAZ02491;M;1964-04-12;Mercato San Severino;ASL Salerno
+PAZ02492;M;1946-02-22;Bacoli;ASL Napoli 2 Nord
+PAZ02493;F;1997-09-25;Casavatore;ASL Napoli 2 Nord
+PAZ02494;M;1988-01-03;Casoria;ASL Napoli 2 Nord
+PAZ02495;M;1948-10-12;Capaccio Paestum;ASL Salerno
+PAZ02496;F;1954-10-12;Sassano;ASL Salerno
+PAZ02497;M;1990-06-30;Forio;ASL Napoli 2 Nord
+PAZ02498;F;2014-07-02;Paduli;ASL Benevento
+PAZ02499;M;1948-01-04;Napoli;ASL Napoli 1 Centro
+PAZ02500;F;1949-04-20;San Giorgio a Cremano;ASL Napoli 3 Sud
+PAZ02501;F;2007-11-06;Petina;ASL Salerno
+PAZ02502;F;2008-09-01;Napoli;ASL Napoli 1 Centro
+PAZ02503;F;1972-01-16;Brusciano;ASL Napoli 3 Sud
+PAZ02504;F;1953-10-21;Salerno;ASL Salerno
+PAZ02505;M;2022-04-10;San Giorgio a Cremano;ASL Napoli 3 Sud
+PAZ02506;M;1954-11-19;Pozzuoli;ASL Napoli 2 Nord
+PAZ02507;M;1979-11-13;Pisciotta;ASL Salerno
+PAZ02508;F;1985-03-22;Capaccio Paestum;ASL Salerno
+PAZ02509;M;1979-04-27;Marano di Napoli;ASL Napoli 2 Nord
+PAZ02510;M;1974-12-05;Casoria;ASL Napoli 2 Nord
+PAZ02511;F;1958-09-19;San Giorgio a Cremano;ASL Napoli 3 Sud
+PAZ02512;M;1947-01-18;San Sossio Baronia;ASL Avellino
+PAZ02513;F;1961-12-22;Volla;ASL Napoli 3 Sud
+PAZ02514;M;04/06/2007;Napoli;ASL Napoli 1 Centro
+PAZ02515;M;2009-11-05;Pozzuoli;ASL Napoli 2 Nord
+PAZ02516;M;1977-06-22;Alvignano;ASL Caserta
+PAZ02517;F;1944-10-11;Baronissi;ASL Salerno
+PAZ02518;F;1959-07-09;Castellammare di Stabia;ASL Napoli 3 Sud
+PAZ02519;F;02/06/1971;Lacco Ameno;ASL Napoli 2 Nord
+PAZ02520;F;1977-09-13;Napoli;ASL Napoli 1 Centro
+PAZ02521;M;1964-06-08;Gragnano;ASL Napoli 3 Sud
+PAZ02522;M;1958-04-18;Cercola;ASL Napoli 3 Sud
+PAZ02523;M;1973-10-10;San Cipriano Picentino;ASL Salerno
+PAZ02524;F;28/03/2002;Brusciano;ASL Napoli 3 Sud
+PAZ02525;M;26/03/1977;San Giuseppe Vesuviano;ASL Napoli 3 Sud
+PAZ02526;M;1967-02-16;Ariano Irpino;ASL Avellino
+PAZ02527;M;22/02/1965;Apice;ASL Benevento
+PAZ02528;F;1949-11-21;Afragola;ASL Napoli 2 Nord
+PAZ02529;M;1981-04-18;Torella dei Lombardi;ASL Avellino
+PAZ02530;M;2024-05-03;Napoli;ASL Napoli 1 Centro
+PAZ02531;F;1972-10-20;Gragnano;ASL Napoli 3 Sud
+PAZ02532;F;1951-07-29;Pomigliano d'Arco;ASL Napoli 3 Sud
+PAZ02533;F;1978-04-10;Montecorvino Rovella;ASL Salerno
+PAZ02534;F;1977-01-24;Afragola;ASL Napoli 2 Nord
+PAZ02535;F;1956-09-23;Montecorvino Pugliano;ASL Salerno
+PAZ02536;M;1963-04-02;Pago del Vallo di Lauro;ASL Avellino
+PAZ02537;M;22/03/1975;Napoli;ASL Napoli 1 Centro
+PAZ02538;F;1974-09-04;Sarno;ASL Salerno
+PAZ02539;M;1976-05-14;Eboli;ASL Salerno
+PAZ02540;F;1980-07-24;Sant'Anastasia;ASL Napoli 3 Sud
+PAZ02541;F;1982-01-24;Napoli;ASL Napoli 1 Centro
+PAZ02542;F;1944-08-10;Volla;ASL Napoli 3 Sud
+PAZ02543;F;1998-11-16;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ02544;F;1967-04-18;Melito di Napoli;ASL Napoli 2 Nord
+PAZ02545;M;1966-11-09;Cava de' Tirreni;ASL Salerno
+PAZ02546;F;1971-11-29;Salerno;ASL Salerno
+PAZ02547;M;1976-11-08;Telese Terme;ASL Benevento
+PAZ02548;F;1991-01-24;San Giuseppe Vesuviano;ASL Napoli 3 Sud
+PAZ02549;F;1956-07-07;Forio;ASL Napoli 2 Nord
+PAZ02550;F;1964-01-14;Ottaviano;ASL Napoli 3 Sud
+PAZ02551;F;1997-10-25;Frattamaggiore;ASL Napoli 2 Nord
+PAZ02552;F;1944-04-09;Napoli;ASL Napoli 1 Centro
+PAZ02553;F;1982-01-27;Acerra;ASL Napoli 2 Nord
+PAZ02554;F;1964-03-25;Fragneto Monforte;ASL Benevento
+PAZ02555;M;1948-02-11;Caserta;ASL Caserta
+PAZ02556;F;2002-09-04;Aversa;ASL Caserta
+PAZ02557;F;1974-08-26;Battipaglia;ASL Salerno
+PAZ02558;M;1956-11-13;Calabritto;ASL Avellino
+PAZ02559;M;1989-07-16;Casavatore;ASL Napoli 2 Nord
+PAZ02560;M;2023-04-01;Casalbuono;ASL Salerno
+PAZ02561;M;1948-10-03;Mercogliano;ASL Avellino
+PAZ02562;F;1944-09-06;San Giorgio a Cremano;ASL Napoli 3 Sud
+PAZ02563;F;1953-02-25;Ginestra degli Schiavoni;ASL Benevento
+PAZ02564;M;1963-07-04;Boscoreale;ASL Napoli 3 Sud
+PAZ02565;F;1963-11-30;Crispano;ASL Napoli 2 Nord
+PAZ02566;F;1997-02-18;Napoli;ASL Napoli 1 Centro
+PAZ02567;M;2003-02-02;Futani;ASL Salerno
+PAZ02568;M;17/12/1973;Napoli;ASL Napoli 1 Centro
+PAZ02569;M;1981-04-01;Casamicciola Terme;ASL Napoli 2 Nord
+PAZ02570;F;1968-07-23;Pomigliano d'Arco;ASL Napoli 3 Sud
+PAZ02571;M;27/09/1986;Napoli;ASL Napoli 1 Centro
+PAZ02572;M;1986-06-13;Casandrino;ASL Napoli 2 Nord
+PAZ02573;M;1952-08-06;Sant'Antonio Abate;ASL Napoli 3 Sud
+PAZ02574;M;1955-08-27;Avellino;ASL Avellino
+PAZ02575;M;1958-05-03;San Giorgio a Cremano;ASL Napoli 3 Sud
+PAZ02576;F;1965-11-16;Salerno;ASL Salerno
+PAZ02577;M;1978-05-18;Sant'Anastasia;ASL Napoli 3 Sud
+PAZ02578;M;1949-04-07;Serino;ASL Avellino
+PAZ02579;F;1961-11-25;Baiano;ASL Avellino
+PAZ02580;M;2020-02-12;Pontecagnano Faiano;ASL Salerno
+PAZ02581;M;1993-11-15;Ischia;ASL Napoli 2 Nord
+PAZ02582;F;2010-06-28;Mugnano di Napoli;ASL Napoli 2 Nord
+PAZ02583;F;1942-05-27;Cava de' Tirreni;ASL Salerno
+PAZ02584;M;1965-04-01;Lauro;ASL Avellino
+PAZ02585;F;1962-08-25;Casal di Principe;ASL Caserta
+PAZ02586;M;1976-09-18;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ02587;M;1954-01-17;Stella Cilento;ASL Salerno
+PAZ02588;F;1965-04-14;Napoli;ASL Napoli 1 Centro
+PAZ02589;F;1970-06-06;Ischia;ASL Napoli 2 Nord
+PAZ02590;M;1955-02-11;Casandrino;ASL Napoli 2 Nord
+PAZ02591;M;1960-03-17;Napoli;ASL Napoli 1 Centro
+PAZ02592;M;1976-01-28;Maddaloni;ASL Caserta
+PAZ02593;F;2004-02-07;Boscotrecase;ASL Napoli 3 Sud
+PAZ02594;F;1957-03-03;Villaricca;ASL Napoli 2 Nord
+PAZ02595;M;2012-02-06;Castellammare di Stabia;ASL Napoli 3 Sud
+PAZ02596;F;1956-10-23;Guardia Sanframondi;ASL Benevento
+PAZ02597;M;1962-02-04;Serrara Fontana;ASL Napoli 3 Sud
+PAZ02598;M;1977-06-14;Napoli;ASL Napoli 1 Centro
+PAZ02599;F;1949-06-20;Benevento;ASL Benevento
+PAZ02600;M;1950-11-08;Napoli;ASL Napoli 1 Centro
+PAZ02601;F;29/12/1981;Sarno;ASL Salerno
+PAZ02602;M;1942-05-24;Afragola;ASL Napoli 2 Nord
+PAZ02603;M;1954-04-04;Somma Vesuviana;ASL Napoli 3 Sud
+PAZ02604;M;2020-07-10;Brusciano;ASL Napoli 3 Sud
+PAZ02605;M;2013-04-16;Napoli;ASL Napoli 1 Centro
+PAZ02606;F;1953-01-17;Nocera Superiore;ASL Salerno
+PAZ02607;F;1983-12-11;Eboli;ASL Salerno
+PAZ02608;M;1949-12-06;Giffoni Valle Piana;ASL Salerno
+PAZ02609;F;23/09/1976;Melito di Napoli;ASL Napoli 2 Nord
+PAZ02610;M;1985-02-26;Sarno;ASL Salerno
+PAZ02611;M;1968-09-28;Caserta;ASL Caserta
+PAZ02612;M;19/10/2018;Serre;ASL Salerno
+PAZ02613;F;1979-01-12;Napoli;ASL Napoli 1 Centro
+PAZ02614;M;2005-06-24;Pozzuoli;ASL Napoli 2 Nord
+PAZ02615;F;1979-07-15;San Cipriano d'Aversa;ASL Caserta
+PAZ02616;M;2004-01-17;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ02617;M;1978-02-03;Napoli;ASL Napoli 1 Centro
+PAZ02618;M;1945-01-07;Napoli;ASL Napoli 1 Centro
+PAZ02619;M;1980-04-04;Poggiomarino;ASL Napoli 3 Sud
+PAZ02620;M;1962-06-07;Napoli;ASL Napoli 1 Centro
+PAZ02621;F;1958-06-07;Casagiove;ASL Caserta
+PAZ02622;F;1942-08-19;Pago Veiano;ASL Benevento
+PAZ02623;M;1945-08-31;Lusciano;ASL Caserta
+PAZ02624;M;1977-10-21;Casoria;ASL Napoli 2 Nord
+PAZ02625;M;1943-02-15;Mercato San Severino;ASL Salerno
+PAZ02626;F;1968-12-01;Baselice;ASL Benevento
+PAZ02627;M;1945-12-25;Napoli;ASL Napoli 1 Centro
+PAZ02628;F;1959-11-09;Pimonte;ASL Napoli 3 Sud
+PAZ02629;M;1979-03-31;Caserta;ASL Caserta
+PAZ02630;F;1980-04-14;Maddaloni;ASL Caserta
+PAZ02631;F;1945-12-26;Forio;ASL Napoli 2 Nord
+PAZ02632;M;2017-04-12;Quarto;ASL Napoli 2 Nord
+PAZ02633;F;2018-01-26;Grottaminarda;ASL Avellino
+PAZ02634;M;1965-08-27;Napoli;ASL Napoli 1 Centro
+PAZ02635;M;1950-06-29;Maddaloni;ASL Caserta
+PAZ02636;M;1955-10-17;Torre Annunziata;ASL Napoli 3 Sud
+PAZ02637;M;1989-08-26;Napoli;ASL Napoli 1 Centro
+PAZ02638;M;1983-07-17;Sant'Antimo;ASL Napoli 2 Nord
+PAZ02639;F;1945-04-02;Sant'Antimo;ASL Napoli 2 Nord
+PAZ02640;M;1970-06-19;Napoli;ASL Napoli 1 Centro
+PAZ02641;M;2003-11-08;Mugnano di Napoli;ASL Napoli 2 Nord
+PAZ02642;F;1961-11-06;Napoli;ASL Napoli 1 Centro
+PAZ02643;M;1960-05-15;Castellammare di Stabia;ASL Napoli 3 Sud
+PAZ02644;F;1944-02-14;Napoli;ASL Napoli 1 Centro
+PAZ02645;F;1974-08-09;Napoli;ASL Napoli 1 Centro
+PAZ02646;F;1989-05-03;Nocera Inferiore;ASL Salerno
+PAZ02647;M;29/08/1967;Salerno;ASL Salerno
+PAZ02648;M;1973-02-25;Casoria;ASL Napoli 2 Nord
+PAZ02649;M;2015-09-26;Cerreto Sannita;ASL Benevento
+PAZ02650;M;1961-11-20;Vico Equense;ASL Napoli 3 Sud
+PAZ02651;M;1941-12-28;Cardito;ASL Napoli 2 Nord
+PAZ02652;M;1956-11-03;Napoli;ASL Napoli 1 Centro
+PAZ02653;M;1965-01-28;Ercolano;ASL Napoli 3 Sud
+PAZ02654;M;1966-03-18;Pietrastornina;ASL Avellino
+PAZ02655;F;1962-02-05;Ischia;ASL Napoli 2 Nord
+PAZ02656;F;1962-12-15;Sant'Antonio Abate;ASL Napoli 3 Sud
+PAZ02657;M;2017-09-22;Torre del Greco;ASL Napoli 3 Sud
+PAZ02658;F;30/05/1944;Ischia;ASL Napoli 2 Nord
+PAZ02659;M;1969-02-24;Torre del Greco;ASL Napoli 3 Sud
+PAZ02660;M;1990-02-21;San Sebastiano al Vesuvio;ASL Napoli 3 Sud
+PAZ02661;M;1959-10-12;Avellino;ASL Avellino
+PAZ02662;F;1996-07-21;Contursi Terme;ASL Salerno
+PAZ02663;F;1998-11-28;Sala Consilina;ASL Salerno
+PAZ02664;M;1996-05-13;Torre del Greco;ASL Napoli 3 Sud
+PAZ02665;M;07/08/1944;Eboli;ASL Salerno
+PAZ02666;F;1977-12-01;Cuccaro Vetere;ASL Salerno
+PAZ02667;M;1990-07-30;Acerra;ASL Napoli 2 Nord
+PAZ02668;F;1944-12-18;Mignano Monte Lungo;ASL Caserta
+PAZ02669;M;2005-10-31;Anacapri;ASL Napoli 1 Centro
+PAZ02670;M;1961-08-20;Napoli;ASL Napoli 1 Centro
+PAZ02671;M;1954-01-07;Avellino;ASL Avellino
+PAZ02672;M;1958-11-07;Pozzuoli;ASL Napoli 2 Nord
+PAZ02673;F;1956-08-19;Santa Maria a Vico;ASL Caserta
+PAZ02674;F;1968-07-17;Bacoli;ASL Napoli 2 Nord
+PAZ02675;M;14/07/1963;Napoli;ASL Napoli 1 Centro
+PAZ02676;F;1952-04-26;Villaricca;ASL Napoli 2 Nord
+PAZ02677;M;2006-09-09;Agropoli;ASL Salerno
+PAZ02678;M;1971-06-08;Napoli;ASL Napoli 1 Centro
+PAZ02679;F;1974-10-09;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ02680;M;1960-06-04;Mugnano di Napoli;ASL Napoli 2 Nord
+PAZ02681;M;12/11/1952;Napoli;ASL Napoli 1 Centro
+PAZ02682;F;19/09/1962;Massa Lubrense;ASL Napoli 3 Sud
+PAZ02683;F;1983-11-02;Castel San Giorgio;ASL Salerno
+PAZ02684;M;1950-01-09;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ02685;F;1949-08-10;Napoli;ASL Napoli 1 Centro
+PAZ02686;M;1983-08-17;Napoli;ASL Napoli 1 Centro
+PAZ02687;M;1962-07-13;Santa Maria Capua Vetere;ASL Caserta
+PAZ02688;M;1983-10-07;Napoli;ASL Napoli 1 Centro
+PAZ02689;F;2001-04-16;Afragola;ASL Napoli 2 Nord
+PAZ02690;F;1966-07-28;Palma Campania;ASL Napoli 3 Sud
+PAZ02691;F;1957-03-29;Volla;ASL Napoli 3 Sud
+PAZ02692;F;1970-09-22;Cicciano;ASL Napoli 3 Sud
+PAZ02693;M;1966-05-03;Sant'Anastasia;ASL Napoli 3 Sud
+PAZ02694;F;28/05/1943;Acerra;ASL Napoli 2 Nord
+PAZ02695;F;1978-03-24;Mercato San Severino;ASL Salerno
+PAZ02696;M;2000-12-31;Mercato San Severino;ASL Salerno
+PAZ02697;F;1970-08-23;Casalnuovo di Napoli;ASL Napoli 2 Nord
+PAZ02698;F;1978-08-10;Casalnuovo di Napoli;ASL Napoli 2 Nord
+PAZ02699;M;1973-05-18;Napoli;ASL Napoli 1 Centro
+PAZ02700;M;2014-12-12;Battipaglia;ASL Salerno
+PAZ02701;M;27/03/2013;Napoli;ASL Napoli 1 Centro
+PAZ02702;F;2007-10-03;Portici;ASL Napoli 3 Sud
+PAZ02703;M;1980-07-11;Rotondi;ASL Avellino
+PAZ02704;M;1975-04-25;Napoli;ASL Napoli 1 Centro
+PAZ02705;M;2004-12-22;Palma Campania;ASL Napoli 3 Sud
+PAZ02706;F;1984-03-10;Pisciotta;ASL Salerno
+PAZ02707;F;1985-02-25;Mercato San Severino;ASL Salerno
+PAZ02708;F;2002-12-03;Battipaglia;ASL Salerno
+PAZ02709;M;1985-06-23;Napoli;ASL Napoli 1 Centro
+PAZ02710;F;1987-04-01;Napoli;ASL Napoli 1 Centro
+PAZ02711;M;2008-08-06;Casal di Principe;ASL Caserta
+PAZ02712;M;2022-03-01;San Valentino Torio;ASL Salerno
+PAZ02713;F;1962-08-16;Acerra;ASL Napoli 2 Nord
+PAZ02714;F;1967-07-20;Napoli;ASL Napoli 1 Centro
+PAZ02715;F;1947-12-07;Napoli;ASL Napoli 1 Centro
+PAZ02716;F;1955-12-23;Mugnano di Napoli;ASL Napoli 2 Nord
+PAZ02717;M;1977-10-29;Sapri;ASL Salerno
+PAZ02718;M;1974-07-21;Sarno;ASL Salerno
+PAZ02719;F;1978-10-22;Benevento;ASL Benevento
+PAZ02720;M;1946-02-17;Mugnano di Napoli;ASL Napoli 2 Nord
+PAZ02721;F;1980-09-28;Napoli;ASL Napoli 1 Centro
+PAZ02722;F;1991-01-19;San Nicola Manfredi;ASL Benevento
+PAZ02723;F;1975-11-17;Nola;ASL Napoli 3 Sud
+PAZ02724;F;2005-11-14;Afragola;ASL Napoli 2 Nord
+PAZ02725;F;1964-08-05;Villaricca;ASL Napoli 2 Nord
+PAZ02726;F;1973-03-26;Napoli;ASL Napoli 1 Centro
+PAZ02727;M;1946-11-15;Napoli;ASL Napoli 1 Centro
+PAZ02728;F;1954-04-11;Arzano;ASL Napoli 2 Nord
+PAZ02729;M;1983-06-29;Torre del Greco;ASL Napoli 3 Sud
+PAZ02730;F;1943-07-07;Boscoreale;ASL Napoli 3 Sud
+PAZ02731;M;1987-04-30;Frattamaggiore;ASL Napoli 2 Nord
+PAZ02732;F;22/07/1999;Napoli;ASL Napoli 1 Centro
+PAZ02733;M;2017-05-10;Napoli;ASL Napoli 1 Centro
+PAZ02734;M;1972-01-25;Napoli;ASL Napoli 1 Centro
+PAZ02735;F;2002-01-30;Sant'Agnello;ASL Napoli 3 Sud
+PAZ02736;F;1974-07-24;Napoli;ASL Napoli 1 Centro
+PAZ02737;M;1997-05-03;Ercolano;ASL Napoli 3 Sud
+PAZ02738;F;1960-03-05;Afragola;ASL Napoli 2 Nord
+PAZ02739;M;1977-03-30;Marano di Napoli;ASL Napoli 2 Nord
+PAZ02740;M;2008-06-17;Salerno;ASL Salerno
+PAZ02741;M;1955-03-20;Napoli;ASL Napoli 1 Centro
+PAZ02742;F;21/03/1964;Scafati;ASL Salerno
+PAZ02743;M;1954-10-09;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ02744;F;1982-04-12;Torre Annunziata;ASL Napoli 3 Sud
+PAZ02745;M;1964-02-16;Capaccio Paestum;ASL Salerno
+PAZ02746;F;1952-08-02;Torre del Greco;ASL Napoli 3 Sud
+PAZ02747;M;2005-02-16;Sarno;ASL Salerno
+PAZ02748;F;1991-08-16;San Lorenzo Maggiore;ASL Benevento
+PAZ02749;M;1966-09-29;Sant'Anastasia;ASL Napoli 3 Sud
+PAZ02750;M;2018-06-25;Nola;ASL Napoli 3 Sud
+PAZ02751;F;1952-07-04;Montecalvo Irpino;ASL Avellino
+PAZ02752;M;1995-09-04;Marigliano;ASL Napoli 3 Sud
+PAZ02753;M;2001-06-05;Casalnuovo di Napoli;ASL Napoli 2 Nord
+PAZ02754;F;1995-07-13;Boscoreale;ASL Napoli 3 Sud
+PAZ02755;M;1956-05-29;Calabritto;ASL Avellino
+PAZ02756;F;1965-08-06;Frattaminore;ASL Napoli 2 Nord
+PAZ02757;M;1961-09-10;Gragnano;ASL Napoli 3 Sud
+PAZ02758;F;1969-07-05;Montoro;ASL Avellino
+PAZ02759;M;1959-10-08;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ02760;M;26/08/1983;Napoli;ASL Napoli 1 Centro
+PAZ02761;M;1965-09-07;Sant'Antimo;ASL Napoli 2 Nord
+PAZ02762;F;1972-07-31;Somma Vesuviana;ASL Napoli 3 Sud
+PAZ02763;M;31/07/1990;Napoli;ASL Napoli 1 Centro
+PAZ02764;M;21/04/2000;Sant'Antonio Abate;ASL Napoli 3 Sud
+PAZ02765;F;1951-06-22;Sarno;ASL Salerno
+PAZ02766;M;1967-02-02;Napoli;ASL Napoli 1 Centro
+PAZ02767;F;1962-01-31;Trentola Ducenta;ASL Caserta
+PAZ02768;F;1987-07-26;Crispano;ASL Napoli 2 Nord
+PAZ02769;F;1972-07-01;Napoli;ASL Napoli 1 Centro
+PAZ02770;M;1972-07-09;Avellino;ASL Avellino
+PAZ02771;M;1996-06-08;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ02772;F;1977-05-26;Somma Vesuviana;ASL Napoli 3 Sud
+PAZ02773;F;10/12/1967;Napoli;ASL Napoli 1 Centro
+PAZ02774;F;1991-05-01;Saviano;ASL Napoli 3 Sud
+PAZ02775;M;1955-09-10;Nusco;ASL Avellino
+PAZ02776;F;1971-11-16;Torre del Greco;ASL Napoli 3 Sud
+PAZ02777;M;1961-04-29;Napoli;ASL Napoli 1 Centro
+PAZ02778;F;1976-04-15;Cercola;ASL Napoli 3 Sud
+PAZ02779;F;1960-12-10;Grumo Nevano;ASL Napoli 2 Nord
+PAZ02780;F;31/08/1944;Vallo della Lucania;ASL Salerno
+PAZ02781;F;1950-09-15;San Leucio del Sannio;ASL Benevento
+PAZ02782;M;1949-01-17;Arzano;ASL Napoli 2 Nord
+PAZ02783;F;1993-02-25;Roscigno;ASL Salerno
+PAZ02784;F;1986-03-15;Marano di Napoli;ASL Napoli 2 Nord
+PAZ02785;F;1950-06-21;Acerra;ASL Napoli 2 Nord
+PAZ02786;F;1985-10-25;Frattamaggiore;ASL Napoli 2 Nord
+PAZ02787;M;1966-03-07;Nola;ASL Napoli 3 Sud
+PAZ02788;M;1949-07-17;Pomigliano d'Arco;ASL Napoli 3 Sud
+PAZ02789;M;1963-07-10;Quarto;ASL Napoli 2 Nord
+PAZ02790;M;1966-07-28;San Salvatore Telesino;ASL Benevento
+PAZ02791;M;1944-07-23;Cava de' Tirreni;ASL Salerno
+PAZ02792;M;1956-11-08;Cava de' Tirreni;ASL Salerno
+PAZ02793;F;1957-08-11;Napoli;ASL Napoli 1 Centro
+PAZ02794;F;1980-12-06;Salerno;ASL Salerno
+PAZ02795;F;1980-12-07;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ02796;M;1971-01-27;Casoria;ASL Napoli 2 Nord
+PAZ02797;M;1951-10-19;Cesa;ASL Caserta
+PAZ02798;M;2007-08-03;Ariano Irpino;ASL Avellino
+PAZ02799;M;2018-01-16;Cava de' Tirreni;ASL Salerno
+PAZ02800;M;1968-10-02;Castel San Giorgio;ASL Salerno
+PAZ02801;F;1964-11-22;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ02802;M;1953-03-21;San Marcellino;ASL Caserta
+PAZ02803;M;1960-11-25;Napoli;ASL Napoli 1 Centro
+PAZ02804;M;13/05/1976;Airola;ASL Benevento
+PAZ02805;F;1981-01-28;Caivano;ASL Napoli 2 Nord
+PAZ02806;M;1966-08-31;Sant'Anastasia;ASL Napoli 3 Sud
+PAZ02807;M;1972-09-17;Pozzuoli;ASL Napoli 2 Nord
+PAZ02808;M;1942-08-01;Torre Annunziata;ASL Napoli 3 Sud
+PAZ02809;M;1963-02-01;Pozzuoli;ASL Napoli 2 Nord
+PAZ02810;F;1967-03-16;Napoli;ASL Napoli 1 Centro
+PAZ02811;F;1976-09-18;Baiano;ASL Avellino
+PAZ02812;F;1969-08-21;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ02813;M;2022-01-09;Qualiano;ASL Napoli 2 Nord
+PAZ02814;F;1985-07-30;Boscoreale;ASL Napoli 3 Sud
+PAZ02815;F;1942-09-15;Napoli;ASL Napoli 1 Centro
+PAZ02816;M;1984-01-16;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ02817;M;1944-12-10;Napoli;ASL Napoli 1 Centro
+PAZ02818;F;1999-06-22;Capaccio Paestum;ASL Salerno
+PAZ02819;F;1945-03-08;Pagani;ASL Salerno
+PAZ02820;M;2007-11-25;Pozzuoli;ASL Napoli 2 Nord
+PAZ02821;F;2000-12-11;Caivano;ASL Napoli 2 Nord
+PAZ02822;F;1962-12-14;Frattamaggiore;ASL Napoli 2 Nord
+PAZ02823;F;2007-08-30;Bagnoli Irpino;ASL Avellino
+PAZ02824;M;1973-03-11;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ02825;F;1959-07-25;Battipaglia;ASL Salerno
+PAZ02826;M;1949-07-01;Napoli;ASL Napoli 1 Centro
+PAZ02827;F;1951-12-03;Torre del Greco;ASL Napoli 3 Sud
+PAZ02828;F;1971-01-22;Pompei;ASL Napoli 3 Sud
+PAZ02829;M;1964-09-22;Marigliano;ASL Napoli 3 Sud
+PAZ02830;M;1976-05-21;Nocera Inferiore;ASL Salerno
+PAZ02831;M;1978-07-09;Napoli;ASL Napoli 1 Centro
+PAZ02832;M;1999-06-09;Casalnuovo di Napoli;ASL Napoli 2 Nord
+PAZ02833;M;27/02/1960;Cetara;ASL Salerno
+PAZ02834;F;1990-08-03;Casoria;ASL Napoli 2 Nord
+PAZ02835;M;1956-04-06;Napoli;ASL Napoli 1 Centro
+PAZ02836;M;21/04/2011;Casalnuovo di Napoli;ASL Napoli 2 Nord
+PAZ02837;F;2004-04-30;Napoli;ASL Napoli 1 Centro
+PAZ02838;F;1982-04-19;Pontecagnano Faiano;ASL Salerno
+PAZ02839;F;2002-07-06;Napoli;ASL Napoli 1 Centro
+PAZ02840;F;2000-09-14;Altavilla Silentina;ASL Salerno
+PAZ02841;M;1967-06-02;Teggiano;ASL Salerno
+PAZ02842;F;1982-07-30;Montesarchio;ASL Benevento
+PAZ02843;F;1974-11-23;Gragnano;ASL Napoli 3 Sud
+PAZ02844;F;1974-10-10;Pozzuoli;ASL Napoli 2 Nord
+PAZ02845;M;24/10/1991;Boscotrecase;ASL Napoli 3 Sud
+PAZ02846;M;2013-08-12;Gragnano;ASL Napoli 3 Sud
+PAZ02847;M;1959-01-08;Buccino;ASL Salerno
+PAZ02848;F;1974-10-25;Napoli;ASL Napoli 1 Centro
+PAZ02849;F;2024-08-12;Napoli;ASL Napoli 1 Centro
+PAZ02850;F;1977-03-14;Quarto;ASL Napoli 2 Nord
+PAZ02851;M;26/05/1973;Sarno;ASL Salerno
+PAZ02852;F;1955-02-13;Battipaglia;ASL Salerno
+PAZ02853;M;1952-05-08;Salerno;ASL Salerno
+PAZ02854;M;1984-05-04;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ02855;M;1992-01-22;Marcianise;ASL Caserta
+PAZ02856;F;1960-09-05;Arzano;ASL Napoli 2 Nord
+PAZ02857;F;2022-06-23;Cava de' Tirreni;ASL Salerno
+PAZ02858;M;1965-01-26;Boscoreale;ASL Napoli 3 Sud
+PAZ02859;M;1955-12-05;Caserta;ASL Caserta
+PAZ02860;M;2015-12-28;Montesarchio;ASL Benevento
+PAZ02861;M;2010-05-17;Napoli;ASL Napoli 1 Centro
+PAZ02862;F;1980-06-21;Caselle in Pittari;ASL Salerno
+PAZ02863;M;1964-11-08;Portici;ASL Napoli 3 Sud
+PAZ02864;M;08/12/1991;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ02865;F;1965-10-31;Napoli;ASL Napoli 1 Centro
+PAZ02866;F;1965-12-11;Boscoreale;ASL Napoli 3 Sud
+PAZ02867;M;1963-12-14;Sarno;ASL Salerno
+PAZ02868;M;2017-07-07;Pomigliano d'Arco;ASL Napoli 3 Sud
+PAZ02869;M;1972-05-01;Avellino;ASL Avellino
+PAZ02870;M;1943-12-17;Poggiomarino;ASL Napoli 3 Sud
+PAZ02871;F;1957-02-17;Napoli;ASL Napoli 1 Centro
+PAZ02872;F;1970-11-14;Casoria;ASL Napoli 2 Nord
+PAZ02873;M;1986-03-17;Sorrento;ASL Napoli 3 Sud
+PAZ02874;M;1973-12-30;Scisciano;ASL Napoli 3 Sud
+PAZ02875;F;1964-10-13;Sarno;ASL Salerno
+PAZ02876;M;1951-08-10;Piano di Sorrento;ASL Napoli 3 Sud
+PAZ02877;M;1948-08-20;Benevento;ASL Benevento
+PAZ02878;M;1954-06-24;Vico Equense;ASL Napoli 3 Sud
+PAZ02879;M;2001-07-04;Casoria;ASL Napoli 2 Nord
+PAZ02880;M;1973-06-06;Napoli;ASL Napoli 1 Centro
+PAZ02881;F;1954-05-27;Salerno;ASL Salerno
+PAZ02882;F;10/10/1960;Torre del Greco;ASL Napoli 3 Sud
+PAZ02883;F;1991-08-10;Pontecagnano Faiano;ASL Salerno
+PAZ02884;F;1986-12-01;Sant'Anastasia;ASL Napoli 3 Sud
+PAZ02885;M;2010-01-31;Cimitile;ASL Napoli 3 Sud
+PAZ02886;F;1964-06-24;Montecalvo Irpino;ASL Avellino
+PAZ02887;M;1965-07-26;Frattamaggiore;ASL Napoli 2 Nord
+PAZ02888;M;1975-08-17;San Mango Piemonte;ASL Salerno
+PAZ02889;F;1968-08-14;Torre Annunziata;ASL Napoli 3 Sud
+PAZ02890;F;1973-05-09;Napoli;ASL Napoli 1 Centro
+PAZ02891;M;1944-11-01;Napoli;ASL Napoli 1 Centro
+PAZ02892;F;1974-04-16;Portici;ASL Napoli 3 Sud
+PAZ02893;M;1972-12-20;Napoli;ASL Napoli 1 Centro
+PAZ02894;F;1941-11-25;Salerno;ASL Salerno
+PAZ02895;F;1964-04-27;Montefalcione;ASL Avellino
+PAZ02896;F;1977-04-11;Napoli;ASL Napoli 1 Centro
+PAZ02897;F;2005-02-22;Torre del Greco;ASL Napoli 3 Sud
+PAZ02898;F;1974-02-06;Marano di Napoli;ASL Napoli 2 Nord
+PAZ02899;M;1955-01-03;Ercolano;ASL Napoli 3 Sud
+PAZ02900;M;1990-05-10;Somma Vesuviana;ASL Napoli 3 Sud
+PAZ02901;F;1997-09-09;Portici;ASL Napoli 3 Sud
+PAZ02902;F;1975-11-24;Napoli;ASL Napoli 1 Centro
+PAZ02903;M;1976-10-17;Napoli;ASL Napoli 1 Centro
+PAZ02904;M;11/09/1985;Casoria;ASL Napoli 2 Nord
+PAZ02905;M;1946-01-10;Vietri sul Mare;ASL Salerno
+PAZ02906;M;1959-06-02;Bellizzi;ASL Salerno
+PAZ02907;F;1982-09-09;Grumo Nevano;ASL Napoli 2 Nord
+PAZ02908;F;1993-10-14;Montoro;ASL Avellino
+PAZ02909;F;1997-09-27;Castellammare di Stabia;ASL Napoli 3 Sud
+PAZ02910;M;1960-05-23;Sant'Agnello;ASL Napoli 3 Sud
+PAZ02911;F;31/07/1979;Sant'Egidio del Monte Albino;ASL Salerno
+PAZ02912;F;1985-01-02;Liveri;ASL Napoli 3 Sud
+PAZ02913;M;1962-06-18;Forio;ASL Napoli 2 Nord
+PAZ02914;M;1991-11-23;Castellammare di Stabia;ASL Napoli 3 Sud
+PAZ02915;F;1982-08-22;Nola;ASL Napoli 3 Sud
+PAZ02916;M;1965-02-24;Castellabate;ASL Salerno
+PAZ02917;M;1982-04-06;Cimitile;ASL Napoli 3 Sud
+PAZ02918;F;1977-12-11;Grumo Nevano;ASL Napoli 2 Nord
+PAZ02919;M;1958-05-07;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ02920;M;1984-12-12;Pozzuoli;ASL Napoli 2 Nord
+PAZ02921;M;09/10/2023;Acerra;ASL Napoli 2 Nord
+PAZ02922;M;1962-09-21;Casavatore;ASL Napoli 2 Nord
+PAZ02923;F;2007-01-31;Napoli;ASL Napoli 1 Centro
+PAZ02924;M;09/08/1990;Napoli;ASL Napoli 1 Centro
+PAZ02925;F;1959-06-09;Napoli;ASL Napoli 1 Centro
+PAZ02926;M;1990-05-18;Vallo della Lucania;ASL Salerno
+PAZ02927;F;1979-12-13;Sant'Antonio Abate;ASL Napoli 3 Sud
+PAZ02928;F;1978-03-19;Napoli;ASL Napoli 1 Centro
+PAZ02929;M;1972-12-13;Casoria;ASL Napoli 2 Nord
+PAZ02930;M;21/09/1995;Santo Stefano del Sole;ASL Avellino
+PAZ02931;M;1972-05-19;Melito di Napoli;ASL Napoli 2 Nord
+PAZ02932;F;2017-08-01;Napoli;ASL Napoli 1 Centro
+PAZ02933;F;1981-02-08;Forio;ASL Napoli 2 Nord
+PAZ02934;F;1943-05-09;Afragola;ASL Napoli 2 Nord
+PAZ02935;F;1978-04-11;Caivano;ASL Napoli 2 Nord
+PAZ02936;M;1948-09-13;Campoli del Monte Taburno;ASL Benevento
+PAZ02937;M;2001-07-14;Battipaglia;ASL Salerno
+PAZ02938;M;1998-09-26;Napoli;ASL Napoli 1 Centro
+PAZ02939;M;1958-09-11;Gragnano;ASL Napoli 3 Sud
+PAZ02940;M;1993-08-27;Ottaviano;ASL Napoli 3 Sud
+PAZ02941;F;1979-01-15;Napoli;ASL Napoli 1 Centro
+PAZ02942;M;1947-06-15;Grottaminarda;ASL Avellino
+PAZ02943;F;1955-11-13;Napoli;ASL Napoli 1 Centro
+PAZ02944;F;19/12/1964;Salerno;ASL Salerno
+PAZ02945;F;1969-02-10;Battipaglia;ASL Salerno
+PAZ02946;M;2010-01-15;Pozzuoli;ASL Napoli 2 Nord
+PAZ02947;F;1994-07-01;Napoli;ASL Napoli 1 Centro
+PAZ02948;M;1999-06-24;Roccarainola;ASL Napoli 3 Sud
+PAZ02949;M;1994-07-28;Ariano Irpino;ASL Avellino
+PAZ02950;M;1963-09-11;Napoli;ASL Napoli 1 Centro
+PAZ02951;M;1974-11-17;Napoli;ASL Napoli 1 Centro
+PAZ02952;F;1958-06-05;Vico Equense;ASL Napoli 3 Sud
+PAZ02953;F;1948-08-04;Afragola;ASL Napoli 2 Nord
+PAZ02954;F;1963-07-11;Salerno;ASL Salerno
+PAZ02955;M;1958-01-24;Torre del Greco;ASL Napoli 3 Sud
+PAZ02956;M;2000-06-26;Castellammare di Stabia;ASL Napoli 3 Sud
+PAZ02957;M;1964-11-18;San Valentino Torio;ASL Salerno
+PAZ02958;M;1971-09-18;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ02959;F;1944-03-10;Futani;ASL Salerno
+PAZ02960;M;1957-08-12;Lioni;ASL Avellino
+PAZ02961;M;1954-10-31;Lacco Ameno;ASL Napoli 2 Nord
+PAZ02962;M;1975-04-29;Napoli;ASL Napoli 1 Centro
+PAZ02963;M;2011-10-19;Napoli;ASL Napoli 1 Centro
+PAZ02964;F;1972-06-23;Ercolano;ASL Napoli 3 Sud
+PAZ02965;F;2006-10-08;Salerno;ASL Salerno
+PAZ02966;F;2001-04-09;Gragnano;ASL Napoli 3 Sud
+PAZ02967;F;1988-08-20;Pompei;ASL Napoli 3 Sud
+PAZ02968;M;13/10/1969;Napoli;ASL Napoli 1 Centro
+PAZ02969;F;1994-05-11;Napoli;ASL Napoli 1 Centro
+PAZ02970;M;1953-10-06;Casoria;ASL Napoli 2 Nord
+PAZ02971;M;1969-10-14;Napoli;ASL Napoli 1 Centro
+PAZ02972;F;1982-06-25;Pagani;ASL Salerno
+PAZ02973;M;1960-10-13;Napoli;ASL Napoli 1 Centro
+PAZ02974;F;06/08/1975;Frattamaggiore;ASL Napoli 2 Nord
+PAZ02975;F;1961-06-03;San Giorgio a Cremano;ASL Napoli 3 Sud
+PAZ02976;M;1985-02-16;Napoli;ASL Napoli 1 Centro
+PAZ02977;M;1966-05-18;Castel San Giorgio;ASL Salerno
+PAZ02978;F;11/02/1973;Giugliano in Campania;ASL Napoli 2 Nord
+PAZ02979;F;2006-02-22;Caivano;ASL Napoli 2 Nord
+PAZ02980;M;1961-06-13;Napoli;ASL Napoli 1 Centro
+PAZ02981;M;1994-09-18;Tufino;ASL Napoli 3 Sud
+PAZ02982;M;1958-11-14;Angri;ASL Salerno
+PAZ02983;F;1992-08-04;Avella;ASL Avellino
+PAZ02984;M;1942-12-27;San Nicola la Strada;ASL Caserta
+PAZ02985;M;1974-12-24;Pompei;ASL Napoli 3 Sud
+PAZ02986;F;1947-10-16;San Gregorio Matese;ASL Caserta
+PAZ02987;M;1988-12-28;Cardito;ASL Napoli 2 Nord
+PAZ02988;M;07/12/2004;Sant'Antonio Abate;ASL Napoli 3 Sud
+PAZ02989;F;1998-09-25;Napoli;ASL Napoli 1 Centro
+PAZ02990;M;1945-09-13;Macerata Campania;ASL Caserta
+PAZ02991;F;1963-04-11;Nocera Inferiore;ASL Salerno
+PAZ02992;M;2012-05-11;Mercato San Severino;ASL Salerno
+PAZ02993;F;2019-06-16;Napoli;ASL Napoli 1 Centro
+PAZ02994;F;23/09/1956;Napoli;ASL Napoli 1 Centro
+PAZ02995;F;1985-03-20;Marigliano;ASL Napoli 3 Sud
+PAZ02996;M;2009-10-20;Campagna;ASL Salerno
+PAZ02997;F;1948-10-08;Agropoli;ASL Salerno
+PAZ02998;F;1981-05-24;Calvi Risorta;ASL Caserta
+PAZ02999;M;1995-09-08;San Nicola la Strada;ASL Caserta
+PAZ03000;M;1962-08-21;Napoli;ASL Napoli 1 Centro

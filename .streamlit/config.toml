@@ -1,0 +1,67 @@
+[theme]
+base = "dark"
+headingFont = "'Bricolage Grotesque':https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700&display=swap"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+baseFontSize = 14
+baseFontWeight = 400
+headingFontSizes = ["1.75rem", "1.25rem", "1.05rem", "0.95rem", "0.875rem", "0.8rem"]
+headingFontWeights = [600, 600, 600, 500, 500, 500]
+metricValueFontSize = "1.85rem"
+metricValueFontWeight = 600
+baseRadius = "8px"
+buttonRadius = "6px"
+linkUnderline = false
+paddingTop = "1.25rem"
+paddingBottom = "2rem"
+showSidebarBorder = true
+
+[theme.dark]
+primaryColor = "#0891B2"
+backgroundColor = "#0F1419"
+secondaryBackgroundColor = "#1C2127"
+textColor = "#F1F5F9"
+borderColor = "#26303D"
+linkColor = "#2DD4BF"
+codeBackgroundColor = "#151A20"
+codeTextColor = "#F1F5F9"
+dataframeHeaderBackgroundColor = "#151A20"
+dataframeHeaderTextColor = "#CBD5E1"
+dataframeBorderColor = "#26303D"
+chartCategoricalColors = ["#2DD4BF", "#38BDF8", "#94A3B8", "#FCD34D", "#6EE7B7", "#FB923C"]
+chartSequentialColors = ["#083344", "#164E63", "#155E75", "#0E7490", "#0891B2", "#06B6D4", "#22D3EE", "#67E8F9", "#A5F3FC", "#CFFAFE"]
+
+[theme.dark.sidebar]
+backgroundColor = "#131920"
+secondaryBackgroundColor = "#1C2127"
+textColor = "#F1F5F9"
+borderColor = "#26303D"
+primaryColor = "#0891B2"
+linkColor = "#2DD4BF"
+codeBackgroundColor = "#151A20"
+codeTextColor = "#F1F5F9"
+
+[theme.light]
+primaryColor = "#0E7490"
+backgroundColor = "#F8FAFC"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0F172A"
+borderColor = "#E2E8F0"
+linkColor = "#0E7490"
+codeBackgroundColor = "#F1F5F9"
+codeTextColor = "#0F172A"
+dataframeHeaderBackgroundColor = "#F1F5F9"
+dataframeHeaderTextColor = "#0F172A"
+dataframeBorderColor = "#E2E8F0"
+chartCategoricalColors = ["#0E7490", "#0F766E", "#334155", "#B45309", "#15803D", "#0369A1"]
+chartSequentialColors = ["#ECFEFF", "#CFFAFE", "#A5F3FC", "#67E8F9", "#22D3EE", "#06B6D4", "#0891B2", "#0E7490", "#155E75", "#164E63"]
+
+[theme.light.sidebar]
+backgroundColor = "#F1F5F9"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0F172A"
+borderColor = "#E2E8F0"
+primaryColor = "#0E7490"
+linkColor = "#0E7490"
+codeBackgroundColor = "#F1F5F9"
+codeTextColor = "#0F172A"

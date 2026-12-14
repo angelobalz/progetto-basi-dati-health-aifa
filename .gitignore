@@ -1,0 +1,18 @@
+# Python & Virtual Env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Secrets & Local overrides
+.env
+.streamlit/secrets.toml
+app/.streamlit/secrets.toml
+
+# PDF pesanti grezzi (>100 MB complessivi; testi già estratti in TESTO_ATTO.csv e DB)
+dataset/Delibere Regionali/
+
+# OS files
+.DS_Store
+Thumbs.db

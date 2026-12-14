@@ -1,0 +1,107 @@
+id_determina,numero_determina,data_determina,tipo_provvedimento,esito,classe,regime_fornitura,flag_registro_monitoraggio,gu_serie,gu_numero,gu_data
+1,29/2024,2024-01-29,Estensione delle indicazioni terapeutiche,Ammesso alla rimborsabilità,H,RNRL,NO,Serie Generale,30,2024-02-06
+2,54/2024,2024-01-29,Estensione delle indicazioni terapeutiche,Ammesso alla rimborsabilità,H,RNRL,SI,Serie Generale,34,2024-02-10
+3,96/2024,2024-02-12,Estensione delle indicazioni terapeutiche,Ammesso alla rimborsabilità,H,OSP,SI,Serie Generale,40,2024-02-17
+4,89/2024,2024-02-12,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,H,OSP,SI,Serie Generale,40,2024-02-17
+5,35/2024,2024-01-29,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,H,OSP,SI,Serie Generale,32,2024-02-08
+6,36/2024,2024-01-29,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,H,OSP,SI,Serie Generale,32,2024-02-08
+7,5/2024,2024-01-15,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,H,RNRL,NO,Serie Generale,18,2024-01-23
+8,79/2023,2023-11-14,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,A,RRL,NO,Serie Generale,274,2023-11-23
+9,27/2024,2024-03-04,Estensione delle indicazioni terapeutiche,Ammesso alla rimborsabilità,H,RNRL,SI,Serie Generale,63,2024-03-15
+10,7/2024,2024-03-01,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,H,OSP,SI,Serie Generale,63,2024-03-15
+11,45/2024,2024-03-04,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,H,OSP,SI,Serie Generale,64,2024-03-16
+12,16/2024,2024-05-16,Estensione delle indicazioni terapeutiche,Ammesso alla rimborsabilità,H,RNRL,NO,Serie Generale,118,2024-05-22
+13,33/2024,2024-05-17,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,H,RNRL,SI,Serie Generale,121,2024-05-25
+14,35/2024,2024-05-17,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,A,RNRL,NO,Serie Generale,121,2024-05-25
+15,43/2024,2024-05-17,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,H,RRL,SI,Serie Generale,133,2024-06-08
+16,194/2024,2024-07-05,Estensione delle indicazioni terapeutiche,Ammesso alla rimborsabilità,H,RRL,NO,Serie Generale,169,2024-07-20
+17,218/2024,2024-07-09,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,H,RNRL,SI,Serie Generale,181,2024-08-03
+18,388/2024,2024-07-31,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,H,RRL,NO,Serie Generale,188,2024-08-12
+19,368/2024,2024-07-31,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,H,RRL,NO,Serie Generale,188,2024-08-12
+20,230/2024,2024-07-09,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,H,RRL,NO,Serie Generale,178,2024-07-31
+21,202/2024,2024-07-05,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,H,RRL,NO,Serie Generale,178,2024-07-31
+22,312/2024,2024-07-16,Estensione delle indicazioni terapeutiche,Ammesso alla rimborsabilità,H,OSP,SI,Serie Generale,175,2024-07-27
+23,461/2024,2024-09-05,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,H,RNRL,SI,Serie Generale,223,2024-09-23
+24,206/2024,2024-07-09,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,H,RNRL,SI,Serie Generale,179,2024-08-01
+25,466/2024,2024-09-05,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,H,OSP,SI,Serie Generale,220,2024-09-19
+26,473/2024,2024-09-05,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,H,OSP,SI,Serie Generale,221,2024-09-20
+27,497/2024,2024-09-19,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,H,OSP,SI,Serie Generale,225,2024-09-25
+28,449/2024,2024-09-05,Estensione delle indicazioni terapeutiche,Ammesso alla rimborsabilità,H,RNRL,NO,Serie Generale,218,2024-09-17
+29,506/2024,2024-09-30,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,A,RRL,SI,Serie Generale,233,2024-10-04
+30,379/2024,2024-07-31,Estensione delle indicazioni terapeutiche,Ammesso alla rimborsabilità,A,RRL,SI,Serie Generale,195,2024-08-21
+31,381/2024,2024-07-31,Estensione delle indicazioni terapeutiche,Ammesso alla rimborsabilità,H,RNRL,NO,Serie Generale,195,2024-08-21
+32,601/2024,2024-10-17,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,H,RNRL,SI,Serie Generale,248,2024-10-22
+33,463/2024,2024-09-05,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,H,RNRL,NO,Serie Generale,218,2024-09-17
+34,513/2024,2024-09-30,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,H,RNRL,NO,Serie Generale,242,2024-10-22
+35,509/2024,2024-09-30,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,H,RNRL,NO,Serie Generale,242,2024-10-22
+36,781/2024,2024-12-19,Estensione delle indicazioni terapeutiche,Ammesso alla rimborsabilità,H,RNRL,SI,Serie Generale,304,2024-12-30
+37,15/2025,2025-01-10,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,H,RNRL,SI,Serie Generale,19,2025-01-24
+38,775/2024,2024-12-13,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,H,OSP,NO,Serie Generale,298,2024-12-20
+39,768/2024,2024-12-05,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,H,RRL,SI,Serie Generale,297,2024-12-19
+40,48/2025,2025-01-10,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,H,RNRL,SI,Serie Generale,24,2025-01-30
+41,178/2025,2025-01-29,Estensione delle indicazioni terapeutiche,Ammesso alla rimborsabilità,H,RNRL,SI,Serie Generale,35,2025-02-12
+42,3/2025,2025-01-10,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,H,OSP,NO,Serie Generale,17,2025-01-22
+43,53/2025,2025-01-10,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,H,RRL,NO,Serie Generale,25,2025-01-31
+44,187/2025,2025-01-29,Estensione delle indicazioni terapeutiche,Ammesso alla rimborsabilità,H,RNRL,SI,Serie Generale,38,2025-02-15
+45,190/2025,2025-01-31,Estensione delle indicazioni terapeutiche,Ammesso alla rimborsabilità,H,RNRL,SI,Serie Generale,35,2025-02-12
+46,240/2025,2025-02-20,Estensione delle indicazioni terapeutiche,Ammesso alla rimborsabilità,H,OSP,SI,Serie Generale,51,2025-03-03
+47,239/2025,2025-02-20,Estensione delle indicazioni terapeutiche,Ammesso alla rimborsabilità,H,OSP,SI,Serie Generale,51,2025-03-03
+48,176/2025,2025-01-29,Estensione delle indicazioni terapeutiche,Ammesso alla rimborsabilità,A,RNRL,NO,Serie Generale,37,2025-02-14
+49,267/2025,2025-03-04,Estensione delle indicazioni terapeutiche,Ammesso alla rimborsabilità,H,OSP,SI,Serie Generale,69,2025-03-24
+50,347/2025,2025-01-10,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,H,OSP,SI,Serie Generale,66,2025-03-20
+51,256/2025,2025-03-04,Estensione delle indicazioni terapeutiche,Ammesso alla rimborsabilità,H,RNRL,NO,Serie Generale,68,2025-03-22
+52,241/2025,2025-02-20,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,H,OSP,SI,Serie Generale,51,2025-03-03
+53,37/2025,2025-01-10,Nuova confezione,Ammesso alla rimborsabilità,H,RNRL,SI,Serie Generale,23,2025-01-29
+54,664/2025,2025-05-07,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,H,OSP,SI,Serie Generale,114,2025-05-19
+55,652/2025,2025-05-07,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,H,RNRL,SI,Serie Generale,114,2025-05-19
+56,649/2025,2025-05-07,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,H,OSP,SI,Serie Generale,114,2025-05-19
+57,767/2025,2025-06-04,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,A,RNRL,NO,Serie Generale,138,2025-06-17
+58,765/2025,2025-06-04,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,H,RRL,SI,Serie Generale,135,2025-06-13
+59,820/2025,2025-06-06,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,H,RNRL,NO,Serie Generale,248,2025-10-24
+60,1402/2025,2025-10-21,Estensione delle indicazioni terapeutiche,Ammesso alla rimborsabilità,H,OSP,SI,Serie Generale,250,2025-10-27
+61,1356/2025,2025-10-13,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,H,RNRL,SI,Serie Generale,248,2025-10-24
+62,1278/2025,2025-09-30,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,H,RRL,SI,Serie Generale,233,2025-10-07
+63,1280/2025,2025-09-30,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,H,OSP,SI,Serie Generale,233,2025-10-07
+64,1249/2025,2025-09-30,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,H,OSP,SI,Serie Generale,233,2025-10-07
+65,1317/2025,2025-10-10,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,H,RNRL,SI,Serie Generale,245,2025-10-21
+66,1487/2025,2025-10-29,Estensione delle indicazioni terapeutiche,Ammesso alla rimborsabilità,H,OSP,SI,Serie Generale,258,2025-11-06
+67,1760/2025,2025-12-16,Estensione delle indicazioni terapeutiche,Ammesso alla rimborsabilità,H,RNRL,NO,Serie Generale,300,2025-12-29
+68,1681/2025,2025-11-28,Estensione delle indicazioni terapeutiche,Ammesso alla rimborsabilità,H,OSP,SI,Serie Generale,290,2025-12-15
+69,20/2026,2026-01-16,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,H,OSP,SI,Serie Generale,21,2026-01-27
+70,4/2026,2026-01-13,Estensione delle indicazioni terapeutiche,Ammesso alla rimborsabilità,H,OSP,NO,Serie Generale,15,2026-01-20
+71,5/2026,2026-01-13,Estensione delle indicazioni terapeutiche,Ammesso alla rimborsabilità,H,OSP,SI,Serie Generale,15,2026-01-20
+72,1808/2025,2025-12-23,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,A,RRL,NO,Serie Generale,7,2026-01-10
+73,1641/2025,2025-11-19,Estensione delle indicazioni terapeutiche,Ammesso alla rimborsabilità,H,RNRL,NO,Serie Generale,279,2025-12-01
+74,1667/2025,2025-11-24,Estensione delle indicazioni terapeutiche,Ammesso alla rimborsabilità,H,RNRL,NO,Serie Generale,279,2025-12-01
+75,1101/2025,2025-08-26,Estensione delle indicazioni terapeutiche,Ammesso alla rimborsabilità,A,RRL,NO,Serie Generale,203,2025-09-02
+76,106/2026,2026-01-28,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,H,RRL,SI,Serie Generale,24,2026-01-30
+77,19/2026,2026-01-16,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,A,RRL,NO,Serie Generale,21,2026-01-27
+78,1815/2025,2025-12-23,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,H,RRL,SI,Serie Generale,7,2026-01-10
+79,108/2026,2026-02-03,Estensione delle indicazioni terapeutiche,Ammesso alla rimborsabilità,,RNRL,NO,Serie Generale,30,2026-02-06
+80,204/2026,2026-02-24,Estensione delle indicazioni terapeutiche,Ammesso alla rimborsabilità,,RNRL,SI,Serie Generale,54,2026-03-06
+81,357/2026,2026-03-19,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,H,RNRL,SI,Serie Generale,71,2026-03-26
+82,316/2026,2026-03-13,Estensione delle indicazioni terapeutiche,Ammesso alla rimborsabilità,H,RRL,SI,Serie Generale,70,2026-03-25
+83,358/2026,2026-03-19,Estensione delle indicazioni terapeutiche,Ammesso alla rimborsabilità,,RNRL,SI,Serie Generale,71,2026-03-26
+84,392/2026,2026-03-26,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,H,OSP,SI,Serie Generale,78,2026-04-03
+85,386/2026,2026-03-26,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,H,RNRL,NO,Serie Generale,78,2026-04-03
+86,385/2026,2026-03-26,Estensione delle indicazioni terapeutiche,Ammesso alla rimborsabilità,H,OSP,SI,Serie Generale,78,2026-04-03
+87,361/2026,2026-03-25,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,A,RRL,NO,Serie Generale,76,2026-04-01
+88,439/2026,2026-04-01,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,H,OSP,SI,Serie Generale,85,2026-04-13
+89,522/2026,2026-04-20,Estensione delle indicazioni terapeutiche,Ammesso alla rimborsabilità,,OSP,SI,Serie Generale,97,2026-04-28
+90,521/2026,2026-04-20,Estensione delle indicazioni terapeutiche,Ammesso alla rimborsabilità,H,OSP,NO,Serie Generale,97,2026-04-28
+91,530/2026,2026-04-20,Estensione delle indicazioni terapeutiche,Ammesso alla rimborsabilità,H,OSP,SI,Serie Generale,97,2026-04-28
+92,528/2026,2026-04-20,Estensione delle indicazioni terapeutiche,Ammesso alla rimborsabilità,A,RRL,NO,Serie Generale,97,2026-04-28
+93,519/2026,2026-04-20,Estensione delle indicazioni terapeutiche,Ammesso alla rimborsabilità,H,RNRL,SI,Serie Generale,97,2026-04-28
+94,526/2026,2026-04-20,Estensione delle indicazioni terapeutiche,Ammesso alla rimborsabilità,H,RRL,NO,Serie Generale,97,2026-04-28
+95,675/2026,2026-05-21,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,H,RNRL,NO,Serie Generale,122,2026-05-28
+96,759/2026,2026-05-29,Estensione delle indicazioni terapeutiche,Ammesso alla rimborsabilità,H,RNRL,NO,Serie Generale,134,2026-06-12
+97,648/2026,2026-05-14,Estensione delle indicazioni terapeutiche,Ammesso alla rimborsabilità,H,OSP,SI,Serie Generale,122,2026-05-28
+98,736/2026,2026-05-27,Estensione delle indicazioni terapeutiche,Ammesso alla rimborsabilità,H,RNRL,SI,Serie Generale,128,2026-06-05
+99,664/2026,2026-05-21,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,,RRL,NO,Serie Generale,122,2026-05-28
+100,851/2026,2026-06-15,Estensione delle indicazioni terapeutiche,Ammesso alla rimborsabilità,,OSP,SI,Serie Generale,142,2026-06-22
+101,655/2026,2026-05-21,Estensione delle indicazioni terapeutiche,Ammesso alla rimborsabilità,H,RNRL,SI,Serie Generale,122,2026-05-28
+102,649/2026,2026-05-14,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,H,RNRL,NO,Serie Generale,120,2026-05-26
+103,946/2026,2026-07-13,Estensione delle indicazioni terapeutiche,Ammesso alla rimborsabilità,H,RNRL,SI,Serie Generale,165,2026-07-18
+104,898/2026,2026-06-30,Classificazione ai fini della rimborsabilità,Ammesso alla rimborsabilità,H,RNRL,NO,Serie Generale,158,2026-07-10
+105,,2026-06-19,Parere della Commissione Scientifica ed Economica (CSE),Non ammesso alla rimborsabilità,,,NO,,,
+106,,2026-06-19,Parere della Commissione Scientifica ed Economica (CSE),Non ammesso alla rimborsabilità,,,NO,,,

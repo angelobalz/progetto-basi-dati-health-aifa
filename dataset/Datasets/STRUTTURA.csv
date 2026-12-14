@@ -1,0 +1,86 @@
+codice_struttura;denominazione;azienda_sanitaria;tipo_struttura;comune;provincia
+STR001;A.O.R.N. Antonio Cardarelli;AORN Antonio Cardarelli;Azienda ospedaliera;Napoli;NA
+STR002;A.O.U. Federico II;AOU Federico II;Azienda ospedaliera universitaria;Napoli;NA
+STR003;A.O.U. Università degli Studi della Campania Luigi Vanvitelli;AOU Luigi Vanvitelli;Azienda ospedaliera universitaria;Napoli;NA
+STR004;A.O.U. San Giovanni di Dio e Ruggi d'Aragona;AOU San Giovanni di Dio e Ruggi d'Aragona;Azienda ospedaliera universitaria;Salerno;SA
+STR005;A.O.R.N. San Giuseppe Moscati;AORN San Giuseppe Moscati;Azienda ospedaliera;Avellino;AV
+STR006;A.O.R.N. Sant'Anna e San Sebastiano;AORN Sant'Anna e San Sebastiano;Azienda ospedaliera;Caserta;CE
+STR007;A.O.R.N. San Pio - P.O. Gaetano Rummo;AORN San Pio;Azienda ospedaliera;Benevento;BN
+STR008;A.O.R.N. San Pio - P.O. Sant'Alfonso Maria de' Liguori;AORN San Pio;Presidio ospedaliero;Sant'Agata de' Goti;BN
+STR009;A.O.R.N. dei Colli - P.O. Monaldi;AORN dei Colli;Presidio ospedaliero;Napoli;NA
+STR010;A.O.R.N. dei Colli - P.O. Cotugno;AORN dei Colli;Presidio ospedaliero;Napoli;NA
+STR011;A.O.R.N. dei Colli - P.O. C.T.O.;AORN dei Colli;Presidio ospedaliero;Napoli;NA
+STR012;A.O.R.N. Santobono-Pausilipon - P.O. Santobono;AORN Santobono-Pausilipon;Presidio ospedaliero;Napoli;NA
+STR013;A.O.R.N. Santobono-Pausilipon - P.O. Pausilipon;AORN Santobono-Pausilipon;Presidio ospedaliero;Napoli;NA
+STR014;IRCCS Istituto Nazionale Tumori Fondazione G. Pascale;IRCCS Fondazione G. Pascale;IRCCS;Napoli;NA
+STR015;P.O. Ospedale del Mare;ASL Napoli 1 Centro;Presidio ospedaliero;Napoli;NA
+STR016;P.O. San Paolo;ASL Napoli 1 Centro;Presidio ospedaliero;Napoli;NA
+STR017;P.O. Pellegrini;ASL Napoli 1 Centro;Presidio ospedaliero;Napoli;NA
+STR018;P.O. Loreto Mare;ASL Napoli 1 Centro;Presidio ospedaliero;Napoli;NA
+STR019;P.O. San Giovanni Bosco;ASL Napoli 1 Centro;Presidio ospedaliero;Napoli;NA
+STR020;P.O. Ascalesi;ASL Napoli 1 Centro;Presidio ospedaliero;Napoli;NA
+STR021;P.O. San Giuliano;ASL Napoli 2 Nord;Presidio ospedaliero;Giugliano in Campania;NA
+STR022;P.O. Santa Maria delle Grazie;ASL Napoli 2 Nord;Presidio ospedaliero;Pozzuoli;NA
+STR023;P.O. San Giovanni di Dio;ASL Napoli 2 Nord;Presidio ospedaliero;Frattamaggiore;NA
+STR024;P.O. Anna Rizzoli;ASL Napoli 2 Nord;Presidio ospedaliero;Lacco Ameno;NA
+STR025;P.O. San Leonardo;ASL Napoli 3 Sud;Presidio ospedaliero;Castellammare di Stabia;NA
+STR026;P.O. Santa Maria della Pietà;ASL Napoli 3 Sud;Presidio ospedaliero;Nola;NA
+STR027;P.O. Sant'Anna e Madonna della Neve;ASL Napoli 3 Sud;Presidio ospedaliero;Boscotrecase;NA
+STR028;P.O. Nuovo Gragnano;ASL Napoli 3 Sud;Presidio ospedaliero;Gragnano;NA
+STR029;P.O. Apicella;ASL Napoli 3 Sud;Presidio ospedaliero;Pollena Trocchia;NA
+STR030;P.O. Santa Maria della Misericordia;ASL Napoli 3 Sud;Presidio ospedaliero;Sorrento;NA
+STR031;P.O. Maria SS. Addolorata;ASL Salerno;Presidio ospedaliero;Eboli;SA
+STR032;P.O. San Luca;ASL Salerno;Presidio ospedaliero;Vallo della Lucania;SA
+STR033;P.O. Umberto I;ASL Salerno;Presidio ospedaliero;Nocera Inferiore;SA
+STR034;P.O. Andrea Tortora;ASL Salerno;Presidio ospedaliero;Pagani;SA
+STR035;P.O. Luigi Curto;ASL Salerno;Presidio ospedaliero;Polla;SA
+STR036;P.O. Immacolata;ASL Salerno;Presidio ospedaliero;Sapri;SA
+STR037;P.O. Santa Maria della Speranza;ASL Salerno;Presidio ospedaliero;Battipaglia;SA
+STR038;P.O. Martiri del Villa Malta;ASL Salerno;Presidio ospedaliero;Sarno;SA
+STR039;P.O. Mauro Scarlato;ASL Salerno;Presidio ospedaliero;Scafati;SA
+STR040;P.O. Sant'Arsenio Oliveto Citra;ASL Salerno;Presidio ospedaliero;Oliveto Citra;SA
+STR041;P.O. Roccadaspide;ASL Salerno;Presidio ospedaliero;Roccadaspide;SA
+STR042;P.O. San Giuseppe e Melorio;ASL Caserta;Presidio ospedaliero;Santa Maria Capua Vetere;CE
+STR043;P.O. San Giuseppe Moscati;ASL Caserta;Presidio ospedaliero;Aversa;CE
+STR044;P.O. San Rocco;ASL Caserta;Presidio ospedaliero;Sessa Aurunca;CE
+STR045;P.O. Ave Gratia Plena;ASL Caserta;Presidio ospedaliero;Piedimonte Matese;CE
+STR046;P.O. di Marcianise;ASL Caserta;Presidio ospedaliero;Marcianise;CE
+STR047;P.O. di Maddaloni;ASL Caserta;Presidio ospedaliero;Maddaloni;CE
+STR048;P.O. di San Felice a Cancello;ASL Caserta;Presidio ospedaliero;San Felice a Cancello;CE
+STR049;P.O. Frangipane;ASL Avellino;Presidio ospedaliero;Ariano Irpino;AV
+STR050;P.O. Criscuoli;ASL Avellino;Presidio ospedaliero;Sant'Angelo dei Lombardi;AV
+STR051;P.O. Landolfi;ASL Avellino;Presidio ospedaliero;Solofra;AV
+STR052;Ospedale Sacro Cuore di Gesù Fatebenefratelli;ASL Benevento;Ospedale classificato;Benevento;BN
+STR053;Ospedale Camilliani;ASL Napoli 2 Nord;Ospedale classificato;Casoria;NA
+STR054;A.O.R.N. dei Colli;AORN dei Colli;Azienda ospedaliera;Napoli;NA
+STR055;Ospedale Evangelico Betania;ASL Napoli 1 Centro;Ospedale classificato;Napoli;NA
+STR056;Ospedale Fatebenefratelli Buon Consiglio;ASL Napoli 1 Centro;Ospedale classificato;Napoli;NA
+STR057;Ospedale Villa Betania - Istituto Clinico Mediterraneo;ASL Salerno;Struttura privata accreditata;Agropoli;SA
+STR058;P.O. Maresca;ASL Napoli 3 Sud;Presidio ospedaliero;Torre del Greco;NA
+STR059;P.O. De Luca e Rossano;ASL Napoli 3 Sud;Presidio ospedaliero;Vico Equense;NA
+STR060;P.O. San Gennaro dei Poveri;ASL Napoli 1 Centro;Presidio ospedaliero;Napoli;NA
+STR061;P.O. Ospedale degli Incurabili;ASL Napoli 1 Centro;Presidio ospedaliero;Napoli;NA
+STR062;P.O. Capilupi;ASL Napoli 1 Centro;Presidio ospedaliero;Capri;NA
+STR063;P.O. Giovanni da Procida;AOU San Giovanni di Dio e Ruggi d'Aragona;Presidio ospedaliero;Salerno;SA
+STR064;P.O. Amico G. Fucito;AOU San Giovanni di Dio e Ruggi d'Aragona;Presidio ospedaliero;Mercato San Severino;SA
+STR065;P.O. Santa Maria Incoronata dell'Olmo;AOU San Giovanni di Dio e Ruggi d'Aragona;Presidio ospedaliero;Cava de' Tirreni;SA
+STR066;Presidio di San Marco dei Cavoti;ASL Benevento;Presidio territoriale;San Marco dei Cavoti;BN
+STR067;Poliambulatorio distrettuale di Montesarchio;ASL Benevento;Poliambulatorio distrettuale;Montesarchio;BN
+STR068;Poliambulatorio di Sant'Agata de' Goti;ASL Benevento;Poliambulatorio distrettuale;Sant'Agata de' Goti;BN
+STR069;Poliambulatorio Distretto BN1;ASL Benevento;Poliambulatorio distrettuale;Benevento;BN
+STR070;Fondazione Salvatore Maugeri IRCCS;ASL Benevento;IRCCS privato;Telese Terme;BN
+STR071;Poliambulatorio Distretto 35;ASL Napoli 2 Nord;Poliambulatorio distrettuale;Pozzuoli;NA
+STR072;Poliambulatorio Distretto 37;ASL Napoli 2 Nord;Poliambulatorio distrettuale;Giugliano in Campania;NA
+STR073;Poliambulatorio Distretto 38;ASL Napoli 2 Nord;Poliambulatorio distrettuale;Marano di Napoli;NA
+STR074;Poliambulatorio Distretto 34;ASL Napoli 3 Sud;Poliambulatorio distrettuale;Portici;NA
+STR075;Poliambulatorio Distretto 59;ASL Napoli 3 Sud;Poliambulatorio distrettuale;Sant'Agnello;NA
+STR076;Poliambulatorio Distretto 60;ASL Salerno;Poliambulatorio distrettuale;Nocera Inferiore;SA
+STR077;Poliambulatorio Distretto 66;ASL Salerno;Poliambulatorio distrettuale;Salerno;SA
+STR078;Poliambulatorio San Gennaro ad Antignano;ASL Napoli 1 Centro;Poliambulatorio distrettuale;Napoli;NA
+STR079;Poliambulatorio Via Winspeare;ASL Napoli 1 Centro;Poliambulatorio distrettuale;Napoli;NA
+STR080;Poliambulatorio Cesare Battisti;ASL Napoli 1 Centro;Poliambulatorio distrettuale;Napoli;NA
+STR081;PSI Napoli Est Barra;ASL Napoli 1 Centro;Presidio sanitario intermedio;Napoli;NA
+STR082;Casa di cura Maria SS. della Pietà;ASL Napoli 2 Nord;Struttura privata accreditata;Casoria;NA
+STR083;Casa di cura Tortorella;ASL Salerno;Struttura privata accreditata;Salerno;SA
+STR084;Casa di cura Luigi Cobellis;ASL Salerno;Struttura privata accreditata;Vallo della Lucania;SA
+STR085;Casa di cura Villa Fiorita;ASL Caserta;Struttura privata accreditata;Capua;CE

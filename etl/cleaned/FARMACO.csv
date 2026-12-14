@@ -1,0 +1,409 @@
+codice_aic,principio_attivo,medicinale,confezione,codice_atc,classe,regime_fornitura,modalita_erogazione,canale_rendicontazione
+050673033,apremilast,Apremilast,56 cpr rivestite 30 mg,L04AA32,A,RRL,distribuzione diretta,File F canale D
+050724020,apremilast,Apremilast,56 cpr rivestite 30 mg,L04AA32,A,RRL,distribuzione diretta,File F canale D
+050961022,apremilast,Apremilast,56 cpr rivestite 30 mg,L04AA32,A,RRL,distribuzione diretta,File F canale D
+051205033,apremilast,Apremilast,56 cpr rivestite 30 mg,L04AA32,A,RRL,distribuzione diretta,File F canale D
+051718031,apremilast,Apremilast,56x1 cpr rivestite 30 mg,L04AA32,A,RRL,distribuzione diretta,File F canale D
+043867023,apremilast,Otezla,56 cpr rivestite 30 mg,L04AA32,A,RRL,distribuzione diretta,File F canale D
+050673019,apremilast,Apremilast,27 cpr rivestite 4 x 10 mg + 4 x 20 mg + 19 x 30 mg,L04AA32,A,RRL,distribuzione diretta,File F canale D
+050724018,apremilast,Apremilast,27 cpr rivestite 4 x 10 mg + 4 x 20 mg + 19 x 30 mg,L04AA32,A,RRL,distribuzione diretta,File F canale D
+050961010,apremilast,Apremilast,27 cpr rivestite 4 x 10 mg + 4 x 20 mg + 19 x 30 mg,L04AA32,A,RRL,distribuzione diretta,File F canale D
+051205019,apremilast,Apremilast,27 cpr rivestite 4 x 10 mg + 4 x 20 mg + 19 x 30 mg,L04AA32,A,RRL,distribuzione diretta,File F canale D
+051718068,apremilast,Apremilast,27x1 cpr rivestite 4x1 10 mg + 4x1 20 mg + 19x1 30 mg,L04AA32,A,RRL,distribuzione diretta,File F canale D
+043867011,apremilast,Otezla,4 cpr rivestite da 10 mg + 4 cpr rivestite da 20 mg + 19 cpr rivestite da 30 mg. Confezione da 27 compresse,L04AA32,A,RRL,distribuzione diretta,File F canale D
+043867047,apremilast,Otezla,4 cpr rivestite da 10 mg + 23 cpr rivestite da 20 mg confezione da 27 compresse,L04AA32,A,RRL,distribuzione diretta,File F canale D
+043867050,apremilast,Otezla,56 cpr rivestite 20 mg,L04AA32,A,RRL,distribuzione diretta,File F canale D
+050825013,atogepant,Aquipta,28 cpr 10 mg,N02CD07,A,RRL,distribuzione diretta,File F canale D
+050825037,atogepant,Aquipta,28 cpr 60 mg,N02CD07,A,RRL,distribuzione diretta,File F canale D
+045931021,benralizumab,Fasenra,1 penna preriempita SC 1 ml 30 mg/ml,R03DX10,A,RRL,distribuzione diretta,File F canale D
+045931019,benralizumab,Fasenra,1 siringa preriempita SC 1 ml 30 mg/ml,R03DX10,A,RRL,distribuzione diretta,File F canale D
+044698013,brivaracetam,Nubriveo,14 cpr rivestite 10 mg,N03AX23,A,,,
+044698189,brivaracetam,Nubriveo,56 cpr rivestite 100 mg,N03AX23,A,,,
+044698064,brivaracetam,Nubriveo,56 cpr rivestite 25 mg,N03AX23,A,,,
+044698102,brivaracetam,Nubriveo,56 cpr rivestite 50 mg,N03AX23,A,,,
+044698140,brivaracetam,Nubriveo,56 cpr rivestite 75 mg,N03AX23,A,,,
+044698215,brivaracetam,Nubriveo,orale soluz 300 ml 10 mg/ml con siringa graduata,N03AX23,A,,,
+048251019,cannabidiolo,Epidyolex,orale soluz 100 mg/ml 100 ml,N03AX,A,,,
+049442128,cenobamato,Ontozry,28 cpr rivestite 200 mg,N03AX,A,,,
+049442116,cenobamato,Ontozry,14 cpr rivestite 200 mg,N03AX,A,,,
+049442015,cenobamato,Ontozry,"14 cpr rivestite 25 mg + 14 cpr 12,5 mg",N03AX,A,,,
+049442027,cenobamato,Ontozry,14 cpr rivestite 50 mg,N03AX,A,,,
+049442039,cenobamato,Ontozry,28 cpr rivestite 50 mg,N03AX,A,,,
+049442054,cenobamato,Ontozry,14 cpr rivestite 100 mg,N03AX,A,,,
+049442066,cenobamato,Ontozry,28 cpr rivestite 100 mg,N03AX,A,,,
+049442080,cenobamato,Ontozry,14 cpr rivestite 150 mg,N03AX,A,,,
+049442092,cenobamato,Ontozry,28 cpr rivestite 150 mg,N03AX,A,,,
+051814034,concizumab,Alhemo,"1 penna SC 60 mg/1,5 ml 40 mg/ml",B02BX10,A,RRL,distribuzione diretta,File F canale D
+051814059,concizumab,Alhemo,"1 penna SC 150 mg/1,5 ml 100 mg/ml",B02BX10,A,RRL,distribuzione diretta,File F canale D
+051814073,concizumab,Alhemo,1 penna SC 300 mg/3 ml 100 mg/ml,B02BX10,A,RRL,distribuzione diretta,File F canale D
+045676184,dupilumab,Dupixent,2 penne preriempite SC 300 mg 2 ml,D11AH05,A,RRL,distribuzione diretta,File F canale D
+045676273,dupilumab,Dupixent,2 penne preriempite SC 300 mg 2 ml,D11AH05,A,RRL,distribuzione diretta,File F canale D
+045676069,dupilumab,Dupixent,2 siringhe preriempite SC 300 mg 2 ml,D11AH05,A,RRL,distribuzione diretta,File F canale D
+045676246,dupilumab,Dupixent,"2 penne preriempite SC 200 mg 1,14 ml",D11AH05,A,RRL,distribuzione diretta,File F canale D
+045676107,dupilumab,Dupixent,"2 siringhe preriempite SC 200 mg 1,14 ml",D11AH05,A,RRL,distribuzione diretta,File F canale D
+045676172,dupilumab,Dupixent,1 penna preriempita SC 300 mg 2 ml,D11AH05,A,RRL,distribuzione diretta,File F canale D
+045676057,dupilumab,Dupixent,1 siringa preriempita SC 300 mg 2 ml,D11AH05,A,RRL,distribuzione diretta,File F canale D
+045676133,dupilumab,Dupixent,"1 penna preriempita SC 200 mg 1,14 ml",D11AH05,A,RRL,distribuzione diretta,File F canale D
+045676095,dupilumab,Dupixent,"1 siringa preriempita SC 200 mg 1,14 ml",D11AH05,A,RRL,distribuzione diretta,File F canale D
+051253019,efanesoctocog alfa,Altuvoct,1 flaconcino EV polv 250 UI + 1 sir preriempita solv 3 ml,B02BD02,A,RRL,distribuzione diretta,File F canale D
+051253021,efanesoctocog alfa,Altuvoct,1 flaconcino EV polv 500 UI + 1 sir preriempita solv 3 ml,B02BD02,A,RRL,distribuzione diretta,File F canale D
+051253045,efanesoctocog alfa,Altuvoct,1 flaconcino EV polv 1.000 UI + 1 sir preriempita solv 3 ml,B02BD02,A,RRL,distribuzione diretta,File F canale D
+051253058,efanesoctocog alfa,Altuvoct,1 flaconcino EV polv 2.000 UI + 1 sir preriempita solv 3 ml,B02BD02,A,RRL,distribuzione diretta,File F canale D
+051253060,efanesoctocog alfa,Altuvoct,1 flaconcino EV polv 3.000 UI + 1 sir preriempita solv 3 ml,B02BD02,A,RRL,distribuzione diretta,File F canale D
+051253072,efanesoctocog alfa,Altuvoct,1 flaconcino EV polvere 4.000 UI + 1 siringa preriempita solv 3 ml,B02BD02,A,RRL,distribuzione diretta,File F canale D
+046130023,emicizumab,Hemlibra,"1 flaconcino SC 150 mg/ml 0,4 ml",B02BX06,A,RRL,distribuzione diretta,File F canale D
+046130035,emicizumab,Hemlibra,"1 flaconcino SC 150 mg/ml 0,7 ml",B02BX06,A,RRL,distribuzione diretta,File F canale D
+046130047,emicizumab,Hemlibra,1 flaconcino SC 150 mg/ml 1 ml,B02BX06,A,RRL,distribuzione diretta,File F canale D
+046130011,emicizumab,Hemlibra,1 flaconcino SC 30 mg/ml 1 ml,B02BX06,A,RRL,distribuzione diretta,File F canale D
+046130062,emicizumab,Hemlibra,"1 flaconcino SC 30 mg/ml 0,4 ml",B02BX06,A,RRL,distribuzione diretta,File F canale D
+049286026,fenfluramina,Fintepla,"os soluz 120 ml 2,2 mg/ml + 1 adattatore per flacone + 2 sir 3 ml + 2 sir 6 ml",N03,A,,,
+049286040,fenfluramina,Fintepla,"os soluz 360 ml 2,2 mg/ml + 1 adattatore per flacone + 2 sir 3 ml + 2 sir 6 ml",N03,A,,,
+051360016,fruquintinib,Fruzaqla,21 cps 1 mg flacone,L01EK,A,RNRL,distribuzione diretta,File F canale D
+051360028,fruquintinib,Fruzaqla,21 cps 5 mg flacone,L01EK,A,RNRL,distribuzione diretta,File F canale D
+048905018,luspatercept,Reblozyl,1 flaconcino SC polv 25 mg,B03XA06,A,RNRL,,File F canale E
+048905020,luspatercept,Reblozyl,1 flaconcino SC polv 75 mg,B03XA06,A,RNRL,,File F canale E
+051757021,marstacimab,Hympavzi,1 penna SC 1 ml 150 mg/ml,B02BX11,A,RRL,distribuzione diretta,File F canale D
+044648018,mepolizumab,Nucala,1 flaconcino SC 100 mg,R03DX09,A,,,
+044648032,mepolizumab,Nucala,1 penna preriempita SC 100 mg 1 ml,R03DX09,A,,,
+044648057,mepolizumab,Nucala,1 siringa preriempita SC 100 mg 1 ml,R03DX09,A,,,
+044648044,mepolizumab,Nucala,3 penne preriempite SC 100 mg 1 ml,R03DX09,A,,,
+044648069,mepolizumab,Nucala,3 siringhe preriempite SC 100 mg 1 ml,R03DX09,A,,,
+044648095,mepolizumab,Nucala,"1 siringa preriempita SC 40 mg 0,4 ml",R03DX09,A,,,
+051999011,nemolizumab,Nemluvio,"1 penna preriempita SC 30 mg 0,49 ml 61,5 mg/ml",D11AH12,A,RRL,distribuzione diretta,File F canale D
+051249062,omalizumab,Omlyclo,1 penna SC 150 mg 1 ml,R03DX05,A,,,
+051249023,omalizumab,Omlyclo,1 siringa SC 150 mg 1 ml,R03DX05,A,,,
+036892089,omalizumab,Xolair,1 siringa SC 150 mg 1 ml,R03DX05,A,,,
+051249050,omalizumab,Omlyclo,"1 penna SC 75 mg 0,5 ml 150 mg/ml",R03DX05,A,,,
+051249011,omalizumab,Omlyclo,"1 siringa SC 75 mg 0,5 ml",R03DX05,A,,,
+036892053,omalizumab,Xolair,"1 siringa SC 75 mg 0,5 ml",R03DX05,A,,,
+049682014,pitolisant,Ozawade,"30 cpr rivestite 4,5 mg flacone",N07XX11,A,,,
+044839013,pitolisant,Wakix,"30 cpr rivestite 4,5 mg flacone",N07XX11,A,,,
+049682026,pitolisant,Ozawade,30 cpr rivestite 18 mg flacone,N07XX11,A,,,
+044839025,pitolisant,Wakix,30 cpr rivestite 18 mg flacone,N07XX11,A,,,
+049544024,ponesimod,Ponvory,28 cpr rivestite 20 mg,L04AE04,A,,,
+049544012,ponesimod,Ponvory,14 cpr rivestite confezione di inizio trattamento,L04AE04,A,,,
+050080011,rimegepant,Vydura,2x1 liofilizzati OS 75 mg dose unitaria,N02CD06,A,RRL,distribuzione diretta,File F canale D
+050080023,rimegepant,Vydura,8x1 liofilizzati OS 75 mg,N02CD06,A,RRL,distribuzione diretta,File F canale D
+050080035,rimegepant,Vydura,16x1 liofilizzati OS 75 mg dose unitaria,N02CD06,A,RRL,distribuzione diretta,File F canale D
+050666015,ruxolitinib,Opzelura,crema derm 1 tubo 100 g 15 mg/g,D11AH09,A,RNRL,distribuzione diretta,File F canale D
+050666027,ruxolitinib,Opzelura,crema derm 1 tubo 100 g 15 mg/g,D11AH09,A,RNRL,distribuzione diretta,File F canale D
+050354036,tezepelumab,Tezspire,"1 penna preriempita SC 110 mg/ml 1,91 ml",R03DX11,A,RRL,distribuzione diretta,File F canale D
+050354012,tezepelumab,Tezspire,"1 siringa preriempita SC 110 mg/ml 1,91 ml",R03DX11,A,RRL,distribuzione diretta,File F canale D
+044856019,trifluridina/tipiracil,Lonsurf,"20 cpr rivestite 15 mg + 6,14 mg",L01BC59,A,RNRL,distribuzione diretta,File F canale D
+044856033,trifluridina/tipiracil,Lonsurf,"60 cpr rivestite 15 mg + 6,14 mg",L01BC59,A,RNRL,distribuzione diretta,File F canale D
+044856045,trifluridina/tipiracil,Lonsurf,"20 cpr rivestite 20 mg + 8,19 mg",L01BC59,A,RNRL,distribuzione diretta,File F canale D
+044856060,trifluridina/tipiracil,Lonsurf,"60 cpr rivestite 20 mg + 8,19 mg",L01BC59,A,RNRL,distribuzione diretta,File F canale D
+050355015,voclosporina,Lupkynis,"180 cps molli 7,9 mg",L04AD03,A,,,
+047091121,abemaciclib,Verzenios,28 cpr rivestite 100 mg,L01EF03,H,,,
+047091145,abemaciclib,Verzenios,28 cpr rivestite 150 mg,L01EF03,H,,,
+047091107,abemaciclib,Verzenios,28 cpr rivestite 50 mg,L01EF03,H,,,
+049297017,abiraterone,Abiraterone,120 cpr 250 mg flacone,L02BX03,H,RNRL,distribuzione diretta,File F canale D
+049479013,abiraterone,Abiraterone,120 cpr 250 mg flacone,L02BX03,H,RNRL,distribuzione diretta,File F canale D
+051146013,abiraterone,Abiraterone,120 cpr 250 mg flacone,L02BX03,H,RNRL,distribuzione diretta,File F canale D
+048401133,abiraterone,Abiraterone,120 cpr rivestite 250 mg flacone,L02BX03,H,RNRL,distribuzione diretta,File F canale D
+041427016,abiraterone,Zytiga,120 cpr 250 mg flacone,L02BX03,H,RNRL,distribuzione diretta,File F canale D
+050048038,abiraterone,Abiraterone,14x4 cpr rivestite 500 mg,L02BX03,H,RNRL,distribuzione diretta,File F canale D
+048401261,abiraterone,Abiraterone,56 cpr rivestite 500 mg,L02BX03,H,RNRL,distribuzione diretta,File F canale D
+049297029,abiraterone,Abiraterone,56 cpr rivestite 500 mg,L02BX03,H,RNRL,distribuzione diretta,File F canale D
+049298021,abiraterone,Abiraterone,56 cpr rivestite 500 mg,L02BX03,H,RNRL,distribuzione diretta,File F canale D
+049755010,abiraterone,Abiraterone,56 cpr rivestite 500 mg,L02BX03,H,RNRL,distribuzione diretta,File F canale D
+050293012,abiraterone,Abiraterone,56 cpr rivestite 500 mg,L02BX03,H,RNRL,distribuzione diretta,File F canale D
+051289015,abiraterone,Abiraterone,56 cpr rivestite 500 mg,L02BX03,H,RNRL,distribuzione diretta,File F canale D
+051581027,abiraterone,Abiraterone,56 cpr rivestite 500 mg,L02BX03,H,RNRL,distribuzione diretta,File F canale D
+049479025,abiraterone,Abiraterone,56x1 cpr rivestite 500 mg,L02BX03,H,RNRL,distribuzione diretta,File F canale D
+041427028,abiraterone,Zytiga,56 cpr rivestite 500 mg,L02BX03,H,RNRL,distribuzione diretta,File F canale D
+048749016,abiraterone,Abiraterone,28 cpr rivestite 1.000 mg,L02BX03,H,RNRL,distribuzione diretta,File F canale D
+049686090,abiraterone,Abiraterone,28 cpr rivestite 1.000 mg flacone,L02BX03,H,RNRL,distribuzione diretta,File F canale D
+049826047,abrocitinib,Cibinqo,28 cpr rivestite 50 mg,D11AH08,H,,,
+049826098,abrocitinib,Cibinqo,28 cpr rivestite 100 mg,D11AH08,H,,,
+049826148,abrocitinib,Cibinqo,7x4 cpr rivestite 200 mg,D11AH08,H,,,
+049155031,acalabrutinib,Calquence,56 cpr rivestite 100 mg,L01EL02,H,RNRL,distribuzione diretta,File F canale D
+049155017,acalabrutinib,Calquence,56 cps 100 mg,L01EL02,H,RNRL,distribuzione diretta,File F canale D
+051058028,adagrasib,Krazati,180 cpr rivestite 200 mg flacone,L01XX77,H,RNRL,distribuzione diretta,File F canale D
+045267010,alectinib,Alecensa,56x4 cps 150 mg,L01ED03,H,RNRL,distribuzione diretta,File F canale D
+049823014,amivantamab,Rybrevant,1 flaconcino EV 350 mg 7 ml,L01FX18,H,OSP,uso ospedaliero,File F canale M
+049823026,amivantamab,Rybrevant,1 flaconcino SC 10 ml 160 mg/ml,L01FX18,H,OSP,uso ospedaliero,File F canale M
+049823038,amivantamab,Rybrevant,1 flaconcino SC 14 ml 160 mg/ml,L01FX18,H,OSP,uso ospedaliero,File F canale M
+035607062,anakinra,Kineret,"7 siringhe preriempite SC 100 mg 0,67 ml",L04AC03,H,,,
+049964012,anifrolumab,Saphnelo,1 flaconcino EV 2 ml 150 mg/ml,L04AG11,H,,,
+047525011,apalutamide,Erleada,112 cpr rivestite 60 mg,L02BB05,H,,,
+050185040,asciminib,Scemblix,60 cpr rivestite 40 mg,L01EA06,H,,,
+050185026,asciminib,Scemblix,60 cpr rivestite 20 mg,L01EA06,H,,,
+045590015,atezolizumab,Tecentriq,1 flaconcino EV 1.200 mg 20 ml,L01XC32,H,,,
+045590027,atezolizumab,Tecentriq,1 flaconcino EV 840 mg 14 ml,L01XC32,H,,,
+045590039,atezolizumab,Tecentriq,1 flaconcino SC 1.875 mg 15 ml,L01XC32,H,,,
+049881016,avacopan,Tavneos,30 cps 10 mg flacone,L04,H,RRL,distribuzione diretta,File F canale D
+049881028,avacopan,Tavneos,180 cps 10 mg flacone,L04,H,RRL,distribuzione diretta,File F canale D
+049033018,avapritinib,Ayvakyt,30 cpr rivestite 100 mg flacone,L01EX18,H,,,
+049033020,avapritinib,Ayvakyt,30 cpr rivestite 200 mg flacone,L01EX18,H,,,
+049033032,avapritinib,Ayvakyt,30 cpr rivestite 300 mg flacone,L01EX18,H,,,
+049033044,avapritinib,Ayvakyt,30 cpr rivestite 25 mg flacone,L01EX18,H,,,
+049033057,avapritinib,Ayvakyt,30 cpr rivestite 50 mg flacone,L01EX18,H,,,
+046995015,axicabtagene ciloleucel,Yescarta,"1 sacca EV 0,4x10 alla ottava - 2x10 alla ottava cellule dispersione per infusione",L01XX70,H,,,
+047497019,azacitidina,Azacitidina,1 flaconcino SC 100 mg polv 25 mg/ml,L01BC07,H,,,
+047523016,azacitidina,Azacitidina,1 flaconcino SC 100 mg polv 25 mg/ml,L01BC07,H,,,
+047907011,azacitidina,Azacitidina,1 flaconcino SC 100 mg polv 25 mg/ml,L01BC07,H,,,
+048209011,azacitidina,Azacitidina,1 flaconcino SC 100 mg polv 25 mg/ml,L01BC07,H,,,
+048524019,azacitidina,Azacitidina,1 flaconcino SC 100 mg polv 25 mg/ml,L01BC07,H,,,
+048609010,azacitidina,Azacitidina,1 flaconcino SC 100 mg polv 25 mg/ml,L01BC07,H,,,
+048612016,azacitidina,Azacitidina,1 flaconcino SC 100 mg polv 25 mg/ml,L01BC07,H,,,
+049936014,azacitidina,Azacitidina,1 flaconcino SC 100 mg polv 25 mg/ml,L01BC07,H,,,
+050447010,azacitidina,Azacitidina,1 flaconcino SC 100 mg polv 25 mg/ml,L01BC07,H,,,
+038996017,azacitidina,Vidaza,1 flaconcino SC 100 mg polv 25 mg/ml,L01BC07,H,,,
+049620014,azacitidina,Onureg,7 cpr rivestite 200 mg,L01BC07,H,,,
+049620038,azacitidina,Onureg,7 cpr rivestite 300 mg,L01BC07,H,,,
+045260027,baricitinib,Olumiant,28 cpr rivestite 2 mg,L04AA37,H,RNRL,distribuzione diretta,File F canale D
+045260104,baricitinib,Olumiant,28 cpr rivestite 4 mg,L04AA37,H,RNRL,distribuzione diretta,File F canale D
+041381017,belimumab,Benlysta,1 flaconcino EV 120 mg,L04AG04,H,,,
+041381029,belimumab,Benlysta,1 flaconcino EV 400 mg,L04AG04,H,,,
+041381043,belimumab,Benlysta,4 penne preriempite SC 200 mg,L04AG04,H,,,
+051913022,belzutifan,Welireg,3x30 cpr rivestite 40 mg,L01XX74,H,RNRL,distribuzione diretta,File F canale D
+049693068,bimekizumab,Bimzelx,2 penne preriempite SC 1 ml 160 mg/ml,L04AC,H,RRL,distribuzione diretta,File F canale D
+049693056,bimekizumab,Bimzelx,1 penna preriempita SC 1 ml 160 mg/ml,L04AC,H,RRL,distribuzione diretta,File F canale D
+049693118,bimekizumab,Bimzelx,1 penna preriempita SC 2 ml 160 mg/ml,L04AC,H,RRL,distribuzione diretta,File F canale D
+047197013,binimetinib,Mektovi,84 cpr rivestite 15 mg,L01EE03,H,RNRL,distribuzione diretta,File F canale D
+047197037,binimetinib,Mektovi,28 cpr rivestite 45 mg,L01EE03,H,RNRL,distribuzione diretta,File F canale D
+044550010,blinatumomab,Blincyto,"1 flaconcino polv infus 38,5 mcg 10 ml",L01FX07,H,,,
+049148012,brexucabtagene autoleucel,Tecartus,"1 sacca EV 0,4x10 all'ottava - 2x10 all'ottava cellule dispersione per infusione",L01X,H,,,
+043339047,cabozantinib,Cometriq,84 cps 20 mg,L01EX07,H,RNRL,distribuzione diretta,File F canale D
+043339050,cabozantinib,Cometriq,28 cps 20 mg + 28 cps 80 mg,L01EX07,H,RNRL,distribuzione diretta,File F canale D
+043339062,cabozantinib,Cometriq,84 cps 20 mg + 28 cps 80 mg,L01EX07,H,RNRL,distribuzione diretta,File F canale D
+045106022,cabozantinib,Cabometyx,30 cpr rivestite 20 mg flacone,L01EX07,H,RNRL,distribuzione diretta,File F canale D
+045106046,cabozantinib,Cabometyx,30 cpr rivestite 40 mg flacone,L01EX07,H,RNRL,distribuzione diretta,File F canale D
+045106061,cabozantinib,Cabometyx,30 cpr rivestite 60 mg flacone,L01EX07,H,RNRL,distribuzione diretta,File F canale D
+051358012,capivasertib,Truqap,64 cpr rivestite 160 mg,L01EX27,H,RNRL,distribuzione diretta,File F canale D
+051358024,capivasertib,Truqap,64 cpr rivestite 200 mg,L01EX27,H,RNRL,distribuzione diretta,File F canale D
+050167028,capmatinib,Tabrecta,120 cpr rivestite 150 mg,L01EX17,H,,,
+050167042,capmatinib,Tabrecta,120 cpr rivestite 200 mg,L01EX17,H,,,
+048070015,cemiplimab,Libtayo,1 flaconcino INFUS EV 350 mg,L01XC33,H,OSP,uso ospedaliero,File F canale M
+050128014,ciltacabtagene autoleucel,Carvykti,"1 sacca EV 3,2x10 alla sesta - 1x10 alla ottava cellule dispersione per infusione",L01XL05,H,OSP,,File F canale M
+042549016,crizotinib,Xalkori,60 cps 200 mg,L01ED01,H,RNRL,distribuzione diretta,File F canale D
+042549030,crizotinib,Xalkori,60 cps 250 mg,L01ED01,H,RNRL,distribuzione diretta,File F canale D
+051476012,crovalimab,Piasky,1 flaconcino EV SC 2 ml 340 mg 170 mg/ml,L04AJ07,H,RRL,distribuzione diretta,File F canale E
+042923021,dabrafenib,Tafinlar,120 cps 50 mg flacone,L01EC02,H,RNRL,,File F canale D
+042923045,dabrafenib,Tafinlar,120 cps 75 mg flacone,L01EC02,H,RNRL,,File F canale D
+050958014,dabrafenib,Finlee,210 cpr dispersibili 10 mg flacone,L01EC02,H,RNRL,,File F canale D
+051164010,danicopan,Voydeya,90 cpr rivestite 50 mg + 90 cpr rivestite 100 mg flacone,L04AJ09,H,RRL,distribuzione diretta,File F canale D
+051164034,danicopan,Voydeya,2x90 cpr rivestite 100 mg flacone,L04AJ09,H,RRL,distribuzione diretta,File F canale D
+044885010,daratumumab,Darzalex,1 flacone EV 5 ml 20 mg/ml,L01FC01,H,OSP,,File F canale M
+044885022,daratumumab,Darzalex,1 flacone EV 20 ml 20 mg/ml,L01FC01,H,OSP,,File F canale M
+044885046,daratumumab,Darzalex,1 flacone SC 15 ml 120 mg/ml,L01FC01,H,OSP,,File F canale M
+048610012,darolutamide,Nubeqa,112 cpr rivestite 300 mg,L02BB,H,RNRL,distribuzione diretta,File F canale D
+050889017,decitabina/cedazuridina,Inaqovi,5 cpr 35 mg + 100 mg,L01BC58,H,RNRL,,File F canale D
+050635061,deucravacitinib,Sotyktu,28 cpr rivestite 6 mg + calendario,L04AF07,H,RRL,distribuzione diretta,File F canale D
+049453018,dostarlimab,Jemperli,EV 1 flacone 10 ml 50 mg/ml,L01FF07,H,OSP,uso ospedaliero,File F canale M
+047089014,durvalumab,Imfinzi,1 flaconcino EV 10 ml 50 mg/ml,L01XC28,H,OSP,uso ospedaliero,File F canale M
+047089026,durvalumab,Imfinzi,"1 flaconcino EV 2,4 ml 50 mg/ml",L01XC28,H,OSP,uso ospedaliero,File F canale M
+050644018,eculizumab,Bekemv,1 flaconcino EV 300 mg 30 ml,L04AA25,H,OSP,uso ospedaliero,File F canale E
+050699014,eculizumab,Epysqli,1 flaconcino EV 300 mg 30 ml,L04AA25,H,OSP,uso ospedaliero,File F canale E
+038083010,eculizumab,Soliris,1 flaconcino EV 300 mg 30 ml,L04AA25,H,OSP,uso ospedaliero,File F canale E
+050235011,efgartigimod alfa,Vyvgart,1 flaconcino EV 400 mg 20 mg/ml 20 ml,L04AA58,H,RNRL,,File F canale E
+050235023,efgartigimod alfa,Vyvgart,"1 flaconcino SC 1.000 mg 180 mg/ml 5,6 ml",L04AA58,H,RNRL,,File F canale E
+050235035,efgartigimod alfa,Vyvgart,1 siringa SC 1.000 mg 200 mg/ml 5 ml,L04AA58,H,RNRL,,File F canale E
+050896012,elacestrant,Orserdu,28 cpr rivestite 86 mg,L02BA,H,RNRL,distribuzione diretta,File F canale D
+050896024,elacestrant,Orserdu,28 cpr rivestite 345 mg,L02BA,H,RNRL,distribuzione diretta,File F canale D
+050981012,elranatamab,Elrexfio,"1 flaconcino SC 1,1 ml 40 mg/ml",,H,OSP,uso ospedaliero,File F canale M
+050981024,elranatamab,Elrexfio,"1 flaconcino SC 1,9 ml 40 mg/ml",,H,OSP,uso ospedaliero,File F canale M
+047198015,encorafenib,Braftovi,28 cps 50 mg,L01EC03,H,RNRL,distribuzione diretta,File F canale D
+047198027,encorafenib,Braftovi,42x1 cps 75 mg,L01EC03,H,RNRL,distribuzione diretta,File F canale D
+050008010,enfortumab vedotin,Padcev,1 flaconcino INFUS EV 20 mg polv,L01FX13,H,OSP,uso ospedaliero,File F canale M
+050008022,enfortumab vedotin,Padcev,1 flaconcino INFUS EV 30 mg polv,L01FX13,H,OSP,uso ospedaliero,File F canale M
+042868024,enzalutamide,Xtandi,112 cpr rivestite 40 mg,L02BB04,H,RNRL,distribuzione diretta,File F canale D
+050855028,epcoritamab,Tepkinly,"1 flaconcino SC 48 mg 0,8 ml 60 mg/ml",L01FX27,H,OSP,uso ospedaliero,File F canale M
+050855016,epcoritamab,Tepkinly,"1 flaconcino SC 4 mg 0,8 ml 5 mg/ml",L01FX27,H,OSP,uso ospedaliero,File F canale M
+049879012,eptinezumab,Vyepti,1 flaconcino EV 100 mg 1 ml,N02CD,H,,,
+051115018,etrasimod,Velsipity,28 cpr rivestite 2 mg,L04AE05,H,,,
+051103012,exagamglogene autotemcel,Casgevy,"1 o piu' flaconcini EV 4 x 10 alla sesta - 13 x 10 alla sesta cellule dispersione per infusione da 1,5 a 20 ml",B06AX05,H,OSP,,
+049373018,fedratinib,Inrebic,120 cps 100 mg flacone,L01EJ02,H,,,
+036885034,foslevodopa/foscarbidopa,Duodopa,7 flaconcini soluzione infusione SC 10 ml 240 mg/ml + 12 mg/ml,,H,,,
+050756030,futibatinib,Lytgobi,35 cpr rivestite 4 mg,L01EN04,H,RNRL,,File F canale D
+050756016,futibatinib,Lytgobi,21 cpr rivestite 4 mg,L01EN04,H,RNRL,,File F canale D
+050756028,futibatinib,Lytgobi,28 cpr rivestite 4 mg,L01EN04,H,RNRL,,File F canale D
+052202013,givinostat,Duvyzat,"orale sospensione 140 ml 8,86 mg/ml flacone + siringa orale da 10 ml",M09AX14,H,RNRL,distribuzione diretta,File F canale D
+050753021,glofitamab,Columvi,1 flaconcino EV 10 mg 10 ml,L01FX28,H,OSP,uso ospedaliero,File F canale M
+050753019,glofitamab,Columvi,"1 flaconcino EV 2,5 mg 2,5 ml",L01FX28,H,OSP,uso ospedaliero,File F canale M
+043693011,ibrutinib,Imbruvica,90 cps 140 mg flacone,L01EL01,H,RNRL,distribuzione diretta,File F canale D
+043693023,ibrutinib,Imbruvica,120 cps 140 mg flacone,L01EL01,H,RNRL,distribuzione diretta,File F canale D
+043693050,ibrutinib,Imbruvica,30x1 cpr rivestite 420 mg,L01EL01,H,RNRL,distribuzione diretta,File F canale D
+043693062,ibrutinib,Imbruvica,30x1 cpr rivestite 560 mg,L01EL01,H,RNRL,distribuzione diretta,File F canale D
+043693086,ibrutinib,Imbruvica,30x1 cpr rivestite 140 mg,L01EL01,H,RNRL,distribuzione diretta,File F canale D
+043693100,ibrutinib,Imbruvica,30x1 cpr rivestite 280 mg,L01EL01,H,RNRL,distribuzione diretta,File F canale D
+049604010,idecabtagene vicleucel,Abecma,EV 260-500x10 alla sesta cellule dispersione per infusione SACCA specifica per paziente 1 o piu' sacche,L01,H,OSP,,File F canale M
+050085012,inebilizumab,Uplizna,3 flaconcini soluz infus 100 mg 10 ml,L04AA,H,,,
+041275025,ipilimumab,Yervoy,1 flacone EV 40 ml 5 mg/ml,L01FX04,H,OSP,uso ospedaliero,File F canale M
+041275013,ipilimumab,Yervoy,1 flacone EV 10 ml 5 mg/ml,L01FX04,H,OSP,uso ospedaliero,File F canale M
+051155024,iptacopan,Fabhalta,56 cps 200 mg,L04A,H,RRL,distribuzione diretta,File F canale D
+048617017,isatuximab,Sarclisa,EV flacone 100 mg/5 ml,L01XC38,H,OSP,uso ospedaliero,File F canale M
+048617031,isatuximab,Sarclisa,EV flacone 500 mg/25 ml,L01XC38,H,OSP,uso ospedaliero,File F canale M
+050710019,ivosidenib,Tibsovo,60 cpr rivestite 250 mg flacone,L01XM02,H,RNRL,,File F canale D
+051920015,lazertinib,Lazcluze,56 cpr rivestite 80 mg,L01EB09,H,RNRL,distribuzione diretta,File F canale D
+051920054,lazertinib,Lazcluze,28 cpr rivestite 240 mg,L01EB09,H,RNRL,distribuzione diretta,File F canale D
+050964081,lebrikizumab,Ebglyss,2 penne preriempite SC 250 mg 2 ml,D11AH10,H,RRL,distribuzione diretta,File F canale D
+050964028,lebrikizumab,Ebglyss,2 siringhe preriempite SC 250 mg 2 ml,D11AH10,H,RRL,distribuzione diretta,File F canale D
+045060011,lenvatinib,Kisplyx,30 cps 4 mg,L01XE29,H,,,
+044200018,lenvatinib,Lenvima,30 cps 4 mg,L01XE29,H,,,
+045060023,lenvatinib,Kisplyx,30 cps 10 mg,L01XE29,H,,,
+044200020,lenvatinib,Lenvima,30 cps 10 mg,L01XE29,H,,,
+050053014,lisocabtagene maraleucel,Breyanzi,"1 flaconcino EV 1,1-70x10 alla sesta - 1,1-70x10 alla sesta cellule dispersione per infusione",L01XL08,H,OSP,uso ospedaliero,File F canale M
+050484017,loncastuximab tesirine,Zynlonta,1 flaconcino EV 10 mg polv,L01FX22,H,OSP,uso ospedaliero,File F canale M
+047942026,lorlatinib,Lorviqua,30 cpr rivestite 100 mg,L01ED05,H,,,
+047942038,lorlatinib,Lorviqua,90 cpr rivestite 25 mg,L01ED05,H,,,
+050419011,lutezio-177 vipivotide tetraxetan,Pluvicto,"1 flaconcino EV 1.000 MBq/ml 7,5 - 12,5 ml",V10XX,H,OSP,,File F canale M
+050695016,mirikizumab,Omvoh,1 flaconcino EV 300 mg 15 ml 20 mg/ml,L04AC,H,RRL,distribuzione diretta|uso ospedaliero,File F canale E
+050695042,mirikizumab,Omvoh,2 penne preriemp SC 100 mg 1 ml 100 mg/ml,L04AC,H,RRL,distribuzione diretta|uso ospedaliero,File F canale E
+050977038,momelotinib,Omjjara,30 cpr rivestite 200 mg flacone,,H,RNRL,distribuzione diretta,File F canale D
+050977026,momelotinib,Omjjara,30 cpr rivestite 150 mg flacone,,H,RNRL,distribuzione diretta,File F canale D
+050977014,momelotinib,Omjjara,30 cpr rivestite 100 mg flacone,,H,RNRL,distribuzione diretta,File F canale D
+050151012,mosunetuzumab,Lunsumio,1 flaconcino INFUS EV 1 ml 1 mg,L01FX25,H,,,
+050151024,mosunetuzumab,Lunsumio,1 flaconcino INFUS EV 30 ml 30 mg,L01FX25,H,,,
+045690068,niraparib,Zejula,56 cpr rivestite 100 mg,L01XK02,H,RNRL,distribuzione diretta,File F canale D
+045690029,niraparib,Zejula,56x1 cps 100 mg dose unitaria,L01XK02,H,RNRL,distribuzione diretta,File F canale D
+045690070,niraparib,Zejula,84 cpr rivestite 100 mg,L01XK02,H,RNRL,distribuzione diretta,File F canale D
+045690056,niraparib,Zejula,84x1 cpr rivestite 100 mg dose unitaria,L01XK02,H,RNRL,distribuzione diretta,File F canale D
+045690017,niraparib,Zejula,84x1 cps 100 mg dose unitaria,L01XK02,H,RNRL,distribuzione diretta,File F canale D
+050646013,niraparib/abiraterone,Akeega,56 cpr rivestite 50 mg + 500 mg,L01,H,RNRL,distribuzione diretta,File F canale D
+050646025,niraparib/abiraterone,Akeega,56 cpr rivestite 100 mg + 500 mg,L01,H,RNRL,distribuzione diretta,File F canale D
+044291019,nivolumab,Opdivo,1 flaconcino EV 4 ml 10 mg/ml,L01FF01,H,OSP,uso ospedaliero,File F canale M
+044291021,nivolumab,Opdivo,1 flaconcino EV 10 ml 10 mg/ml,L01FF01,H,OSP,uso ospedaliero,File F canale M
+044291033,nivolumab,Opdivo,1 flaconcino EV 24 ml 10 mg/ml,L01FF01,H,OSP,uso ospedaliero,File F canale M
+044291045,nivolumab,Opdivo,1 flaconcino EV 12 ml 10 mg/ml,L01FF01,H,OSP,uso ospedaliero,File F canale M
+044291058,nivolumab,Opdivo,1 flaconcino SC 5 ml 120 mg/ml,L01FF01,H,OSP,uso ospedaliero,File F canale M
+050359013,nivolumab/relatlimab,Opdualag,1 flaconcino INFUS 240 mg + 80 mg 20 ml,L01FY02,H,OSP,,File F canale M
+045889019,ocrelizumab,Ocrevus,1 flaconcino INFUS EV 300 mg 10 ml,L04AG08,H,RNRL,uso ospedaliero,File F canale E
+045889033,ocrelizumab,Ocrevus,1 flaconcino SC 920 mg 23 ml 40 mg/ml,L04AG08,H,RNRL,uso ospedaliero,File F canale E
+049429032,ofatumumab,Kesimpta,"1 penna SC 20 mg 0,4 ml 50 mg/ml",L01XC10,H,,,
+043794027,olaparib,Lynparza,56 cpr rivestite 100 mg,L01XK01,H,RNRL,distribuzione diretta,File F canale D
+043794041,olaparib,Lynparza,56 cpr rivestite 150 mg,L01XK01,H,RNRL,distribuzione diretta,File F canale D
+050973015,omaveloxolone,Skyclarys,90 cps 50 mg,N07XX25,H,RRL,distribuzione diretta,File F canale D
+044729034,osimertinib,Tagrisso,28x1 cpr rivestite 40 mg,L01XE,H,,,
+044729046,osimertinib,Tagrisso,28x1 cpr rivestite 80 mg,L01XE,H,,,
+049750019,pegcetacoplan,Aspaveli,1 flaconcino SC 1.080 mg 20 ml 54 mg/ml,L04AJ03,H,,,
+049750021,pegcetacoplan,Aspaveli,8 flaconcini SC 1.080 mg 20 ml 54 mg/ml,L04AJ03,H,,,
+044386023,pembrolizumab,Keytruda,1 flaconcino infus EV 4 ml 25 mg/ml,L01FF02,H,OSP,uso ospedaliero,File F canale M
+044386035,pembrolizumab,Keytruda,2 flaconcini infus EV 4 ml 25 mg/ml,L01FF02,H,OSP,uso ospedaliero,File F canale M
+049316019,pemigatinib,Pemazyre,"14 cpr 4,5 mg",L01EN02,H,,,
+049316033,pemigatinib,Pemazyre,14 cpr 9 mg,L01EN02,H,,,
+049316058,pemigatinib,Pemazyre,"14 cpr 13,5 mg",L01EN02,H,,,
+042682017,pertuzumab,Perjeta,1 flaconcino EV 420 mg 14 ml 30 mg/ml,L01FD02,H,,,
+049288018,pertuzumab/trastuzumab,Phesgo,1 flaconcino SC 1.200 mg + 600 mg 15 ml,L01XY,H,,,
+049288020,pertuzumab/trastuzumab,Phesgo,1 flaconcino SC 600 mg + 600 mg 10 ml,L01XY,H,,,
+050942061,pirtobrutinib,Jaypirca,56 cpr rivestite 100 mg,L01,H,RNRL,distribuzione diretta,File F canale D
+048443016,polatuzumab vedotin,Polivy,1 flaconcino polv EV 140 mg,L01FX14,H,,,
+048443028,polatuzumab vedotin,Polivy,1 flaconcino polv EV 30 mg,L01FX14,H,,,
+050967025,quizartinib,Vanflyta,"28 cpr rivestite 17,7 mg",L01EX11,H,RNRL,distribuzione diretta,File F canale D
+050967052,quizartinib,Vanflyta,"56 cpr rivestite 26,5 mg",L01EX11,H,RNRL,distribuzione diretta,File F canale D
+048059036,ravulizumab,Ultomiris,1 flaconcino EV 11 ml 100 mg/ml,L04AA43,H,OSP,uso ospedaliero,File F canale E
+048059024,ravulizumab,Ultomiris,1 flaconcino EV 3 ml 100 mg/ml,L04AA43,H,OSP,uso ospedaliero,File F canale E
+051172017,retifanlimab,Zynyz,1 flaconcino EV 20 ml 25 mg/ml,L01FF10,H,OSP,uso ospedaliero,File F canale M
+045618055,ribociclib,Kisqali,63 cpr rivestite 200 mg,L01EF02,H,RNRL,distribuzione diretta,File F canale D
+045618067,ribociclib,Kisqali,63 cpr rivestite 200 mg,L01EF02,H,RNRL,distribuzione diretta,File F canale D
+045618030,ribociclib,Kisqali,42 cpr rivestite 200 mg,L01EF02,H,RNRL,distribuzione diretta,File F canale D
+045618042,ribociclib,Kisqali,42 cpr rivestite 200 mg,L01EF02,H,RNRL,distribuzione diretta,File F canale D
+049792029,ripretinib,Qinlock,90 cpr 50 mg flacone,L01,H,,,
+047821020,risankizumab,Skyrizi,SC 1 penna preriempita 150 mg 1 ml,L04AC18,H,,,
+047821032,risankizumab,Skyrizi,SC 1 siringa preriempita 150 mg 1 ml,L04AC18,H,,,
+047821044,risankizumab,Skyrizi,1 flaconcino EV 600 mg 10 ml 60 mg/ml,L04AC18,H,,,
+047821057,risankizumab,Skyrizi,"SC 1 cartuccia 360 mg 2,4 ml 150 mg/ml + 1 iniettore on-body",L04AC18,H,,,
+049370012,risdiplam,Evrysdi,"1 flaconcino orale polv 0,75 mg/ml + adattatore + 2 siringhe da 1 ml + 2 siringhe da 6 ml + 1 siringa da 12 ml",M09AX10,H,RNRL,distribuzione diretta,File F canale D
+050899020,ritlecitinib,Litfulo,30 cps 50 mg,L04AF08,H,RNRL,distribuzione diretta,File F canale D
+047624010,ropeginterferone alfa 2b,Besremi,"1 penna preriempita + 2 aghi 250 mcg/0,5 ml",L03AB15,H,,,
+051044016,rozanolixizumab,Rystiggo,1 flaconcino SC 140 mg/ml 2 ml,L04AL02,H,RNRL,distribuzione diretta,File F canale E
+051044028,rozanolixizumab,Rystiggo,1 flaconcino SC 140 mg/ml 3 ml,L04AL02,H,RNRL,distribuzione diretta,File F canale E
+051044030,rozanolixizumab,Rystiggo,1 flaconcino SC 140 mg/ml 4 ml,L04AL02,H,RNRL,distribuzione diretta,File F canale E
+046645014,rucaparib,Rubraca,60 cpr rivestite 200 mg flacone,L01XX,H,RNRL,distribuzione diretta,File F canale D
+046645026,rucaparib,Rubraca,60 cpr rivestite 250 mg flacone,L01XX,H,RNRL,distribuzione diretta,File F canale D
+046645038,rucaparib,Rubraca,60 cpr rivestite 300 mg flacone,L01XX,H,RNRL,distribuzione diretta,File F canale D
+042226050,ruxolitinib,Jakavi,56 cpr 5 mg,D11AH09,H,RNRL,distribuzione diretta,File F canale D
+042226086,ruxolitinib,Jakavi,56 cpr 15 mg,D11AH09,H,RNRL,distribuzione diretta,File F canale D
+042226112,ruxolitinib,Jakavi,56 cpr 20 mg,D11AH09,H,RNRL,distribuzione diretta,File F canale D
+042226151,ruxolitinib,Jakavi,56 cpr 10 mg,D11AH09,H,RNRL,distribuzione diretta,File F canale D
+049780012,sacituzumab govitecan,Trodelvy,1 flaconcino polv EV 200 mg,L01FX06,H,OSP,,File F canale M
+049613019,satralizumab,Enspryng,1 siringa preriempita SC 1 ml 120 mg/ml,L04AC,H,,,
+043873052,secukinumab,Cosentyx,2 penne preriempite SC 150 mg 1 ml,L04AC10,H,RRL,distribuzione diretta,File F canale D
+043873037,secukinumab,Cosentyx,2 siringhe preriempite SC 150 mg 1 ml,L04AC10,H,RRL,distribuzione diretta,File F canale D
+043873049,secukinumab,Cosentyx,1 penna preriempita SC 150 mg 1 ml,L04AC10,H,RRL,distribuzione diretta,File F canale D
+043873025,secukinumab,Cosentyx,1 siringa preriempita SC 150 mg 1 ml,L04AC10,H,RRL,distribuzione diretta,File F canale D
+043873102,secukinumab,Cosentyx,1 penna preriempita SC 300 mg 2 ml 150 mg/ml,L04AC10,H,RRL,distribuzione diretta,File F canale D
+043873088,secukinumab,Cosentyx,1 siringa preriempita SC 300 mg 2 ml 150 mg/ml,L04AC10,H,RRL,distribuzione diretta,File F canale D
+043873126,secukinumab,Cosentyx,"1 siringa preriempita SC 75 mg 0,5 ml 150 mg/ml",L04AC10,H,RRL,distribuzione diretta,File F canale D
+049430034,selinexor,Nexpovio,20 cpr rivestite 20 mg,L01XX66,H,RNRL,distribuzione diretta,File F canale D
+049430046,selinexor,Nexpovio,32 cpr rivestite 20 mg,L01XX66,H,RNRL,distribuzione diretta,File F canale D
+049358132,selpercatinib,Retsevmo,56 cpr rivestite 40 mg,L01EX22,H,RNRL,distribuzione diretta,File F canale D
+049358068,selpercatinib,Retsevmo,56 cps 40 mg,L01EX22,H,RNRL,distribuzione diretta,File F canale D
+049358169,selpercatinib,Retsevmo,56 cpr rivestite 80 mg,L01EX22,H,RNRL,distribuzione diretta,File F canale D
+049358106,selpercatinib,Retsevmo,56 cps 80 mg,L01EX22,H,RNRL,distribuzione diretta,File F canale D
+049358118,selpercatinib,Retsevmo,112 cps 80 mg,L01EX22,H,RNRL,distribuzione diretta,File F canale D
+049540014,selumetinib,Koselugo,60 cps 10 mg flacone,L01EE04,H,RNRL,distribuzione diretta,File F canale D
+049540026,selumetinib,Koselugo,60 cps 25 mg flacone,L01EE04,H,RNRL,distribuzione diretta,File F canale D
+051972014,serplulimab,Hetronifly,1 fiala EV concentrato per soluzione per infusione 10 ml 10 mg/ml,L01FF12,H,OSP,uso ospedaliero,File F canale M
+049858018,sotorasib,Lumykras,240 cpr rivestite 120 mg,L01XX73,H,RNRL,distribuzione diretta,File F canale D
+050464015,spesolimab,Spevigo,"2 flaconcini EV 450 mg 7,5 ml 60 mg/ml",L04AC22,H,RRL,,File F canale E
+048057057,talazoparib,Talzenna,30 cps rigide 1 mg flacone,L01XK04,H,RNRL,distribuzione diretta,File F canale D
+048057018,talazoparib,Talzenna,"30 cps rigide 0,25 mg flacone",L01XK04,H,RNRL,distribuzione diretta,File F canale D
+048057071,talazoparib,Talzenna,"30 cps 0,1 mg flacone",L01XK04,H,RNRL,distribuzione diretta,File F canale D
+050827017,talquetamab,Talvey,"1 flaconcino SC 1,5 ml 2 mg/ml",L01FX29,H,OSP,uso ospedaliero,File F canale M
+050827029,talquetamab,Talvey,1 flaconcino SC 1 ml 40 mg/ml,L01FX29,H,OSP,uso ospedaliero,File F canale M
+050004011,tebentafusp,Kimmtrak,"1 flaconcino EV 100 mcg 0,5 ml",L01XX75,H,,,
+050296019,teclistamab,Tecvayli,1 flaconcino SC 10 mg/ml 3 ml,L01FX24,H,OSP,,File F canale E
+050296021,teclistamab,Tecvayli,"1 flaconcino SC 90 mg/ml 1,7 ml",L01FX24,H,OSP,,File F canale E
+049967019,tepotinib,Tepmetko,60 cpr rivestite 225 mg,L01EX21,H,,,
+046996017,tisagenlecleucel,Kymriah,"1-3 sacche 1,2x10 alla sesta - 6x10 alla ottava cellule EV paziente specifico",L01XL04,H,,,
+050890019,tislelizumab,Tevimbra,1 flaconcino EV 10 ml 10 mg/ml,L01FF09,H,OSP,uso ospedaliero,File F canale M
+045320037,tofacitinib,Xeljanz,56 cpr rivestite 5 mg,L04AF01,H,,,
+045320049,tofacitinib,Xeljanz,182 cpr rivestite 5 mg,L04AF01,H,,,
+045320102,tofacitinib,Xeljanz,112 cpr rivestite 5 mg,L04AF01,H,,,
+045320088,tofacitinib,Xeljanz,112 cpr rivestite 10 mg,L04AF01,H,,,
+049573025,tralokinumab,Adtralza,2x2 siringhe preriempite SC 150 mg 1 ml confezione multipla,D11,H,RNRL,distribuzione diretta,File F canale D
+049573049,tralokinumab,Adtralza,2 penne preriempite SC 300 mg 2 ml,D11,H,RNRL,distribuzione diretta,File F canale D
+043524026,trametinib,Mekinist,"30 cpr rivestite 0,5 mg flacone",L01EE01,H,RNRL,,File F canale D
+043524065,trametinib,Mekinist,30 cpr rivestite 2 mg flacone,L01EE01,H,RNRL,,File F canale D
+051049017,trametinib,Spexotras,"orale polv 1 flacone 0,05 mg/ml 4,7 mg + adattatore + siringa",L01EE01,H,RNRL,,File F canale D
+049328014,trastuzumab deruxtecan,Enhertu,1 flaconcino polv EV 100 mg,L01FD04,H,,,
+050595014,tremelimumab,Imjudo,"1 flaconcino EV 1,25 ml 20 mg/ml",L01FX20,H,OSP,,File F canale M
+050595026,tremelimumab,Imjudo,1 flaconcino EV 15 ml 20 mg/ml,L01FX20,H,OSP,,File F canale M
+049361013,tucatinib,Tukysa,88 cpr rivestite 50 mg,L01EH03,H,,,
+049361025,tucatinib,Tukysa,84 cpr rivestite 150 mg,L01EH03,H,,,
+050698012,ublituximab,Briumvi,1 flaconcino EV 6 ml 25 mg/ml,L04,H,OSP,uso ospedaliero,File F canale E
+048399012,upadacitinib,Rinvoq,28 cpr 15 mg rilascio prolungato,L04AA44,H,RNRL,distribuzione diretta,File F canale D
+048399063,upadacitinib,Rinvoq,28 cpr 30 mg rilascio prolungato,L04AA44,H,RNRL,distribuzione diretta,File F canale D
+048399101,upadacitinib,Rinvoq,28 cpr 45 mg rilascio prolungato,L04AA44,H,RNRL,distribuzione diretta,File F canale D
+051802015,ustekinumab,Imuldosa,"1 siringa preriempita SC 0,5 ml 45 mg",L04AC05,H,,,
+051529016,ustekinumab,Otulfi,"1 siringa SC 45 mg 0,5 ml",L04AC05,H,,,
+051202048,ustekinumab,Pyzchiva,"1 penna SC 45 mg 0,5 ml",L04AC05,H,,,
+051202012,ustekinumab,Pyzchiva,"1 siringa SC 45 mg 0,5 ml",L04AC05,H,,,
+038936011,ustekinumab,Stelara,"1 flaconcino SC 45 mg 0,5 ml",L04AC05,H,,,
+038936035,ustekinumab,Stelara,"1 siringa SC 45 mg 0,5 ml",L04AC05,H,,,
+051456010,ustekinumab,Steqeyma,"1 siringa SC 45 mg 0,5 ml 90 mg/ml",L04AC05,H,,,
+051057014,ustekinumab,Uzpruvo,"1 siringa SC 45 mg 0,5 ml",L04AC05,H,,,
+051281020,ustekinumab,Wezenla,"1 siringa SC 45 mg 0,5 ml",L04AC05,H,,,
+052000027,ustekinumab,Yesintek,"1 siringa preriempita SC 45 mg 0,5 ml",L04AC05,H,,,
+051802027,ustekinumab,Imuldosa,1 siringa preriempita SC 1 ml 90 mg,L04AC05,H,,,
+051529028,ustekinumab,Otulfi,1 siringa SC 90 mg 1 ml,L04AC05,H,,,
+051202051,ustekinumab,Pyzchiva,1 penna SC 90 mg 1 ml,L04AC05,H,,,
+051202024,ustekinumab,Pyzchiva,1 siringa SC 90 mg 1 ml,L04AC05,H,,,
+038936074,ustekinumab,Stelara,1 penna SC 90 mg in penna preriempita 1 ml 90 mg/ml,L04AC05,H,,,
+038936047,ustekinumab,Stelara,1 siringa SC 90 mg 1 ml,L04AC05,H,,,
+051456022,ustekinumab,Steqeyma,1 siringa SC 90 mg 1 ml,L04AC05,H,,,
+051057026,ustekinumab,Uzpruvo,1 siringa SC 90 mg 1 ml,L04AC05,H,,,
+051281032,ustekinumab,Wezenla,1 siringa SC 90 mg 1 ml,L04AC05,H,,,
+052000039,ustekinumab,Yesintek,1 siringa preriempita SC 90 mg 1 ml,L04AC05,H,,,
+051802039,ustekinumab,Imuldosa,1 flaconcino EV 26 ml 130 mg,L04AC05,H,,,
+051529030,ustekinumab,Otulfi,1 flaconcino EV 130 mg 26 ml,L04AC05,H,,,
+051202036,ustekinumab,Pyzchiva,1 flaconcino EV 130 mg 26 ml,L04AC05,H,,,
+038936050,ustekinumab,Stelara,1 flaconcino EV 130 mg 26 ml,L04AC05,H,,,
+051456034,ustekinumab,Steqeyma,1 flaconcino EV 130 mg 26 ml 5 mg/ml,L04AC05,H,,,
+051281044,ustekinumab,Wezenla,1 flaconcino EV 130 mg 26 ml,L04AC05,H,,,
+052000041,ustekinumab,Yesintek,1 flaconcino EV 130 mg 26 ml,L04AC05,H,,,
+050998018,vamorolone,Agamree,orale sosp 100 ml 40 mg/ml + 1 adattatore per flacone + 2 siringhe,H02AB18,H,RNRL,distribuzione diretta,File F canale D
+043442019,vedolizumab,Entyvio,1 flaconcino polv EV 300 mg,,H,,,
+043442060,vedolizumab,Entyvio,2 penne preriempite SC 108 mg,,H,,,
+045198076,venetoclax,Venclyxto,4x28 cpr rivestite 100 mg,L01XX52,H,RNRL,distribuzione diretta,File F canale D
+045198064,venetoclax,Venclyxto,7x2 cpr rivestite 100 mg,L01XX52,H,RNRL,distribuzione diretta,File F canale D
+045198025,venetoclax,Venclyxto,7x2 cpr rivestite 10 mg,L01XX52,H,RNRL,distribuzione diretta,File F canale D
+045198052,venetoclax,Venclyxto,7x1 cpr rivestite 100 mg,L01XX52,H,RNRL,distribuzione diretta,File F canale D
+045198049,venetoclax,Venclyxto,7x1 cpr rivestite 50 mg,L01XX52,H,RNRL,distribuzione diretta,File F canale D
+050291018,vutrisiran,Amvuttra,"1 siringa preriempita SC 50 mg/ml 0,5 ml",N07XX18,H,RNRL,distribuzione diretta,File F canale E
+049782016,zanubrutinib,Brukinsa,120 cps 80 mg flacone,L01EL03,H,,,
+050982014,zilucoplan,Zilbrysq,"7 siringhe preriempite SC 0,416 ml 40 mg/ml",L04AJ06,H,RRL,distribuzione diretta,File F canale D
+050982038,zilucoplan,Zilbrysq,"7 siringhe preriempite SC 0,574 ml 40 mg/ml",L04AJ06,H,RRL,distribuzione diretta,File F canale D
+050982053,zilucoplan,Zilbrysq,"7 siringhe preriempite SC 0,810 ml 40 mg/ml",L04AJ06,H,RRL,distribuzione diretta,File F canale D

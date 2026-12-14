@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="it" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Osservatorio Farmaci Innovativi — Regione Campania</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/styles.css" />
+  <script src="/static/vendor/echarts.min.js"></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Salta al contenuto principale</a>
+
+  <div class="app-shell">
+    <!-- Sidebar Desktop -->
+    <aside class="sidebar" aria-label="Menu laterale">
+      <div class="sidebar-brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 5v14M5 12h14" stroke-linecap="round" />
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">Osservatorio AIFA</span>
+          <span class="brand-sub">Regione Campania</span>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav" aria-label="Navigazione principale">
+        <p class="nav-group-label">Governance</p>
+        <ul class="nav-list" role="list">
+          <li>
+            <button type="button" class="nav-item active" data-view="overview" aria-current="page">
+              <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.75"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg>
+              <span>Panoramica</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="nav-item" data-view="spending">
+              <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M3 3v18h18"/><path d="M7 14l4-4 4 3 5-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>Spesa e farmaci</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="nav-item" data-view="compliance">
+              <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>Conformità e scadenze</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="nav-item" data-view="regulatory">
+              <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h6" stroke-linecap="round"/></svg>
+              <span>Regolatorio e simulatore</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="nav-item" data-view="followup">
+              <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              <span>Pazienti e follow-up</span>
+            </button>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="status-row">
+          <span class="status-dot" id="db-status-dot" aria-hidden="true"></span>
+          <span id="db-status-label" class="status-text">Connessione...</span>
+        </div>
+        <p class="sidebar-meta">Rif. operativo: <span class="mono">30/09/2026</span></p>
+      </div>
+    </aside>
+
+    <!-- Main Column -->
+    <div class="shell-main">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="Apri menu di navigazione" aria-controls="mobile-nav-dialog">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18" stroke-linecap="round"/></svg>
+          </button>
+          <nav aria-label="Breadcrumb" class="breadcrumb">
+            <ol>
+              <li>Osservatorio AIFA</li>
+              <li aria-hidden="true" class="sep">/</li>
+              <li id="breadcrumb-current" aria-current="page">Panoramica</li>
+            </ol>
+          </nav>
+        </div>
+
+        <div class="topbar-right">
+          <div class="filter-inline">
+            <label for="area-select" class="sr-only">Area terapeutica</label>
+            <select id="area-select" class="select-control">
+              <option value="Tutte">Area: Tutte</option>
+              <option value="Oncologia">Area: Oncologia</option>
+              <option value="Ematologia">Area: Ematologia</option>
+              <option value="Neurologia">Area: Neurologia</option>
+              <option value="Immunologia">Area: Immunologia</option>
+            </select>
+          </div>
+
+          <button type="button" id="refresh-btn" class="btn btn-secondary" title="Svuota cache e aggiorna dati">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M23 4v6h-6M1 20v-6h6" stroke-linecap="round" stroke-linejoin="round"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="hide-sm">Aggiorna</span>
+          </button>
+
+          <button type="button" id="theme-toggle-btn" class="icon-btn" aria-label="Attiva tema chiaro">
+            <svg id="theme-icon-sun" aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.75"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" stroke-linecap="round"/></svg>
+            <svg id="theme-icon-moon" class="hidden" aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </button>
+        </div>
+      </header>
+
+      <main id="main-content" class="main-content" tabindex="-1">
+        <div id="view-container" class="view-container"></div>
+        <footer class="app-footer">
+          <p>Progetto Basi di Dati 2026/2027 · Flussi EMA, AIFA e Regione Campania · Interrogazioni AI protette in sola lettura</p>
+        </footer>
+      </main>
+    </div>
+  </div>
+
+  <!-- Spotlight AI Dock fisso in basso al centro (sempre accessibile) -->
+  <section class="ai-dock-wrapper" aria-label="Assistente AI in linguaggio naturale">
+    <div id="ai-panel" class="ai-panel hidden" role="region" aria-label="Risultati Assistente SQL">
+      <div class="ai-panel-header">
+        <div class="ai-panel-title-wrap">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          <span class="ai-panel-title">Assistente SQL automatico</span>
+          <span class="badge badge-neutral">Sola lettura</span>
+        </div>
+        <div class="ai-panel-actions">
+          <button type="button" id="ai-export-btn" class="btn btn-ghost hidden">Esporta CSV</button>
+          <button type="button" id="ai-close-panel-btn" class="icon-btn" aria-label="Riduci pannello assistente">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="ai-chips-row" id="ai-chips-row"></div>
+      <div id="ai-result-body" class="ai-result-body"></div>
+    </div>
+
+    <form id="ai-spotlight-form" class="ai-spotlight-bar" role="search">
+      <svg class="ai-bar-icon" aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35" stroke-linecap="round"/></svg>
+      <label for="ai-spotlight-input" class="sr-only">Chiedi all'assistente sui dati in italiano</label>
+      <input
+        id="ai-spotlight-input"
+        type="text"
+        autocomplete="off"
+        placeholder="Chiedi ai dati in italiano (es. Quali piani scadono entro 30 giorni?)…"
+      />
+      <kbd class="kbd-hint" aria-hidden="true">Ctrl K</kbd>
+      <button type="button" id="ai-toggle-panel-btn" class="btn btn-ghost" aria-expanded="false" aria-controls="ai-panel">
+        Suggerimenti
+      </button>
+      <button type="submit" id="ai-submit-btn" class="btn btn-primary">Chiedi</button>
+    </form>
+  </section>
+
+  <!-- Drawer Laterale Destro per Dettagli (Struttura, Principio, Delibera, Paziente) -->
+  <dialog id="detail-drawer" class="drawer-dialog" aria-labelledby="drawer-title">
+    <div class="drawer-shell">
+      <div class="drawer-header">
+        <div>
+          <p id="drawer-kicker" class="drawer-kicker"></p>
+          <h2 id="drawer-title" class="drawer-title">Dettaglio</h2>
+        </div>
+        <button type="button" id="drawer-close-btn" class="icon-btn" aria-label="Chiudi pannello dettaglio">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <div id="drawer-body" class="drawer-body"></div>
+    </div>
+  </dialog>
+
+  <!-- Mobile Navigation Drawer -->
+  <dialog id="mobile-nav-dialog" class="mobile-drawer" aria-label="Menu di navigazione mobile">
+    <div class="drawer-header">
+      <span class="brand-title">Osservatorio AIFA</span>
+      <button type="button" id="mobile-nav-close" class="icon-btn" aria-label="Chiudi menu">
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+    <ul class="nav-list mobile-nav-list" role="list">
+      <li><button type="button" class="nav-item" data-view="overview">Panoramica</button></li>
+      <li><button type="button" class="nav-item" data-view="spending">Spesa e farmaci</button></li>
+      <li><button type="button" class="nav-item" data-view="compliance">Conformità e scadenze</button></li>
+      <li><button type="button" class="nav-item" data-view="regulatory">Regolatorio e simulatore</button></li>
+      <li><button type="button" class="nav-item" data-view="followup">Pazienti e follow-up</button></li>
+    </ul>
+  </dialog>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+{
+  "stats": {
+    "PRINCIPIO_ATTIVO": 156,
+    "AUTORIZZAZIONE_UE": 177,
+    "DETERMINA_AIFA": 106,
+    "DETERMINA_PRINCIPIO": 110,
+    "ATTO_REGIONALE": 212,
+    "TESTO_ATTO": 286,
+    "FARMACO": 408,
+    "REGISTRO_AIFA": 153,
+    "STRUTTURA": 90,
+    "ABILITAZIONE_REGISTRO": 3282,
+    "INDICAZIONE": 267,
+    "AUTORIZZAZIONE_REGIONALE": 1595,
+    "MEDICO": 257,
+    "ABILITAZIONE_MEDICO_REGISTRO": 2696,
+    "PAZIENTE": 3000,
+    "DIAGNOSI": 3377,
+    "PIANO_TERAPEUTICO": 3853,
+    "PRESCRIZIONE": 16061,
+    "FARMACIA": 59,
+    "EROGAZIONE": 15937,
+    "VISITA_FOLLOWUP": 7498,
+    "NOTA_CLINICA": 7498
+  },
+  "anomalies": {
+    "atti_placeholder_storici": [
+      "PG/2023/0172236",
+      "PG/2024/0346718",
+      "PG/2025/0553305"
+    ],
+    "atti_note_scansionate_senza_protocollo": 85,
+    "strutture_territoriali_extra_censite": {
+      "CASA DI CURA VILLA MARIA": "STR901",
+      "POLIAMBULATORIO DS 21": "STR902",
+      "PSI   C/SO V.EMANUELE,": "STR903",
+      "UOASB (POLIAM.EX INAM)": "STR904",
+      "UOASB (POLIAM. EX ENPAS )": "STR905"
+    },
+    "ca_senza_codice_disambiguate": 12,
+    "ca_senza_codice_ambigue_null": 13,
+    "erogazioni_duplicate_rimosse": 6,
+    "erogazioni_senza_prescrizione_valida": 8
+  }
+}

@@ -1,0 +1,3378 @@
+codice_paziente;data_diagnosi;codice_icd;descrizione;area_terapeutica
+PAZ00001;2023-05-29;C83.1;Linfoma a cellule mantellari;Ematologia
+PAZ00002;2020-12-21;G70.0;Miastenia gravis;Neurologia
+PAZ00003;2025-02-23;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ00004;2020-12-26;L40.0;Psoriasi a placche;Immunologia
+PAZ00004;2024-06-30;E11.9;Diabete mellito di tipo 2;
+PAZ00005;2022-01-30;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ00006;2022-11-18;D66;Emofilia A;Ematologia
+PAZ00007;2020-08-18;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ00008;2023-11-30;J45.9;Asma grave;Immunologia
+PAZ00009;2021-05-15;L40.0;Psoriasi a placche;Immunologia
+PAZ00010;2024-12-21;M06.9;Artrite reumatoide;Immunologia
+PAZ00011;2023-12-15;G70.0;Miastenia gravis;Neurologia
+PAZ00012;2022-07-26;G70.0;Miastenia gravis;Neurologia
+PAZ00012;2025-11-08;E78.5;Iperlipidemia;
+PAZ00013;11/04/2023;G43.9;Emicrania;Neurologia
+PAZ00014;2023-02-03;M06.9;Artrite reumatoide;Immunologia
+PAZ00015;2025-11-09;J45.9;Asma grave;Immunologia
+PAZ00016;2024-12-24;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ00017;2024-07-28;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ00018;2025-04-14;C82.9;Linfoma follicolare;Ematologia
+PAZ00019;2024-03-29;C56;Carcinoma dell'ovaio;Oncologia
+PAZ00020;2023-08-24;D66;Emofilia A;Ematologia
+PAZ00021;2022-12-07;N05.9;Glomerulopatia da C3;Ematologia
+PAZ00022;06/12/2024;G11.1;Atassia di Friedreich;Neurologia
+PAZ00023;2021-07-03;J45.9;Asma grave;Immunologia
+PAZ00023;2020-01-14;E11.9;Diabete mellito di tipo 2;
+PAZ00024;2022-10-31;C61;Carcinoma della prostata;Oncologia
+PAZ00025;2022-07-11;C73;Carcinoma della tiroide;Oncologia
+PAZ00025;2016-01-14;E78.5;Iperlipidemia;
+PAZ00026;2022-05-11;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00027;2026-06-07;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ00028;2021-08-04;G70.0;Miastenia gravis;Neurologia
+PAZ00029;23/11/2024;L40.0;Psoriasi a placche;Immunologia
+PAZ00029;22/01/2001;F32.9;Episodio depressivo;
+PAZ00030;2020-10-18;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00031;2023-01-04;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ00032;2025-05-17;K51.9;Colite ulcerosa;Immunologia
+PAZ00033;2024-10-29;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00034;2023-07-16;C34.9;Carcinoma del polmone;Oncologia
+PAZ00035;2021-05-12;C90.0;Mieloma multiplo;Ematologia
+PAZ00036;2019-11-19;C82.9;Linfoma follicolare;Ematologia
+PAZ00037;2024-12-01;C34.9;Carcinoma del polmone;Oncologia
+PAZ00038;2022-12-19;M06.9;Artrite reumatoide;Immunologia
+PAZ00038;2024-07-22;E78.5;Iperlipidemia;
+PAZ00039;2023-06-23;C34.9;Carcinoma del polmone;Oncologia
+PAZ00040;2021-07-14;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ00041;2025-03-01;C82.9;Linfoma follicolare;Ematologia
+PAZ00042;2023-10-01;C34.9;Carcinoma del polmone;Oncologia
+PAZ00043;2025-03-21;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ00043;2033-03-15;E78.5;Iperlipidemia;
+PAZ00044;08/01/2020;C34.9;Carcinoma del polmone;Oncologia
+PAZ00045;2023-02-20;J45.9;Asma grave;Immunologia
+PAZ00046;2021-06-06;L40.0;Psoriasi a placche;Immunologia
+PAZ00047;2025-09-30;G11.1;Atassia di Friedreich;Neurologia
+PAZ00048;2023-02-09;D47.4;Mielofibrosi;Ematologia
+PAZ00049;2022-06-13;C90.0;Mieloma multiplo;Ematologia
+PAZ00050;2023-08-16;C85.9;Linfoma non Hodgkin;Oncologia
+PAZ00051;2021-07-18;K51.9;Colite ulcerosa;Immunologia
+PAZ00052;21/01/2022;M06.9;Artrite reumatoide;Immunologia
+PAZ00053;2024-11-04;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ00054;2025-01-24;C61;Carcinoma della prostata;Oncologia
+PAZ00055;2024-09-17;G43.9;Emicrania;Neurologia
+PAZ00055;2006-05-17;I10;Ipertensione essenziale;
+PAZ00056;2022-07-07;G43.9;Emicrania;Neurologia
+PAZ00057;2023-05-09;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00057;2010-08-08;I10;Ipertensione essenziale;
+PAZ00058;2021-05-31;L40.0;Psoriasi a placche;Immunologia
+PAZ00059;2022-01-14;C34.9;Carcinoma del polmone;Oncologia
+PAZ00060;2024-09-16;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00061;2020-06-28;D66;Emofilia A;Ematologia
+PAZ00062;2025-05-18;C50.9;Carcinoma della mammella;Oncologia
+PAZ00063;19/12/2024;C56;Carcinoma dell'ovaio;Oncologia
+PAZ00064;2025-05-18;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00065;2024-03-05;K51.9;Colite ulcerosa;Immunologia
+PAZ00066;2023-05-30;G43.9;Emicrania;Neurologia
+PAZ00067;2024-05-13;C61;Carcinoma della prostata;Oncologia
+PAZ00068;2021-02-14;J45.9;Asma grave;Immunologia
+PAZ00069;2024-10-20;G70.0;Miastenia gravis;Neurologia
+PAZ00070;2022-07-19;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ00070;2033-10-17;E78.5;Iperlipidemia;
+PAZ00071;2021-10-17;N05.9;Glomerulopatia da C3;Ematologia
+PAZ00072;2024-03-21;G43.9;Emicrania;Neurologia
+PAZ00073;2023-03-12;G70.0;Miastenia gravis;Neurologia
+PAZ00074;2023-07-04;L40.0;Psoriasi a placche;Immunologia
+PAZ00075;2022-03-26;D66;Emofilia A;Ematologia
+PAZ00076;2025-12-14;C92.0;Leucemia mieloide acuta;Oncologia
+PAZ00077;2023-03-21;M06.9;Artrite reumatoide;Immunologia
+PAZ00078;2022-07-08;G43.9;Emicrania;Neurologia
+PAZ00079;2023-07-27;G43.9;Emicrania;Neurologia
+PAZ00080;2025-11-13;M06.9;Artrite reumatoide;Immunologia
+PAZ00081;2022-10-26;C16.9;Carcinoma gastrico;Oncologia
+PAZ00082;2022-08-04;D66;Emofilia A;Ematologia
+PAZ00083;05/11/2023;C67.9;Carcinoma uroteliale;Oncologia
+PAZ00084;2023-06-20;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00085;2021-04-18;G43.9;Emicrania;Neurologia
+PAZ00086;2023-05-29;G11.1;Atassia di Friedreich;Neurologia
+PAZ00087;2021-07-26;C34.9;Carcinoma del polmone;Oncologia
+PAZ00088;2021-02-17;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ00089;2026-01-17;J45.9;Asma grave;Immunologia
+PAZ00090;2020-03-24;K51.9;Colite ulcerosa;Immunologia
+PAZ00091;2023-11-16;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ00091;2033-02-18;E78.5;Iperlipidemia;
+PAZ00092;2024-08-29;C90.0;Mieloma multiplo;Ematologia
+PAZ00093;2023-11-29;L40.0;Psoriasi a placche;Immunologia
+PAZ00094;2020-09-04;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00095;2026-02-16;G11.1;Atassia di Friedreich;Neurologia
+PAZ00096;2023-09-08;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ00096;2017-10-08;E11.9;Diabete mellito di tipo 2;
+PAZ00097;2020-04-20;L40.0;Psoriasi a placche;Immunologia
+PAZ00098;2025-02-10;L40.0;Psoriasi a placche;Immunologia
+PAZ00099;2020-02-06;G70.0;Miastenia gravis;Neurologia
+PAZ00100;2026-04-24;J45.9;Asma grave;Immunologia
+PAZ00101;2019-08-20;Q85.0;Neurofibromatosi di tipo 1;Oncologia
+PAZ00102;2025-01-27;D66;Emofilia A;Ematologia
+PAZ00103;2022-03-21;L40.0;Psoriasi a placche;Immunologia
+PAZ00104;2021-04-08;M06.9;Artrite reumatoide;Immunologia
+PAZ00105;2023-04-06;G43.9;Emicrania;Neurologia
+PAZ00106;2022-05-07;C50.9;Carcinoma della mammella;Oncologia
+PAZ00107;2022-02-07;C22.0;Carcinoma epatocellulare;Oncologia
+PAZ00108;31/05/2026;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ00109;27/01/2024;C50.9;Carcinoma della mammella;Oncologia
+PAZ00110;2022-05-25;C61;Carcinoma della prostata;Oncologia
+PAZ00111;2025-03-08;C34.9;Carcinoma del polmone;Oncologia
+PAZ00112;2022-11-03;J45.9;Asma grave;Immunologia
+PAZ00113;2022-04-19;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ00114;2023-04-15;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ00115;2025-06-25;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ00115;15/06/1987;E11.9;Diabete mellito di tipo 2;
+PAZ00116;2024-11-23;L40.0;Psoriasi a placche;Immunologia
+PAZ00117;2025-09-21;N05.9;Glomerulopatia da C3;Ematologia
+PAZ00117;2016-08-05;I10;Ipertensione essenziale;
+PAZ00118;2024-09-30;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ00119;2025-01-02;D66;Emofilia A;Ematologia
+PAZ00120;2024-05-28;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00121;2020-04-12;K51.9;Colite ulcerosa;Immunologia
+PAZ00122;2022-07-06;G11.1;Atassia di Friedreich;Neurologia
+PAZ00123;2023-03-23;C82.9;Linfoma follicolare;Ematologia
+PAZ00124;2024-07-17;K51.9;Colite ulcerosa;Immunologia
+PAZ00124;02/03/2025;I10;Ipertensione essenziale;
+PAZ00125;2022-07-29;M06.9;Artrite reumatoide;Immunologia
+PAZ00126;2025-06-30;C61;Carcinoma della prostata;Oncologia
+PAZ00127;2022-04-02;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ00127;1988-09-27;I10;Ipertensione essenziale;
+PAZ00128;2026-04-01;D66;Emofilia A;Ematologia
+PAZ00129;2024-08-19;G70.0;Miastenia gravis;Neurologia
+PAZ00130;2024-12-17;D66;Emofilia A;Ematologia
+PAZ00131;2025-01-03;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ00132;2024-05-19;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ00133;2024-01-13;G43.9;Emicrania;Neurologia
+PAZ00134;2022-06-14;G43.9;Emicrania;Neurologia
+PAZ00135;2023-12-31;C67.9;Carcinoma uroteliale;Oncologia
+PAZ00136;2023-11-24;G70.0;Miastenia gravis;Neurologia
+PAZ00137;2020-07-05;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00138;2021-09-02;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ00139;2021-01-03;G70.0;Miastenia gravis;Neurologia
+PAZ00140;11/01/2021;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00141;2023-07-10;M06.9;Artrite reumatoide;Immunologia
+PAZ00142;2023-10-10;C43.9;Melanoma maligno;Oncologia
+PAZ00143;30/03/2022;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ00144;2024-06-20;L40.0;Psoriasi a placche;Immunologia
+PAZ00144;2018-02-04;E11.9;Diabete mellito di tipo 2;
+PAZ00145;2023-10-11;C90.0;Mieloma multiplo;Ematologia
+PAZ00146;2022-10-11;C90.0;Mieloma multiplo;Ematologia
+PAZ00147;2024-07-08;G43.9;Emicrania;Neurologia
+PAZ00148;2021-02-22;M06.9;Artrite reumatoide;Immunologia
+PAZ00149;15/02/2026;M06.9;Artrite reumatoide;Immunologia
+PAZ00150;2022-05-07;C50.9;Carcinoma della mammella;Oncologia
+PAZ00151;2024-06-29;D66;Emofilia A;Ematologia
+PAZ00151;2003-02-27;E78.5;Iperlipidemia;
+PAZ00152;2022-04-08;C34.9;Carcinoma del polmone;Oncologia
+PAZ00153;2021-05-06;C43.9;Melanoma maligno;Oncologia
+PAZ00154;2025-06-26;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ00155;2020-05-12;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00156;2022-03-20;C50.9;Carcinoma della mammella;Oncologia
+PAZ00157;2025-11-20;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00158;2020-01-04;M06.9;Artrite reumatoide;Immunologia
+PAZ00159;2022-02-10;K51.9;Colite ulcerosa;Immunologia
+PAZ00160;2023-10-03;G43.9;Emicrania;Neurologia
+PAZ00161;25/07/2023;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ00162;2023-12-14;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00163;2021-04-07;G43.9;Emicrania;Neurologia
+PAZ00164;2025-03-16;L40.0;Psoriasi a placche;Immunologia
+PAZ00165;2023-12-22;J45.9;Asma grave;Immunologia
+PAZ00166;2025-11-24;D66;Emofilia A;Ematologia
+PAZ00167;2019-09-28;Q85.0;Neurofibromatosi di tipo 1;Oncologia
+PAZ00168;2020-09-03;L40.0;Psoriasi a placche;Immunologia
+PAZ00169;2021-07-04;M06.9;Artrite reumatoide;Immunologia
+PAZ00170;2022-03-16;C92.0;Leucemia mieloide acuta;Oncologia
+PAZ00171;20/04/2020;C82.9;Linfoma follicolare;Ematologia
+PAZ00172;2021-12-25;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00173;2023-04-02;C50.9;Carcinoma della mammella;Oncologia
+PAZ00174;2024-07-29;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ00175;2020-07-11;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00176;09/06/2023;D66;Emofilia A;Ematologia
+PAZ00177;2025-06-06;C56;Carcinoma dell'ovaio;Oncologia
+PAZ00178;2022-10-26;G70.0;Miastenia gravis;Neurologia
+PAZ00179;2020-03-01;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00180;2023-09-11;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00181;2021-03-24;G70.0;Miastenia gravis;Neurologia
+PAZ00182;2023-07-28;C22.1;Colangiocarcinoma;Oncologia
+PAZ00183;2021-03-09;C71.9;Glioma;Oncologia
+PAZ00184;2021-09-01;G43.9;Emicrania;Neurologia
+PAZ00185;2020-04-30;C56;Carcinoma dell'ovaio;Oncologia
+PAZ00186;2021-03-02;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ00187;2024-01-23;C61;Carcinoma della prostata;Oncologia
+PAZ00188;2021-11-03;G70.0;Miastenia gravis;Neurologia
+PAZ00189;16/08/2023;J45.9;Asma grave;Immunologia
+PAZ00190;2023-02-18;L40.0;Psoriasi a placche;Immunologia
+PAZ00191;2022-04-07;C43.9;Melanoma maligno;Oncologia
+PAZ00192;2022-08-28;K51.9;Colite ulcerosa;Immunologia
+PAZ00193;2021-11-30;G70.0;Miastenia gravis;Neurologia
+PAZ00193;2010-08-10;F32.9;Episodio depressivo;
+PAZ00194;2023-04-24;G70.0;Miastenia gravis;Neurologia
+PAZ00194;2021-06-06;I10;Ipertensione essenziale;
+PAZ00195;2022-07-22;C50.9;Carcinoma della mammella;Oncologia
+PAZ00196;2020-01-08;C71.9;Glioma;Oncologia
+PAZ00197;2024-01-04;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ00198;2022-06-07;L40.0;Psoriasi a placche;Immunologia
+PAZ00198;15/06/2005;E11.9;Diabete mellito di tipo 2;
+PAZ00199;2021-09-15;K51.9;Colite ulcerosa;Immunologia
+PAZ00200;2022-07-22;C34.9;Carcinoma del polmone;Oncologia
+PAZ00201;2022-05-26;C22.1;Colangiocarcinoma;Oncologia
+PAZ00202;2023-12-31;C61;Carcinoma della prostata;Oncologia
+PAZ00203;15/02/2025;D66;Emofilia A;Ematologia
+PAZ00204;2023-02-10;C90.0;Mieloma multiplo;Ematologia
+PAZ00205;2025-03-04;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00205;2022-12-15;F32.9;Episodio depressivo;
+PAZ00206;2025-02-24;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00207;2025-08-24;C34.9;Carcinoma del polmone;Oncologia
+PAZ00208;2025-05-11;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ00209;22/08/2021;C22.0;Carcinoma epatocellulare;Oncologia
+PAZ00210;06/09/2024;C34.9;Carcinoma del polmone;Oncologia
+PAZ00211;03/02/2022;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00212;2024-07-18;D66;Emofilia A;Ematologia
+PAZ00212;02/01/2018;E11.9;Diabete mellito di tipo 2;
+PAZ00213;2022-07-17;L40.0;Psoriasi a placche;Immunologia
+PAZ00214;2024-06-30;C34.9;Carcinoma del polmone;Oncologia
+PAZ00215;2024-07-19;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ00216;2021-05-13;J45.9;Asma grave;Immunologia
+PAZ00217;24/05/2022;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ00218;2024-08-10;G43.9;Emicrania;Neurologia
+PAZ00219;2020-06-05;G70.0;Miastenia gravis;Neurologia
+PAZ00220;29/04/2020;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00221;2021-02-07;K51.9;Colite ulcerosa;Immunologia
+PAZ00222;2022-01-26;D66;Emofilia A;Ematologia
+PAZ00223;2026-05-16;G43.9;Emicrania;Neurologia
+PAZ00224;2024-09-14;L40.0;Psoriasi a placche;Immunologia
+PAZ00225;2021-03-13;K51.9;Colite ulcerosa;Immunologia
+PAZ00226;2023-11-25;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ00227;2024-07-13;G43.9;Emicrania;Neurologia
+PAZ00228;2023-11-16;J45.9;Asma grave;Immunologia
+PAZ00229;2022-12-21;M06.9;Artrite reumatoide;Immunologia
+PAZ00229;2014-11-07;E78.5;Iperlipidemia;
+PAZ00230;2021-06-28;L40.0;Psoriasi a placche;Immunologia
+PAZ00230;16/04/2007;I10;Ipertensione essenziale;
+PAZ00231;2023-06-16;C82.9;Linfoma follicolare;Ematologia
+PAZ00232;2024-04-19;C34.9;Carcinoma del polmone;Oncologia
+PAZ00233;2025-08-05;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ00234;2020-10-21;M06.9;Artrite reumatoide;Immunologia
+PAZ00235;2023-09-13;C90.0;Mieloma multiplo;Ematologia
+PAZ00236;2024-01-27;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ00237;2025-02-06;G11.1;Atassia di Friedreich;Neurologia
+PAZ00238;2024-12-23;C34.9;Carcinoma del polmone;Oncologia
+PAZ00239;03/10/2022;G43.9;Emicrania;Neurologia
+PAZ00240;2021-03-14;G70.0;Miastenia gravis;Neurologia
+PAZ00241;2020-06-15;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00242;2024-05-27;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00243;2024-06-01;J45.9;Asma grave;Immunologia
+PAZ00243;2018-08-30;F32.9;Episodio depressivo;
+PAZ00244;2024-09-21;C73;Carcinoma della tiroide;Oncologia
+PAZ00245;2022-10-10;C50.9;Carcinoma della mammella;Oncologia
+PAZ00246;21/07/2022;C90.0;Mieloma multiplo;Ematologia
+PAZ00246;2022-05-06;E78.5;Iperlipidemia;
+PAZ00247;2024-01-27;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ00247;2008-02-12;E78.5;Iperlipidemia;
+PAZ00248;2024-03-23;C53.9;Carcinoma della cervice uterina;Oncologia
+PAZ00249;2025-03-10;D66;Emofilia A;Ematologia
+PAZ00250;2024-08-02;C54.1;Carcinoma dell'endometrio;Oncologia
+PAZ00250;19/01/2024;E11.9;Diabete mellito di tipo 2;
+PAZ00251;2025-01-29;C73;Carcinoma della tiroide;Oncologia
+PAZ00252;2025-01-11;G43.9;Emicrania;Neurologia
+PAZ00253;2024-06-05;G70.0;Miastenia gravis;Neurologia
+PAZ00253;2026-09-02;E78.5;Iperlipidemia;
+PAZ00254;2025-04-04;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ00255;2020-03-08;M06.9;Artrite reumatoide;Immunologia
+PAZ00256;2022-11-13;C43.9;Melanoma maligno;Oncologia
+PAZ00257;2021-10-22;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00258;2020-02-15;G70.0;Miastenia gravis;Neurologia
+PAZ00259;11/02/2026;K51.9;Colite ulcerosa;Immunologia
+PAZ00260;2020-02-27;C34.9;Carcinoma del polmone;Oncologia
+PAZ00261;2020-12-21;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ00262;2023-09-04;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ00263;2021-08-11;G43.9;Emicrania;Neurologia
+PAZ00264;2020-08-22;C34.9;Carcinoma del polmone;Oncologia
+PAZ00265;2023-01-16;D66;Emofilia A;Ematologia
+PAZ00266;26/08/2025;K51.9;Colite ulcerosa;Immunologia
+PAZ00267;2026-06-30;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ00267;1993-10-05;E78.5;Iperlipidemia;
+PAZ00268;06/06/2022;C90.0;Mieloma multiplo;Ematologia
+PAZ00269;2024-02-21;G43.9;Emicrania;Neurologia
+PAZ00270;2024-04-18;M06.9;Artrite reumatoide;Immunologia
+PAZ00271;2023-06-16;D47.4;Mielofibrosi;Ematologia
+PAZ00272;20/09/2025;C61;Carcinoma della prostata;Oncologia
+PAZ00273;2021-01-12;G43.9;Emicrania;Neurologia
+PAZ00274;2023-05-21;D47.4;Mielofibrosi;Ematologia
+PAZ00275;2024-10-15;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00275;2021-06-13;E78.5;Iperlipidemia;
+PAZ00276;2021-09-16;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ00277;29/06/2022;C56;Carcinoma dell'ovaio;Oncologia
+PAZ00278;2020-04-13;Q85.0;Neurofibromatosi di tipo 1;Oncologia
+PAZ00279;2024-12-10;G11.1;Atassia di Friedreich;Neurologia
+PAZ00280;2025-07-23;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00281;2024-10-28;M06.9;Artrite reumatoide;Immunologia
+PAZ00282;2023-08-21;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ00283;2023-09-16;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ00284;2021-05-28;G43.9;Emicrania;Neurologia
+PAZ00285;22/12/2022;K51.9;Colite ulcerosa;Immunologia
+PAZ00286;2020-10-22;M06.9;Artrite reumatoide;Immunologia
+PAZ00287;2023-06-12;C82.9;Linfoma follicolare;Ematologia
+PAZ00288;2024-06-13;C90.0;Mieloma multiplo;Ematologia
+PAZ00289;17/12/2020;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ00290;2021-02-16;J45.9;Asma grave;Immunologia
+PAZ00291;2023-06-01;J45.9;Asma grave;Immunologia
+PAZ00292;2025-08-11;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ00293;2023-10-06;C90.0;Mieloma multiplo;Ematologia
+PAZ00294;2021-12-31;G70.0;Miastenia gravis;Neurologia
+PAZ00295;2022-11-10;D47.4;Mielofibrosi;Ematologia
+PAZ00296;2021-03-05;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00297;2021-08-30;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ00298;2021-02-26;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ00299;2022-04-30;G11.1;Atassia di Friedreich;Neurologia
+PAZ00299;2018-10-14;E78.5;Iperlipidemia;
+PAZ00300;2022-01-29;G11.1;Atassia di Friedreich;Neurologia
+PAZ00301;2019-07-02;G43.9;Emicrania;Neurologia
+PAZ00302;2022-03-10;G70.0;Miastenia gravis;Neurologia
+PAZ00303;2024-09-03;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ00304;2024-07-16;K51.9;Colite ulcerosa;Immunologia
+PAZ00305;2024-12-30;J45.9;Asma grave;Immunologia
+PAZ00306;2024-11-06;J45.9;Asma grave;Immunologia
+PAZ00307;2022-11-23;M06.9;Artrite reumatoide;Immunologia
+PAZ00308;2024-09-17;C22.1;Colangiocarcinoma;Oncologia
+PAZ00309;2021-08-10;M06.9;Artrite reumatoide;Immunologia
+PAZ00310;2022-02-05;Q85.0;Neurofibromatosi di tipo 1;Oncologia
+PAZ00311;2022-09-20;D47.4;Mielofibrosi;Ematologia
+PAZ00312;2022-02-28;C61;Carcinoma della prostata;Oncologia
+PAZ00313;2022-02-01;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ00314;2025-08-09;D66;Emofilia A;Ematologia
+PAZ00315;2022-11-25;C61;Carcinoma della prostata;Oncologia
+PAZ00316;2025-01-23;G70.0;Miastenia gravis;Neurologia
+PAZ00317;2021-09-10;D47.4;Mielofibrosi;Ematologia
+PAZ00318;2025-05-03;J45.9;Asma grave;Immunologia
+PAZ00319;2023-08-16;D66;Emofilia A;Ematologia
+PAZ00320;27/02/2024;G70.0;Miastenia gravis;Neurologia
+PAZ00320;2023-07-03;E11.9;Diabete mellito di tipo 2;
+PAZ00321;2024-05-31;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ00321;2027-05-25;F32.9;Episodio depressivo;
+PAZ00322;2022-06-29;G43.9;Emicrania;Neurologia
+PAZ00323;2023-01-12;M06.9;Artrite reumatoide;Immunologia
+PAZ00324;2021-07-12;D66;Emofilia A;Ematologia
+PAZ00325;2024-12-26;K51.9;Colite ulcerosa;Immunologia
+PAZ00326;2025-10-15;G11.1;Atassia di Friedreich;Neurologia
+PAZ00327;2025-03-08;G11.1;Atassia di Friedreich;Neurologia
+PAZ00327;2016-04-16;F32.9;Episodio depressivo;
+PAZ00328;2025-03-08;K51.9;Colite ulcerosa;Immunologia
+PAZ00329;2023-10-02;M06.9;Artrite reumatoide;Immunologia
+PAZ00330;2026-03-05;D47.4;Mielofibrosi;Ematologia
+PAZ00331;2022-09-23;C61;Carcinoma della prostata;Oncologia
+PAZ00332;2022-02-05;J45.9;Asma grave;Immunologia
+PAZ00333;2025-12-16;G11.1;Atassia di Friedreich;Neurologia
+PAZ00334;2025-05-27;C90.0;Mieloma multiplo;Ematologia
+PAZ00335;2024-10-30;D66;Emofilia A;Ematologia
+PAZ00336;2025-06-18;C73;Carcinoma della tiroide;Oncologia
+PAZ00337;2023-10-10;D66;Emofilia A;Ematologia
+PAZ00338;2025-04-02;G11.1;Atassia di Friedreich;Neurologia
+PAZ00339;2022-02-18;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ00340;2022-11-08;D66;Emofilia A;Ematologia
+PAZ00341;15/12/2021;C53.9;Carcinoma della cervice uterina;Oncologia
+PAZ00342;31/08/2024;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ00343;2022-11-17;C16.9;Carcinoma gastrico;Oncologia
+PAZ00344;2022-09-07;C90.0;Mieloma multiplo;Ematologia
+PAZ00344;2002-12-30;E11.9;Diabete mellito di tipo 2;
+PAZ00345;2023-10-09;L40.0;Psoriasi a placche;Immunologia
+PAZ00346;2024-10-18;D47.4;Mielofibrosi;Ematologia
+PAZ00347;2025-03-21;C50.9;Carcinoma della mammella;Oncologia
+PAZ00348;2024-01-26;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ00348;2020-05-08;I10;Ipertensione essenziale;
+PAZ00349;2021-05-19;C73;Carcinoma della tiroide;Oncologia
+PAZ00350;2024-05-14;M06.9;Artrite reumatoide;Immunologia
+PAZ00351;2022-08-27;C16.9;Carcinoma gastrico;Oncologia
+PAZ00352;2022-08-17;D66;Emofilia A;Ematologia
+PAZ00353;2022-07-26;K51.9;Colite ulcerosa;Immunologia
+PAZ00354;2024-06-18;D66;Emofilia A;Ematologia
+PAZ00355;2023-06-26;C90.0;Mieloma multiplo;Ematologia
+PAZ00356;2023-11-19;L40.0;Psoriasi a placche;Immunologia
+PAZ00357;2023-06-24;C82.9;Linfoma follicolare;Ematologia
+PAZ00358;2026-06-12;C90.0;Mieloma multiplo;Ematologia
+PAZ00359;14/05/2025;C90.0;Mieloma multiplo;Ematologia
+PAZ00360;2022-08-22;C34.9;Carcinoma del polmone;Oncologia
+PAZ00361;2021-03-04;C73;Carcinoma della tiroide;Oncologia
+PAZ00362;2025-10-22;C67.9;Carcinoma uroteliale;Oncologia
+PAZ00363;2024-03-25;M06.9;Artrite reumatoide;Immunologia
+PAZ00364;2022-01-16;M06.9;Artrite reumatoide;Immunologia
+PAZ00365;04/03/2025;C50.9;Carcinoma della mammella;Oncologia
+PAZ00366;2022-01-28;C61;Carcinoma della prostata;Oncologia
+PAZ00367;2023-07-19;D66;Emofilia A;Ematologia
+PAZ00368;2023-02-19;G43.9;Emicrania;Neurologia
+PAZ00369;2024-07-09;J45.9;Asma grave;Immunologia
+PAZ00370;2021-02-22;D47.4;Mielofibrosi;Ematologia
+PAZ00371;2021-07-31;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ00372;2022-08-14;G43.9;Emicrania;Neurologia
+PAZ00373;2025-07-27;C82.9;Linfoma follicolare;Ematologia
+PAZ00374;2022-01-07;G43.9;Emicrania;Neurologia
+PAZ00375;2024-08-10;L40.0;Psoriasi a placche;Immunologia
+PAZ00376;2021-04-28;C54.1;Carcinoma dell'endometrio;Oncologia
+PAZ00377;2025-09-04;J45.9;Asma grave;Immunologia
+PAZ00378;25/06/2023;C53.9;Carcinoma della cervice uterina;Oncologia
+PAZ00379;2024-02-14;C22.0;Carcinoma epatocellulare;Oncologia
+PAZ00380;2023-01-28;G70.0;Miastenia gravis;Neurologia
+PAZ00380;2019-10-14;F32.9;Episodio depressivo;
+PAZ00381;2021-10-07;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ00382;2021-03-31;J45.9;Asma grave;Immunologia
+PAZ00383;2025-07-16;G43.9;Emicrania;Neurologia
+PAZ00384;2024-07-14;C73;Carcinoma della tiroide;Oncologia
+PAZ00385;2022-05-05;M06.9;Artrite reumatoide;Immunologia
+PAZ00386;2026-02-06;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ00387;2020-09-30;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00388;2025-02-05;L40.0;Psoriasi a placche;Immunologia
+PAZ00388;2021-09-04;E11.9;Diabete mellito di tipo 2;
+PAZ00389;2022-03-13;K51.9;Colite ulcerosa;Immunologia
+PAZ00389;2023-05-19;I10;Ipertensione essenziale;
+PAZ00390;2025-06-03;C90.0;Mieloma multiplo;Ematologia
+PAZ00391;2023-06-10;C90.0;Mieloma multiplo;Ematologia
+PAZ00392;2023-12-07;M06.9;Artrite reumatoide;Immunologia
+PAZ00393;2023-03-15;C22.1;Colangiocarcinoma;Oncologia
+PAZ00394;2023-07-13;G43.9;Emicrania;Neurologia
+PAZ00395;2020-07-18;C61;Carcinoma della prostata;Oncologia
+PAZ00396;2023-05-22;J45.9;Asma grave;Immunologia
+PAZ00397;2021-08-09;G43.9;Emicrania;Neurologia
+PAZ00398;2024-12-08;C56;Carcinoma dell'ovaio;Oncologia
+PAZ00399;2022-05-18;D47.4;Mielofibrosi;Ematologia
+PAZ00400;2022-02-04;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ00401;2023-08-09;G43.9;Emicrania;Neurologia
+PAZ00402;2025-12-30;L40.0;Psoriasi a placche;Immunologia
+PAZ00403;2023-10-09;C73;Carcinoma della tiroide;Oncologia
+PAZ00404;2023-01-08;J45.9;Asma grave;Immunologia
+PAZ00404;2024-04-24;F32.9;Episodio depressivo;
+PAZ00405;2022-07-11;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00406;19/08/2021;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ00406;2004-11-04;E11.9;Diabete mellito di tipo 2;
+PAZ00407;2020-11-07;K51.9;Colite ulcerosa;Immunologia
+PAZ00408;2022-03-17;D66;Emofilia A;Ematologia
+PAZ00409;2022-06-02;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00410;2025-02-19;C92.0;Leucemia mieloide acuta;Oncologia
+PAZ00410;2007-11-14;F32.9;Episodio depressivo;
+PAZ00411;2023-12-13;L40.0;Psoriasi a placche;Immunologia
+PAZ00412;2023-11-24;D66;Emofilia A;Ematologia
+PAZ00412;2011-08-24;E78.5;Iperlipidemia;
+PAZ00413;2022-01-31;D47.4;Mielofibrosi;Ematologia
+PAZ00413;1990-11-01;E78.5;Iperlipidemia;
+PAZ00414;2024-04-18;C61;Carcinoma della prostata;Oncologia
+PAZ00415;2024-06-15;J45.9;Asma grave;Immunologia
+PAZ00416;29/04/2021;L40.0;Psoriasi a placche;Immunologia
+PAZ00417;2022-07-01;C90.0;Mieloma multiplo;Ematologia
+PAZ00418;2023-12-11;L40.0;Psoriasi a placche;Immunologia
+PAZ00419;28/10/2024;K51.9;Colite ulcerosa;Immunologia
+PAZ00420;2021-02-02;Q85.0;Neurofibromatosi di tipo 1;Oncologia
+PAZ00421;2024-06-10;C71.9;Glioma;Oncologia
+PAZ00422;2024-11-17;J45.9;Asma grave;Immunologia
+PAZ00423;2023-05-24;D66;Emofilia A;Ematologia
+PAZ00424;2022-10-02;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00425;2021-08-18;G70.0;Miastenia gravis;Neurologia
+PAZ00426;2025-10-01;C22.0;Carcinoma epatocellulare;Oncologia
+PAZ00427;2021-02-07;D66;Emofilia A;Ematologia
+PAZ00428;2025-04-10;D66;Emofilia A;Ematologia
+PAZ00429;2024-12-11;M06.9;Artrite reumatoide;Immunologia
+PAZ00430;2024-09-24;N05.9;Glomerulopatia da C3;Ematologia
+PAZ00431;19/10/2022;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00431;2019-02-21;I10;Ipertensione essenziale;
+PAZ00432;2024-10-02;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ00433;2022-03-12;C61;Carcinoma della prostata;Oncologia
+PAZ00434;2021-08-17;L40.0;Psoriasi a placche;Immunologia
+PAZ00435;30/07/2022;M06.9;Artrite reumatoide;Immunologia
+PAZ00436;2022-01-28;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ00437;2022-01-21;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ00438;2022-04-11;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00439;2021-06-30;C90.0;Mieloma multiplo;Ematologia
+PAZ00440;03/10/2021;M06.9;Artrite reumatoide;Immunologia
+PAZ00440;2023-12-07;E11.9;Diabete mellito di tipo 2;
+PAZ00441;2022-05-22;C34.9;Carcinoma del polmone;Oncologia
+PAZ00442;2025-01-07;C16.9;Carcinoma gastrico;Oncologia
+PAZ00443;2025-08-01;G11.1;Atassia di Friedreich;Neurologia
+PAZ00444;2023-09-02;G11.1;Atassia di Friedreich;Neurologia
+PAZ00445;2024-06-16;G43.9;Emicrania;Neurologia
+PAZ00445;1993-07-28;E78.5;Iperlipidemia;
+PAZ00446;2024-06-30;K51.9;Colite ulcerosa;Immunologia
+PAZ00447;2024-09-20;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ00448;2022-10-06;K51.9;Colite ulcerosa;Immunologia
+PAZ00449;2021-03-05;D47.4;Mielofibrosi;Ematologia
+PAZ00449;12/01/2005;E11.9;Diabete mellito di tipo 2;
+PAZ00450;2021-06-14;G43.9;Emicrania;Neurologia
+PAZ00451;2022-12-22;K51.9;Colite ulcerosa;Immunologia
+PAZ00452;2022-01-24;M06.9;Artrite reumatoide;Immunologia
+PAZ00453;2025-06-27;G11.1;Atassia di Friedreich;Neurologia
+PAZ00454;2023-04-12;C22.1;Colangiocarcinoma;Oncologia
+PAZ00454;1974-01-14;E11.9;Diabete mellito di tipo 2;
+PAZ00455;2021-11-11;M06.9;Artrite reumatoide;Immunologia
+PAZ00456;2021-03-14;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ00457;2025-09-22;G43.9;Emicrania;Neurologia
+PAZ00458;2024-10-27;C73;Carcinoma della tiroide;Oncologia
+PAZ00459;2023-01-17;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ00460;10/04/2021;D66;Emofilia A;Ematologia
+PAZ00461;2024-04-17;C50.9;Carcinoma della mammella;Oncologia
+PAZ00462;2023-09-13;C85.9;Linfoma non Hodgkin;Oncologia
+PAZ00463;2024-02-26;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ00464;2023-11-20;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00465;2021-02-01;C61;Carcinoma della prostata;Oncologia
+PAZ00466;2021-09-01;L40.0;Psoriasi a placche;Immunologia
+PAZ00466;2023-01-27;E11.9;Diabete mellito di tipo 2;
+PAZ00467;2021-12-30;J45.9;Asma grave;Immunologia
+PAZ00468;2019-09-25;D47.4;Mielofibrosi;Ematologia
+PAZ00469;2023-10-14;M06.9;Artrite reumatoide;Immunologia
+PAZ00470;2024-12-05;C43.9;Melanoma maligno;Oncologia
+PAZ00471;2020-05-24;C61;Carcinoma della prostata;Oncologia
+PAZ00472;2022-07-17;C50.9;Carcinoma della mammella;Oncologia
+PAZ00473;2023-01-14;J45.9;Asma grave;Immunologia
+PAZ00474;2023-08-06;D66;Emofilia A;Ematologia
+PAZ00475;2022-03-08;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ00476;2022-12-27;C22.0;Carcinoma epatocellulare;Oncologia
+PAZ00476;1992-07-04;E78.5;Iperlipidemia;
+PAZ00477;2021-01-07;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00477;2024-09-18;F32.9;Episodio depressivo;
+PAZ00478;2022-01-21;J45.9;Asma grave;Immunologia
+PAZ00479;06/01/2025;G70.0;Miastenia gravis;Neurologia
+PAZ00480;2025-12-18;C22.1;Colangiocarcinoma;Oncologia
+PAZ00481;2023-02-19;M06.9;Artrite reumatoide;Immunologia
+PAZ00482;2025-05-15;K51.9;Colite ulcerosa;Immunologia
+PAZ00482;2021-07-23;F32.9;Episodio depressivo;
+PAZ00483;2024-10-10;G70.0;Miastenia gravis;Neurologia
+PAZ00484;2023-12-05;M06.9;Artrite reumatoide;Immunologia
+PAZ00485;2023-02-04;M06.9;Artrite reumatoide;Immunologia
+PAZ00486;2022-04-27;C90.0;Mieloma multiplo;Ematologia
+PAZ00487;2021-05-04;G43.9;Emicrania;Neurologia
+PAZ00488;2025-03-19;D66;Emofilia A;Ematologia
+PAZ00489;2021-11-28;C90.0;Mieloma multiplo;Ematologia
+PAZ00490;2023-04-11;D66;Emofilia A;Ematologia
+PAZ00491;2024-12-01;M06.9;Artrite reumatoide;Immunologia
+PAZ00492;2025-04-28;C73;Carcinoma della tiroide;Oncologia
+PAZ00493;2021-04-30;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ00494;2024-02-01;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00495;2020-09-23;M06.9;Artrite reumatoide;Immunologia
+PAZ00496;2025-06-11;G43.9;Emicrania;Neurologia
+PAZ00497;2022-10-25;C61;Carcinoma della prostata;Oncologia
+PAZ00498;2022-03-24;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00499;2026-02-10;C22.1;Colangiocarcinoma;Oncologia
+PAZ00500;2022-09-20;G70.0;Miastenia gravis;Neurologia
+PAZ00501;2026-03-19;G43.9;Emicrania;Neurologia
+PAZ00502;2024-12-16;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ00503;2023-07-07;M06.9;Artrite reumatoide;Immunologia
+PAZ00504;2024-11-24;L40.0;Psoriasi a placche;Immunologia
+PAZ00505;2022-02-04;C61;Carcinoma della prostata;Oncologia
+PAZ00506;2020-11-26;G43.9;Emicrania;Neurologia
+PAZ00507;30/04/2025;D47.4;Mielofibrosi;Ematologia
+PAZ00507;2011-03-28;E11.9;Diabete mellito di tipo 2;
+PAZ00508;2024-12-06;D47.4;Mielofibrosi;Ematologia
+PAZ00509;2023-02-24;G11.1;Atassia di Friedreich;Neurologia
+PAZ00510;2021-10-17;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ00511;2019-05-12;C22.0;Carcinoma epatocellulare;Oncologia
+PAZ00512;2021-03-03;G43.9;Emicrania;Neurologia
+PAZ00512;2024-10-13;E78.5;Iperlipidemia;
+PAZ00513;2025-08-20;J45.9;Asma grave;Immunologia
+PAZ00514;2021-01-01;L40.0;Psoriasi a placche;Immunologia
+PAZ00515;2023-11-10;G70.0;Miastenia gravis;Neurologia
+PAZ00516;2023-07-16;G43.9;Emicrania;Neurologia
+PAZ00517;2022-05-09;C4A.9;Carcinoma a cellule di Merkel;Oncologia
+PAZ00518;2022-07-16;D66;Emofilia A;Ematologia
+PAZ00519;2026-01-13;C61;Carcinoma della prostata;Oncologia
+PAZ00520;2022-02-07;M06.9;Artrite reumatoide;Immunologia
+PAZ00521;2024-11-16;C82.9;Linfoma follicolare;Ematologia
+PAZ00522;2020-06-28;L40.0;Psoriasi a placche;Immunologia
+PAZ00523;2023-07-16;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ00524;2022-01-11;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ00525;2024-10-19;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ00526;2026-04-09;D66;Emofilia A;Ematologia
+PAZ00526;1964-03-02;E11.9;Diabete mellito di tipo 2;
+PAZ00527;2021-06-29;D66;Emofilia A;Ematologia
+PAZ00528;2024-11-05;G70.0;Miastenia gravis;Neurologia
+PAZ00529;2024-04-17;K51.9;Colite ulcerosa;Immunologia
+PAZ00530;16/10/2022;L40.0;Psoriasi a placche;Immunologia
+PAZ00531;2025-06-21;C71.9;Glioma;Oncologia
+PAZ00531;1997-03-02;E78.5;Iperlipidemia;
+PAZ00532;2023-08-11;C56;Carcinoma dell'ovaio;Oncologia
+PAZ00533;2021-04-15;G70.0;Miastenia gravis;Neurologia
+PAZ00534;2025-03-15;C56;Carcinoma dell'ovaio;Oncologia
+PAZ00535;2021-08-03;K51.9;Colite ulcerosa;Immunologia
+PAZ00536;2021-05-03;C22.0;Carcinoma epatocellulare;Oncologia
+PAZ00537;2024-11-23;C43.9;Melanoma maligno;Oncologia
+PAZ00538;2022-10-30;J45.9;Asma grave;Immunologia
+PAZ00538;2024-09-21;I10;Ipertensione essenziale;
+PAZ00539;11/11/2022;G43.9;Emicrania;Neurologia
+PAZ00539;2007-05-18;E11.9;Diabete mellito di tipo 2;
+PAZ00540;2021-11-15;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ00541;29/08/2020;G70.0;Miastenia gravis;Neurologia
+PAZ00542;2025-11-22;G70.0;Miastenia gravis;Neurologia
+PAZ00543;2022-03-16;J45.9;Asma grave;Immunologia
+PAZ00544;2024-01-19;D66;Emofilia A;Ematologia
+PAZ00544;2023-11-11;E11.9;Diabete mellito di tipo 2;
+PAZ00545;2024-11-05;C83.1;Linfoma a cellule mantellari;Ematologia
+PAZ00546;2024-11-08;M06.9;Artrite reumatoide;Immunologia
+PAZ00547;2021-04-08;M06.9;Artrite reumatoide;Immunologia
+PAZ00548;2024-11-11;M06.9;Artrite reumatoide;Immunologia
+PAZ00549;2021-06-22;D47.4;Mielofibrosi;Ematologia
+PAZ00550;2024-07-13;G70.0;Miastenia gravis;Neurologia
+PAZ00551;2023-09-19;D66;Emofilia A;Ematologia
+PAZ00552;2021-05-12;G70.0;Miastenia gravis;Neurologia
+PAZ00553;2023-03-13;C34.9;Carcinoma del polmone;Oncologia
+PAZ00554;2022-04-14;G70.0;Miastenia gravis;Neurologia
+PAZ00555;2024-05-09;C90.0;Mieloma multiplo;Ematologia
+PAZ00556;2022-03-21;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00556;2025-07-20;E78.5;Iperlipidemia;
+PAZ00557;07/10/2021;G11.1;Atassia di Friedreich;Neurologia
+PAZ00558;2023-04-25;K51.9;Colite ulcerosa;Immunologia
+PAZ00559;2021-03-24;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00560;2022-03-29;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ00561;2022-03-13;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ00562;27/12/2024;C90.0;Mieloma multiplo;Ematologia
+PAZ00562;1990-03-07;F32.9;Episodio depressivo;
+PAZ00563;2023-09-29;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00564;2022-12-09;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00565;05/06/2025;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00566;2024-02-04;G43.9;Emicrania;Neurologia
+PAZ00567;2024-03-04;C34.9;Carcinoma del polmone;Oncologia
+PAZ00568;2025-02-07;D66;Emofilia A;Ematologia
+PAZ00569;2021-12-07;G70.0;Miastenia gravis;Neurologia
+PAZ00570;2023-01-20;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00571;2021-07-31;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ00572;2021-05-16;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00573;2023-12-01;G11.1;Atassia di Friedreich;Neurologia
+PAZ00574;2022-09-13;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ00575;2024-10-31;D66;Emofilia A;Ematologia
+PAZ00576;2022-08-22;M06.9;Artrite reumatoide;Immunologia
+PAZ00577;2024-12-21;D66;Emofilia A;Ematologia
+PAZ00577;1984-02-10;E78.5;Iperlipidemia;
+PAZ00578;2025-12-13;D66;Emofilia A;Ematologia
+PAZ00579;2021-08-07;G43.9;Emicrania;Neurologia
+PAZ00580;2025-12-27;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ00581;2023-11-24;D66;Emofilia A;Ematologia
+PAZ00582;07/12/2021;G70.0;Miastenia gravis;Neurologia
+PAZ00583;2023-03-08;C67.9;Carcinoma uroteliale;Oncologia
+PAZ00584;2024-07-25;D66;Emofilia A;Ematologia
+PAZ00585;2023-03-13;G11.1;Atassia di Friedreich;Neurologia
+PAZ00586;2025-10-17;D66;Emofilia A;Ematologia
+PAZ00587;2022-08-04;C22.1;Colangiocarcinoma;Oncologia
+PAZ00587;15/11/2023;E78.5;Iperlipidemia;
+PAZ00588;2021-04-15;M06.9;Artrite reumatoide;Immunologia
+PAZ00589;2024-12-03;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ00590;2022-10-06;C90.0;Mieloma multiplo;Ematologia
+PAZ00591;2024-06-08;C90.0;Mieloma multiplo;Ematologia
+PAZ00592;26/08/2024;M06.9;Artrite reumatoide;Immunologia
+PAZ00593;2021-05-05;J45.9;Asma grave;Immunologia
+PAZ00594;2022-01-01;C61;Carcinoma della prostata;Oncologia
+PAZ00595;2020-08-19;C22.1;Colangiocarcinoma;Oncologia
+PAZ00596;2023-02-28;D66;Emofilia A;Ematologia
+PAZ00597;2025-02-01;K51.9;Colite ulcerosa;Immunologia
+PAZ00598;2023-08-08;C43.9;Melanoma maligno;Oncologia
+PAZ00599;2024-02-24;G70.0;Miastenia gravis;Neurologia
+PAZ00599;2023-09-11;E78.5;Iperlipidemia;
+PAZ00600;2023-11-08;C67.9;Carcinoma uroteliale;Oncologia
+PAZ00601;2023-04-15;K51.9;Colite ulcerosa;Immunologia
+PAZ00602;2023-05-10;C22.1;Colangiocarcinoma;Oncologia
+PAZ00602;16/12/1997;E78.5;Iperlipidemia;
+PAZ00603;2023-06-01;J45.9;Asma grave;Immunologia
+PAZ00604;2019-10-01;K51.9;Colite ulcerosa;Immunologia
+PAZ00605;2022-06-05;C34.9;Carcinoma del polmone;Oncologia
+PAZ00606;2026-03-03;C90.0;Mieloma multiplo;Ematologia
+PAZ00607;2022-06-23;C61;Carcinoma della prostata;Oncologia
+PAZ00608;2021-12-29;K51.9;Colite ulcerosa;Immunologia
+PAZ00609;2024-11-15;J45.9;Asma grave;Immunologia
+PAZ00610;2024-02-28;G70.0;Miastenia gravis;Neurologia
+PAZ00611;2020-09-29;Q85.0;Neurofibromatosi di tipo 1;Oncologia
+PAZ00611;2008-05-06;E11.9;Diabete mellito di tipo 2;
+PAZ00612;2022-05-28;J45.9;Asma grave;Immunologia
+PAZ00613;2021-04-21;K51.9;Colite ulcerosa;Immunologia
+PAZ00614;29/10/2024;D47.4;Mielofibrosi;Ematologia
+PAZ00614;2023-11-13;E78.5;Iperlipidemia;
+PAZ00615;2022-06-14;L40.0;Psoriasi a placche;Immunologia
+PAZ00616;2024-01-28;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ00617;2026-02-26;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ00618;2023-12-19;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00619;2024-09-18;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ00619;1993-10-09;I10;Ipertensione essenziale;
+PAZ00620;2023-02-18;C16.9;Carcinoma gastrico;Oncologia
+PAZ00621;2023-10-26;D66;Emofilia A;Ematologia
+PAZ00622;2024-02-26;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ00623;2022-03-06;C56;Carcinoma dell'ovaio;Oncologia
+PAZ00624;2026-03-15;D66;Emofilia A;Ematologia
+PAZ00625;2023-01-31;G70.0;Miastenia gravis;Neurologia
+PAZ00626;2022-11-21;C82.9;Linfoma follicolare;Ematologia
+PAZ00627;2021-12-13;C67.9;Carcinoma uroteliale;Oncologia
+PAZ00628;2023-02-07;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ00629;2024-04-24;C90.0;Mieloma multiplo;Ematologia
+PAZ00630;2025-02-02;L40.0;Psoriasi a placche;Immunologia
+PAZ00631;2020-10-10;C67.9;Carcinoma uroteliale;Oncologia
+PAZ00632;2022-12-19;C43.9;Melanoma maligno;Oncologia
+PAZ00633;2021-08-17;C82.9;Linfoma follicolare;Ematologia
+PAZ00634;2021-06-30;C61;Carcinoma della prostata;Oncologia
+PAZ00635;2023-12-29;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ00635;2036-01-27;I10;Ipertensione essenziale;
+PAZ00636;2024-12-29;G70.0;Miastenia gravis;Neurologia
+PAZ00637;2022-09-20;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00638;2020-10-04;G43.9;Emicrania;Neurologia
+PAZ00638;2009-02-02;E11.9;Diabete mellito di tipo 2;
+PAZ00639;2024-05-18;M06.9;Artrite reumatoide;Immunologia
+PAZ00640;2022-11-16;D66;Emofilia A;Ematologia
+PAZ00640;2012-03-27;E11.9;Diabete mellito di tipo 2;
+PAZ00641;2022-03-01;M06.9;Artrite reumatoide;Immunologia
+PAZ00642;2021-02-27;L40.0;Psoriasi a placche;Immunologia
+PAZ00642;2022-09-17;I10;Ipertensione essenziale;
+PAZ00643;2025-04-11;D66;Emofilia A;Ematologia
+PAZ00644;2021-06-14;C90.0;Mieloma multiplo;Ematologia
+PAZ00645;2022-10-26;G70.0;Miastenia gravis;Neurologia
+PAZ00646;2025-11-17;K51.9;Colite ulcerosa;Immunologia
+PAZ00647;2024-01-17;C34.9;Carcinoma del polmone;Oncologia
+PAZ00648;2022-08-21;C61;Carcinoma della prostata;Oncologia
+PAZ00649;14/05/2026;D66;Emofilia A;Ematologia
+PAZ00650;2025-02-22;C34.9;Carcinoma del polmone;Oncologia
+PAZ00651;2024-10-17;C22.0;Carcinoma epatocellulare;Oncologia
+PAZ00651;2003-09-30;E78.5;Iperlipidemia;
+PAZ00652;2022-10-14;K51.9;Colite ulcerosa;Immunologia
+PAZ00653;2019-11-05;G43.9;Emicrania;Neurologia
+PAZ00654;2024-06-15;C90.0;Mieloma multiplo;Ematologia
+PAZ00655;2022-08-19;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ00656;2023-06-12;C73;Carcinoma della tiroide;Oncologia
+PAZ00657;2022-01-10;D47.4;Mielofibrosi;Ematologia
+PAZ00658;2019-07-07;K51.9;Colite ulcerosa;Immunologia
+PAZ00659;2025-05-10;C90.0;Mieloma multiplo;Ematologia
+PAZ00660;2025-03-14;C67.9;Carcinoma uroteliale;Oncologia
+PAZ00661;2021-05-23;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00662;2025-11-15;D66;Emofilia A;Ematologia
+PAZ00662;2017-10-07;I10;Ipertensione essenziale;
+PAZ00663;2023-09-22;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ00664;2021-06-24;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ00665;2022-08-13;L40.0;Psoriasi a placche;Immunologia
+PAZ00666;2023-02-16;D66;Emofilia A;Ematologia
+PAZ00667;2021-08-07;C22.1;Colangiocarcinoma;Oncologia
+PAZ00668;2023-05-27;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ00669;2021-05-03;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ00669;2018-02-18;E78.5;Iperlipidemia;
+PAZ00670;2021-06-09;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ00670;2040-10-21;E11.9;Diabete mellito di tipo 2;
+PAZ00671;2020-11-09;G43.9;Emicrania;Neurologia
+PAZ00672;07/02/2022;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ00673;2023-04-14;C61;Carcinoma della prostata;Oncologia
+PAZ00674;2022-07-30;M06.9;Artrite reumatoide;Immunologia
+PAZ00675;2021-01-26;K51.9;Colite ulcerosa;Immunologia
+PAZ00676;2021-07-08;G70.0;Miastenia gravis;Neurologia
+PAZ00677;2023-12-03;J45.9;Asma grave;Immunologia
+PAZ00678;19/10/2023;J45.9;Asma grave;Immunologia
+PAZ00678;2022-07-19;E78.5;Iperlipidemia;
+PAZ00679;2020-06-23;D47.4;Mielofibrosi;Ematologia
+PAZ00680;2020-12-24;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ00681;2025-11-01;J45.9;Asma grave;Immunologia
+PAZ00682;2023-06-10;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00683;2025-04-11;N05.9;Glomerulopatia da C3;Ematologia
+PAZ00684;2021-07-13;C90.0;Mieloma multiplo;Ematologia
+PAZ00685;2025-10-04;G43.9;Emicrania;Neurologia
+PAZ00686;2022-12-15;C82.9;Linfoma follicolare;Ematologia
+PAZ00687;2022-08-15;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ00688;2023-06-03;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ00689;2023-02-06;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00690;2025-07-19;C82.9;Linfoma follicolare;Ematologia
+PAZ00691;2021-04-14;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00692;2024-09-01;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ00692;24/07/2006;E11.9;Diabete mellito di tipo 2;
+PAZ00693;2025-08-09;D66;Emofilia A;Ematologia
+PAZ00694;2023-09-04;D66;Emofilia A;Ematologia
+PAZ00694;2005-03-21;E11.9;Diabete mellito di tipo 2;
+PAZ00695;2021-08-24;K51.9;Colite ulcerosa;Immunologia
+PAZ00696;2022-01-04;D66;Emofilia A;Ematologia
+PAZ00697;2024-04-15;C54.1;Carcinoma dell'endometrio;Oncologia
+PAZ00698;2023-10-27;C54.1;Carcinoma dell'endometrio;Oncologia
+PAZ00699;2021-10-24;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00700;2021-01-28;M06.9;Artrite reumatoide;Immunologia
+PAZ00701;2025-12-02;C82.9;Linfoma follicolare;Ematologia
+PAZ00702;11/01/2021;C22.1;Colangiocarcinoma;Oncologia
+PAZ00703;2021-11-02;K51.9;Colite ulcerosa;Immunologia
+PAZ00704;2025-05-31;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ00705;2025-05-08;G11.1;Atassia di Friedreich;Neurologia
+PAZ00706;2022-09-19;C34.9;Carcinoma del polmone;Oncologia
+PAZ00707;2021-10-20;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ00708;2022-10-12;D66;Emofilia A;Ematologia
+PAZ00709;2026-02-13;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ00710;2023-01-07;M06.9;Artrite reumatoide;Immunologia
+PAZ00710;1999-04-12;E78.5;Iperlipidemia;
+PAZ00711;2023-02-07;G70.0;Miastenia gravis;Neurologia
+PAZ00712;2025-11-29;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ00713;2020-10-18;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00714;2020-07-21;M06.9;Artrite reumatoide;Immunologia
+PAZ00715;2021-02-22;C50.9;Carcinoma della mammella;Oncologia
+PAZ00716;2023-10-09;L40.0;Psoriasi a placche;Immunologia
+PAZ00717;2023-09-18;C34.9;Carcinoma del polmone;Oncologia
+PAZ00718;2026-06-19;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ00719;2022-12-29;C56;Carcinoma dell'ovaio;Oncologia
+PAZ00720;2021-11-05;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00720;2006-10-07;F32.9;Episodio depressivo;
+PAZ00721;2021-08-10;C22.0;Carcinoma epatocellulare;Oncologia
+PAZ00721;2026-09-25;E78.5;Iperlipidemia;
+PAZ00722;2025-08-28;L40.0;Psoriasi a placche;Immunologia
+PAZ00722;2016-03-27;E11.9;Diabete mellito di tipo 2;
+PAZ00723;14/06/2021;G43.9;Emicrania;Neurologia
+PAZ00724;2021-04-09;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ00725;2025-10-01;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ00725;2026-08-30;E78.5;Iperlipidemia;
+PAZ00726;2023-09-03;K51.9;Colite ulcerosa;Immunologia
+PAZ00727;2025-05-20;K51.9;Colite ulcerosa;Immunologia
+PAZ00728;2024-02-11;K51.9;Colite ulcerosa;Immunologia
+PAZ00729;2023-05-28;L40.0;Psoriasi a placche;Immunologia
+PAZ00730;2024-02-22;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ00731;2025-08-14;J45.9;Asma grave;Immunologia
+PAZ00732;2021-07-19;L40.0;Psoriasi a placche;Immunologia
+PAZ00733;2024-07-05;C16.9;Carcinoma gastrico;Oncologia
+PAZ00734;2023-06-03;G43.9;Emicrania;Neurologia
+PAZ00735;2023-11-26;G70.0;Miastenia gravis;Neurologia
+PAZ00736;2022-08-29;M06.9;Artrite reumatoide;Immunologia
+PAZ00737;2024-04-02;G11.1;Atassia di Friedreich;Neurologia
+PAZ00738;2022-11-09;J45.9;Asma grave;Immunologia
+PAZ00739;2022-12-28;M06.9;Artrite reumatoide;Immunologia
+PAZ00740;2021-03-09;K51.9;Colite ulcerosa;Immunologia
+PAZ00741;2021-03-25;D66;Emofilia A;Ematologia
+PAZ00742;2022-06-13;M06.9;Artrite reumatoide;Immunologia
+PAZ00743;2026-01-24;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ00744;2024-08-21;L40.0;Psoriasi a placche;Immunologia
+PAZ00745;24/07/2025;D66;Emofilia A;Ematologia
+PAZ00746;2021-11-21;J45.9;Asma grave;Immunologia
+PAZ00747;2024-03-20;G43.9;Emicrania;Neurologia
+PAZ00748;2025-09-27;C53.9;Carcinoma della cervice uterina;Oncologia
+PAZ00749;31/05/2024;D66;Emofilia A;Ematologia
+PAZ00750;03/08/2023;K51.9;Colite ulcerosa;Immunologia
+PAZ00751;2022-04-13;G70.0;Miastenia gravis;Neurologia
+PAZ00752;2025-12-29;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00753;12/04/2025;D66;Emofilia A;Ematologia
+PAZ00753;2020-05-03;F32.9;Episodio depressivo;
+PAZ00754;2025-10-03;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ00755;2024-06-09;C90.0;Mieloma multiplo;Ematologia
+PAZ00756;2024-08-01;C61;Carcinoma della prostata;Oncologia
+PAZ00757;2024-01-29;C56;Carcinoma dell'ovaio;Oncologia
+PAZ00758;2023-06-21;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00759;2023-01-10;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00760;2022-07-28;D66;Emofilia A;Ematologia
+PAZ00761;2025-10-12;G43.9;Emicrania;Neurologia
+PAZ00762;2021-10-25;C22.0;Carcinoma epatocellulare;Oncologia
+PAZ00763;2022-06-05;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ00764;2022-10-03;D47.4;Mielofibrosi;Ematologia
+PAZ00765;2021-04-06;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ00766;2020-02-15;M06.9;Artrite reumatoide;Immunologia
+PAZ00767;2021-09-30;J45.9;Asma grave;Immunologia
+PAZ00768;03/03/2025;M06.9;Artrite reumatoide;Immunologia
+PAZ00769;2024-04-15;K51.9;Colite ulcerosa;Immunologia
+PAZ00770;2021-05-12;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00771;06/01/2024;K51.9;Colite ulcerosa;Immunologia
+PAZ00772;2025-08-30;D66;Emofilia A;Ematologia
+PAZ00773;2022-10-03;C61;Carcinoma della prostata;Oncologia
+PAZ00774;2021-11-23;K51.9;Colite ulcerosa;Immunologia
+PAZ00775;2024-05-19;C92.0;Leucemia mieloide acuta;Oncologia
+PAZ00776;2022-04-12;K51.9;Colite ulcerosa;Immunologia
+PAZ00777;2024-03-25;M06.9;Artrite reumatoide;Immunologia
+PAZ00778;2021-04-27;C16.9;Carcinoma gastrico;Oncologia
+PAZ00778;1992-02-27;E11.9;Diabete mellito di tipo 2;
+PAZ00779;2022-02-11;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ00780;2025-06-13;G11.1;Atassia di Friedreich;Neurologia
+PAZ00780;2018-06-14;I10;Ipertensione essenziale;
+PAZ00781;2022-05-29;D66;Emofilia A;Ematologia
+PAZ00782;2026-05-05;J45.9;Asma grave;Immunologia
+PAZ00783;2021-01-31;K51.9;Colite ulcerosa;Immunologia
+PAZ00784;2025-03-22;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00785;2020-03-04;M06.9;Artrite reumatoide;Immunologia
+PAZ00786;2022-09-17;C61;Carcinoma della prostata;Oncologia
+PAZ00787;2024-01-12;J45.9;Asma grave;Immunologia
+PAZ00788;2023-06-16;C83.1;Linfoma a cellule mantellari;Ematologia
+PAZ00788;1993-12-13;E11.9;Diabete mellito di tipo 2;
+PAZ00789;2025-11-07;G11.1;Atassia di Friedreich;Neurologia
+PAZ00790;2022-07-04;K51.9;Colite ulcerosa;Immunologia
+PAZ00791;2023-10-02;C50.9;Carcinoma della mammella;Oncologia
+PAZ00792;2023-09-20;K51.9;Colite ulcerosa;Immunologia
+PAZ00793;2022-07-14;J45.9;Asma grave;Immunologia
+PAZ00793;2022-04-04;E78.5;Iperlipidemia;
+PAZ00794;2022-10-11;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ00795;25/11/2020;C50.9;Carcinoma della mammella;Oncologia
+PAZ00796;2025-10-03;D66;Emofilia A;Ematologia
+PAZ00796;2025-07-30;F32.9;Episodio depressivo;
+PAZ00797;2024-11-16;G70.0;Miastenia gravis;Neurologia
+PAZ00798;2022-06-26;C22.1;Colangiocarcinoma;Oncologia
+PAZ00799;2021-07-02;M06.9;Artrite reumatoide;Immunologia
+PAZ00800;2023-02-17;C61;Carcinoma della prostata;Oncologia
+PAZ00801;2021-06-04;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ00802;2024-03-09;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00803;2021-12-17;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ00804;2021-09-27;J45.9;Asma grave;Immunologia
+PAZ00805;2022-02-22;D66;Emofilia A;Ematologia
+PAZ00805;2018-05-04;E78.5;Iperlipidemia;
+PAZ00806;24/10/2024;K51.9;Colite ulcerosa;Immunologia
+PAZ00807;2024-03-07;D66;Emofilia A;Ematologia
+PAZ00808;2024-01-08;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ00809;2024-03-08;C54.1;Carcinoma dell'endometrio;Oncologia
+PAZ00809;1969-12-01;I10;Ipertensione essenziale;
+PAZ00810;2025-09-01;G43.9;Emicrania;Neurologia
+PAZ00811;2022-11-23;L40.0;Psoriasi a placche;Immunologia
+PAZ00812;23/09/2020;D66;Emofilia A;Ematologia
+PAZ00813;2024-03-13;D66;Emofilia A;Ematologia
+PAZ00814;2023-05-11;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ00815;2020-07-10;L40.0;Psoriasi a placche;Immunologia
+PAZ00815;2020-12-03;I10;Ipertensione essenziale;
+PAZ00816;2023-05-28;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ00817;2024-04-18;G43.9;Emicrania;Neurologia
+PAZ00818;2022-03-22;C34.9;Carcinoma del polmone;Oncologia
+PAZ00819;2020-10-08;L40.0;Psoriasi a placche;Immunologia
+PAZ00820;2026-03-12;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ00821;2019-09-22;M06.9;Artrite reumatoide;Immunologia
+PAZ00822;2023-10-26;C22.0;Carcinoma epatocellulare;Oncologia
+PAZ00823;2026-02-25;G43.9;Emicrania;Neurologia
+PAZ00824;2023-11-24;C43.9;Melanoma maligno;Oncologia
+PAZ00825;2023-12-11;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00826;2025-03-03;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ00827;2023-07-09;C71.9;Glioma;Oncologia
+PAZ00828;2024-01-10;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ00829;2022-04-22;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ00829;2021-04-27;I10;Ipertensione essenziale;
+PAZ00830;19/03/2021;G70.0;Miastenia gravis;Neurologia
+PAZ00830;2014-11-25;E11.9;Diabete mellito di tipo 2;
+PAZ00831;21/07/2023;C34.9;Carcinoma del polmone;Oncologia
+PAZ00832;2026-05-15;J45.9;Asma grave;Immunologia
+PAZ00833;2024-03-27;L40.0;Psoriasi a placche;Immunologia
+PAZ00834;2020-11-28;C43.9;Melanoma maligno;Oncologia
+PAZ00835;2024-01-28;G11.1;Atassia di Friedreich;Neurologia
+PAZ00836;2024-11-26;D66;Emofilia A;Ematologia
+PAZ00837;2025-07-15;G43.9;Emicrania;Neurologia
+PAZ00838;2021-10-26;C56;Carcinoma dell'ovaio;Oncologia
+PAZ00839;2023-10-05;C54.1;Carcinoma dell'endometrio;Oncologia
+PAZ00840;2020-08-16;M06.9;Artrite reumatoide;Immunologia
+PAZ00841;2022-06-30;C90.0;Mieloma multiplo;Ematologia
+PAZ00842;2024-06-11;C90.0;Mieloma multiplo;Ematologia
+PAZ00843;2021-07-19;L40.0;Psoriasi a placche;Immunologia
+PAZ00844;2024-07-12;C43.9;Melanoma maligno;Oncologia
+PAZ00845;2023-10-12;G43.9;Emicrania;Neurologia
+PAZ00846;2024-11-07;C56;Carcinoma dell'ovaio;Oncologia
+PAZ00847;2021-05-14;G43.9;Emicrania;Neurologia
+PAZ00848;2023-01-14;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ00849;2021-08-06;G11.1;Atassia di Friedreich;Neurologia
+PAZ00850;2020-11-11;C61;Carcinoma della prostata;Oncologia
+PAZ00851;2020-06-16;C82.9;Linfoma follicolare;Ematologia
+PAZ00852;2023-05-01;C56;Carcinoma dell'ovaio;Oncologia
+PAZ00853;2022-08-28;C61;Carcinoma della prostata;Oncologia
+PAZ00854;2023-07-09;C90.0;Mieloma multiplo;Ematologia
+PAZ00855;2021-10-23;C67.9;Carcinoma uroteliale;Oncologia
+PAZ00855;2022-07-20;E78.5;Iperlipidemia;
+PAZ00856;2021-12-29;D66;Emofilia A;Ematologia
+PAZ00857;2024-06-26;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ00858;2023-08-20;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ00859;2020-11-30;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ00860;2021-05-05;C34.9;Carcinoma del polmone;Oncologia
+PAZ00861;2024-06-21;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ00862;2020-11-12;C90.0;Mieloma multiplo;Ematologia
+PAZ00863;2022-04-08;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ00864;2021-03-19;G43.9;Emicrania;Neurologia
+PAZ00865;2022-08-15;M06.9;Artrite reumatoide;Immunologia
+PAZ00866;2025-11-01;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ00867;2024-01-26;D66;Emofilia A;Ematologia
+PAZ00868;2024-11-05;G11.1;Atassia di Friedreich;Neurologia
+PAZ00869;2022-09-03;J45.9;Asma grave;Immunologia
+PAZ00869;2004-03-08;E78.5;Iperlipidemia;
+PAZ00870;2024-06-09;C90.0;Mieloma multiplo;Ematologia
+PAZ00871;2024-07-08;G11.1;Atassia di Friedreich;Neurologia
+PAZ00872;2023-02-16;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ00873;2026-06-16;J45.9;Asma grave;Immunologia
+PAZ00874;2022-03-11;C90.0;Mieloma multiplo;Ematologia
+PAZ00875;2024-02-23;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ00876;2024-06-05;J45.9;Asma grave;Immunologia
+PAZ00876;2017-05-12;I10;Ipertensione essenziale;
+PAZ00877;2023-12-19;C16.9;Carcinoma gastrico;Oncologia
+PAZ00877;1996-04-26;I10;Ipertensione essenziale;
+PAZ00878;2020-02-05;G43.9;Emicrania;Neurologia
+PAZ00879;2022-11-21;C43.9;Melanoma maligno;Oncologia
+PAZ00880;2022-12-31;J45.9;Asma grave;Immunologia
+PAZ00881;2024-08-11;K51.9;Colite ulcerosa;Immunologia
+PAZ00881;2017-08-24;E11.9;Diabete mellito di tipo 2;
+PAZ00882;2025-01-16;C56;Carcinoma dell'ovaio;Oncologia
+PAZ00883;2021-05-16;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ00884;2024-07-14;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ00885;2021-10-02;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ00886;2020-06-10;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ00887;2023-09-28;K51.9;Colite ulcerosa;Immunologia
+PAZ00888;2021-09-22;C82.9;Linfoma follicolare;Ematologia
+PAZ00889;2022-02-09;L40.0;Psoriasi a placche;Immunologia
+PAZ00890;30/04/2020;C22.0;Carcinoma epatocellulare;Oncologia
+PAZ00891;2023-09-28;L40.0;Psoriasi a placche;Immunologia
+PAZ00892;2023-05-11;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ00893;2025-04-05;C34.9;Carcinoma del polmone;Oncologia
+PAZ00894;04/02/2025;C34.9;Carcinoma del polmone;Oncologia
+PAZ00894;1991-09-26;F32.9;Episodio depressivo;
+PAZ00895;2020-01-05;M06.9;Artrite reumatoide;Immunologia
+PAZ00896;2021-05-28;C61;Carcinoma della prostata;Oncologia
+PAZ00897;2024-02-01;D47.4;Mielofibrosi;Ematologia
+PAZ00898;2021-09-07;G43.9;Emicrania;Neurologia
+PAZ00899;2024-01-18;D66;Emofilia A;Ematologia
+PAZ00900;2025-07-17;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ00901;2021-05-29;G70.0;Miastenia gravis;Neurologia
+PAZ00902;2022-02-17;M06.9;Artrite reumatoide;Immunologia
+PAZ00903;2020-11-22;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ00903;1996-09-08;E78.5;Iperlipidemia;
+PAZ00904;2023-01-19;D66;Emofilia A;Ematologia
+PAZ00904;1992-01-06;E78.5;Iperlipidemia;
+PAZ00905;2025-09-05;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ00906;2023-08-27;K51.9;Colite ulcerosa;Immunologia
+PAZ00907;2025-08-20;Q85.0;Neurofibromatosi di tipo 1;Oncologia
+PAZ00908;2020-04-14;G70.0;Miastenia gravis;Neurologia
+PAZ00909;2021-07-03;J45.9;Asma grave;Immunologia
+PAZ00910;2022-12-08;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00911;2025-03-14;G43.9;Emicrania;Neurologia
+PAZ00912;2024-02-06;M06.9;Artrite reumatoide;Immunologia
+PAZ00913;2022-06-05;G70.0;Miastenia gravis;Neurologia
+PAZ00914;2020-11-22;C34.9;Carcinoma del polmone;Oncologia
+PAZ00915;2021-12-07;C34.9;Carcinoma del polmone;Oncologia
+PAZ00916;2023-05-03;G70.0;Miastenia gravis;Neurologia
+PAZ00917;2021-09-16;C43.9;Melanoma maligno;Oncologia
+PAZ00918;2026-02-04;C43.9;Melanoma maligno;Oncologia
+PAZ00919;2023-10-23;G11.1;Atassia di Friedreich;Neurologia
+PAZ00920;2020-09-15;M06.9;Artrite reumatoide;Immunologia
+PAZ00921;2024-04-02;C22.1;Colangiocarcinoma;Oncologia
+PAZ00922;2023-01-25;C90.0;Mieloma multiplo;Ematologia
+PAZ00923;2021-03-15;C61;Carcinoma della prostata;Oncologia
+PAZ00924;2021-06-07;M06.9;Artrite reumatoide;Immunologia
+PAZ00925;2025-03-18;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ00926;2024-11-25;D66;Emofilia A;Ematologia
+PAZ00927;2022-09-21;C22.1;Colangiocarcinoma;Oncologia
+PAZ00928;2021-01-10;G70.0;Miastenia gravis;Neurologia
+PAZ00929;2022-04-12;G43.9;Emicrania;Neurologia
+PAZ00929;1978-01-04;I10;Ipertensione essenziale;
+PAZ00930;2025-11-15;C16.9;Carcinoma gastrico;Oncologia
+PAZ00931;2021-10-04;C90.0;Mieloma multiplo;Ematologia
+PAZ00932;2024-07-06;D66;Emofilia A;Ematologia
+PAZ00933;2023-07-15;C90.0;Mieloma multiplo;Ematologia
+PAZ00934;2021-12-30;C43.9;Melanoma maligno;Oncologia
+PAZ00935;2022-01-09;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ00936;2022-05-05;Q85.0;Neurofibromatosi di tipo 1;Oncologia
+PAZ00937;2020-08-24;M06.9;Artrite reumatoide;Immunologia
+PAZ00938;2026-05-23;C54.1;Carcinoma dell'endometrio;Oncologia
+PAZ00939;2024-03-11;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ00940;2024-04-09;M06.9;Artrite reumatoide;Immunologia
+PAZ00941;2024-07-07;C34.9;Carcinoma del polmone;Oncologia
+PAZ00942;2020-07-31;C34.9;Carcinoma del polmone;Oncologia
+PAZ00943;2022-04-30;K51.9;Colite ulcerosa;Immunologia
+PAZ00944;2022-07-31;D47.4;Mielofibrosi;Ematologia
+PAZ00945;2021-12-27;D66;Emofilia A;Ematologia
+PAZ00946;2021-08-12;G70.0;Miastenia gravis;Neurologia
+PAZ00947;2024-05-02;Q85.0;Neurofibromatosi di tipo 1;Oncologia
+PAZ00948;2025-08-02;C34.9;Carcinoma del polmone;Oncologia
+PAZ00949;23/08/2023;C90.0;Mieloma multiplo;Ematologia
+PAZ00950;2022-09-04;L40.0;Psoriasi a placche;Immunologia
+PAZ00950;2013-10-23;E11.9;Diabete mellito di tipo 2;
+PAZ00951;2022-11-29;C43.9;Melanoma maligno;Oncologia
+PAZ00952;2025-12-04;C34.9;Carcinoma del polmone;Oncologia
+PAZ00952;25/04/2012;E78.5;Iperlipidemia;
+PAZ00953;2023-01-05;L40.0;Psoriasi a placche;Immunologia
+PAZ00954;2023-03-05;G70.0;Miastenia gravis;Neurologia
+PAZ00955;2023-11-17;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ00956;2024-10-28;C56;Carcinoma dell'ovaio;Oncologia
+PAZ00956;1978-06-24;E11.9;Diabete mellito di tipo 2;
+PAZ00957;2023-01-22;C82.9;Linfoma follicolare;Ematologia
+PAZ00957;2010-11-17;F32.9;Episodio depressivo;
+PAZ00958;2023-09-19;J45.9;Asma grave;Immunologia
+PAZ00959;2024-01-17;M06.9;Artrite reumatoide;Immunologia
+PAZ00960;2024-01-17;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00960;2017-10-19;E78.5;Iperlipidemia;
+PAZ00961;2021-11-24;K51.9;Colite ulcerosa;Immunologia
+PAZ00962;2024-06-13;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ00963;2022-11-26;G11.1;Atassia di Friedreich;Neurologia
+PAZ00964;2022-02-13;D66;Emofilia A;Ematologia
+PAZ00965;2019-10-23;C61;Carcinoma della prostata;Oncologia
+PAZ00966;2023-03-10;C22.1;Colangiocarcinoma;Oncologia
+PAZ00967;2025-01-31;G43.9;Emicrania;Neurologia
+PAZ00968;11/06/2022;D66;Emofilia A;Ematologia
+PAZ00969;2023-06-15;C61;Carcinoma della prostata;Oncologia
+PAZ00970;2021-04-19;G70.0;Miastenia gravis;Neurologia
+PAZ00971;2025-02-18;C61;Carcinoma della prostata;Oncologia
+PAZ00972;2023-10-19;D66;Emofilia A;Ematologia
+PAZ00973;2025-05-21;C83.1;Linfoma a cellule mantellari;Ematologia
+PAZ00974;2026-01-20;C61;Carcinoma della prostata;Oncologia
+PAZ00975;2024-09-28;G70.0;Miastenia gravis;Neurologia
+PAZ00975;2025-04-09;E11.9;Diabete mellito di tipo 2;
+PAZ00976;2022-08-18;M06.9;Artrite reumatoide;Immunologia
+PAZ00976;2007-09-15;I10;Ipertensione essenziale;
+PAZ00977;2026-07-25;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ00978;2024-09-15;C34.9;Carcinoma del polmone;Oncologia
+PAZ00979;2020-11-18;D47.4;Mielofibrosi;Ematologia
+PAZ00980;2022-07-23;C16.9;Carcinoma gastrico;Oncologia
+PAZ00981;2024-02-20;M06.9;Artrite reumatoide;Immunologia
+PAZ00982;2025-11-29;C61;Carcinoma della prostata;Oncologia
+PAZ00983;2021-10-23;C61;Carcinoma della prostata;Oncologia
+PAZ00984;2022-11-18;J45.9;Asma grave;Immunologia
+PAZ00985;2024-03-13;L40.0;Psoriasi a placche;Immunologia
+PAZ00986;20/07/2022;G70.0;Miastenia gravis;Neurologia
+PAZ00986;2026-09-05;I10;Ipertensione essenziale;
+PAZ00987;2022-04-25;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ00988;2021-03-25;D66;Emofilia A;Ematologia
+PAZ00988;2025-04-05;E11.9;Diabete mellito di tipo 2;
+PAZ00989;2024-08-17;G43.9;Emicrania;Neurologia
+PAZ00990;2024-03-29;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ00990;2017-06-14;E78.5;Iperlipidemia;
+PAZ00991;2022-06-01;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ00992;2021-05-24;C43.9;Melanoma maligno;Oncologia
+PAZ00993;2023-12-07;M06.9;Artrite reumatoide;Immunologia
+PAZ00994;09/11/2021;C16.9;Carcinoma gastrico;Oncologia
+PAZ00995;2025-09-25;G11.1;Atassia di Friedreich;Neurologia
+PAZ00996;2022-12-25;K51.9;Colite ulcerosa;Immunologia
+PAZ00997;24/05/2025;C34.9;Carcinoma del polmone;Oncologia
+PAZ00998;2022-06-04;C90.0;Mieloma multiplo;Ematologia
+PAZ00999;2021-12-25;C22.1;Colangiocarcinoma;Oncologia
+PAZ01000;2025-04-05;C71.9;Glioma;Oncologia
+PAZ01001;2022-06-23;J45.9;Asma grave;Immunologia
+PAZ01002;2025-01-06;C34.9;Carcinoma del polmone;Oncologia
+PAZ01003;2026-01-05;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ01004;2025-01-13;C43.9;Melanoma maligno;Oncologia
+PAZ01004;2026-01-25;F32.9;Episodio depressivo;
+PAZ01005;2023-12-09;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01006;2024-03-13;K51.9;Colite ulcerosa;Immunologia
+PAZ01007;2023-11-08;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ01007;2012-07-13;E78.5;Iperlipidemia;
+PAZ01008;07/06/2025;G11.1;Atassia di Friedreich;Neurologia
+PAZ01009;09/10/2023;C22.1;Colangiocarcinoma;Oncologia
+PAZ01010;2022-08-26;C61;Carcinoma della prostata;Oncologia
+PAZ01010;2017-06-14;E78.5;Iperlipidemia;
+PAZ01011;2023-12-08;D47.4;Mielofibrosi;Ematologia
+PAZ01011;1988-04-16;E11.9;Diabete mellito di tipo 2;
+PAZ01012;2023-08-30;C22.1;Colangiocarcinoma;Oncologia
+PAZ01013;03/09/2020;D66;Emofilia A;Ematologia
+PAZ01014;2025-09-09;D66;Emofilia A;Ematologia
+PAZ01015;2024-02-05;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ01016;2023-10-18;C61;Carcinoma della prostata;Oncologia
+PAZ01017;2024-09-11;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ01018;2024-05-15;C82.9;Linfoma follicolare;Ematologia
+PAZ01019;2024-01-04;C34.9;Carcinoma del polmone;Oncologia
+PAZ01020;2025-01-19;C90.0;Mieloma multiplo;Ematologia
+PAZ01021;2023-10-14;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ01022;2025-04-13;J45.9;Asma grave;Immunologia
+PAZ01023;2021-04-06;L40.0;Psoriasi a placche;Immunologia
+PAZ01024;2023-04-07;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ01025;2025-04-28;C34.9;Carcinoma del polmone;Oncologia
+PAZ01026;2022-05-15;G70.0;Miastenia gravis;Neurologia
+PAZ01027;2019-05-10;D47.4;Mielofibrosi;Ematologia
+PAZ01028;2025-07-27;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ01029;2022-03-17;C34.9;Carcinoma del polmone;Oncologia
+PAZ01030;2021-07-12;C90.0;Mieloma multiplo;Ematologia
+PAZ01031;2025-06-08;J45.9;Asma grave;Immunologia
+PAZ01032;2021-05-24;D66;Emofilia A;Ematologia
+PAZ01033;2021-06-10;G43.9;Emicrania;Neurologia
+PAZ01034;2023-07-20;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ01035;2020-07-01;C61;Carcinoma della prostata;Oncologia
+PAZ01036;2021-02-15;M06.9;Artrite reumatoide;Immunologia
+PAZ01037;2024-03-04;C71.9;Glioma;Oncologia
+PAZ01038;2022-10-30;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ01039;2021-11-06;C22.1;Colangiocarcinoma;Oncologia
+PAZ01040;2025-06-19;J45.9;Asma grave;Immunologia
+PAZ01041;30/04/2021;D66;Emofilia A;Ematologia
+PAZ01042;2021-02-05;C34.9;Carcinoma del polmone;Oncologia
+PAZ01042;2002-08-17;I10;Ipertensione essenziale;
+PAZ01043;2021-03-12;G43.9;Emicrania;Neurologia
+PAZ01044;2022-05-13;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ01045;2024-05-07;G70.0;Miastenia gravis;Neurologia
+PAZ01046;2022-11-05;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01046;2025-04-26;F32.9;Episodio depressivo;
+PAZ01047;2022-02-20;C34.9;Carcinoma del polmone;Oncologia
+PAZ01048;2021-06-08;D66;Emofilia A;Ematologia
+PAZ01049;03/01/2025;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ01049;2008-02-06;E11.9;Diabete mellito di tipo 2;
+PAZ01050;2024-10-04;G70.0;Miastenia gravis;Neurologia
+PAZ01051;2020-11-26;L40.0;Psoriasi a placche;Immunologia
+PAZ01052;2023-02-12;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ01053;2024-03-22;C90.0;Mieloma multiplo;Ematologia
+PAZ01053;1986-12-13;I10;Ipertensione essenziale;
+PAZ01054;2022-10-13;C53.9;Carcinoma della cervice uterina;Oncologia
+PAZ01055;2025-03-29;C16.9;Carcinoma gastrico;Oncologia
+PAZ01056;2020-05-13;L40.0;Psoriasi a placche;Immunologia
+PAZ01057;2024-12-27;D66;Emofilia A;Ematologia
+PAZ01058;2023-12-27;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01059;2024-04-20;C50.9;Carcinoma della mammella;Oncologia
+PAZ01060;2024-03-22;C71.9;Glioma;Oncologia
+PAZ01060;1985-06-20;E78.5;Iperlipidemia;
+PAZ01061;06/07/2025;C61;Carcinoma della prostata;Oncologia
+PAZ01062;2023-10-04;C90.0;Mieloma multiplo;Ematologia
+PAZ01063;2025-06-11;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ01064;2025-01-07;G70.0;Miastenia gravis;Neurologia
+PAZ01065;2021-11-11;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01066;2024-02-13;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ01067;2021-10-26;D66;Emofilia A;Ematologia
+PAZ01068;2023-01-14;G11.1;Atassia di Friedreich;Neurologia
+PAZ01069;2023-01-08;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ01070;2020-07-28;K51.9;Colite ulcerosa;Immunologia
+PAZ01071;2022-12-07;K51.9;Colite ulcerosa;Immunologia
+PAZ01072;2023-03-09;C82.9;Linfoma follicolare;Ematologia
+PAZ01073;2022-07-02;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01074;01/07/2024;C82.9;Linfoma follicolare;Ematologia
+PAZ01075;2020-03-08;C56;Carcinoma dell'ovaio;Oncologia
+PAZ01075;1993-02-05;E78.5;Iperlipidemia;
+PAZ01076;2024-01-11;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ01077;2025-09-11;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ01078;2022-12-08;J45.9;Asma grave;Immunologia
+PAZ01079;2022-03-02;C61;Carcinoma della prostata;Oncologia
+PAZ01080;2022-02-13;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01081;2022-05-09;G43.9;Emicrania;Neurologia
+PAZ01081;2013-10-07;E78.5;Iperlipidemia;
+PAZ01082;2022-07-31;C61;Carcinoma della prostata;Oncologia
+PAZ01083;2021-03-22;J45.9;Asma grave;Immunologia
+PAZ01084;2023-12-22;C90.0;Mieloma multiplo;Ematologia
+PAZ01085;2021-10-11;C82.9;Linfoma follicolare;Ematologia
+PAZ01086;2023-11-15;G11.1;Atassia di Friedreich;Neurologia
+PAZ01087;2025-01-20;C73;Carcinoma della tiroide;Oncologia
+PAZ01088;2026-04-19;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ01089;14/01/2025;G11.1;Atassia di Friedreich;Neurologia
+PAZ01090;2026-03-22;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ01091;2023-05-12;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ01092;2021-09-23;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ01093;2020-01-31;C90.0;Mieloma multiplo;Ematologia
+PAZ01094;2021-08-03;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ01095;2022-08-29;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ01096;2025-04-24;L40.0;Psoriasi a placche;Immunologia
+PAZ01097;2022-12-08;G43.9;Emicrania;Neurologia
+PAZ01098;2023-11-29;J45.9;Asma grave;Immunologia
+PAZ01099;2022-11-26;C16.9;Carcinoma gastrico;Oncologia
+PAZ01100;2022-02-21;K51.9;Colite ulcerosa;Immunologia
+PAZ01101;2022-10-04;L40.0;Psoriasi a placche;Immunologia
+PAZ01102;01/01/2021;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ01103;2021-08-22;C43.9;Melanoma maligno;Oncologia
+PAZ01103;2010-03-24;E11.9;Diabete mellito di tipo 2;
+PAZ01104;2021-04-17;C92.0;Leucemia mieloide acuta;Oncologia
+PAZ01105;2021-04-16;C67.9;Carcinoma uroteliale;Oncologia
+PAZ01106;06/07/2023;M06.9;Artrite reumatoide;Immunologia
+PAZ01107;2021-05-14;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ01108;2022-11-18;D66;Emofilia A;Ematologia
+PAZ01109;2024-05-22;L40.0;Psoriasi a placche;Immunologia
+PAZ01110;2021-02-24;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01111;2021-05-21;M06.9;Artrite reumatoide;Immunologia
+PAZ01112;2025-10-24;G43.9;Emicrania;Neurologia
+PAZ01112;2026-05-12;I10;Ipertensione essenziale;
+PAZ01113;2019-08-18;C34.9;Carcinoma del polmone;Oncologia
+PAZ01114;2021-10-24;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ01115;2024-02-20;K51.9;Colite ulcerosa;Immunologia
+PAZ01116;2025-05-17;G70.0;Miastenia gravis;Neurologia
+PAZ01117;2021-12-16;C82.9;Linfoma follicolare;Ematologia
+PAZ01118;2025-03-27;C90.0;Mieloma multiplo;Ematologia
+PAZ01119;2025-04-24;D66;Emofilia A;Ematologia
+PAZ01120;2021-01-15;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01121;29/09/2020;C34.9;Carcinoma del polmone;Oncologia
+PAZ01122;2024-06-05;L40.0;Psoriasi a placche;Immunologia
+PAZ01123;2022-02-04;L40.0;Psoriasi a placche;Immunologia
+PAZ01124;2023-06-23;C82.9;Linfoma follicolare;Ematologia
+PAZ01124;2016-12-14;F32.9;Episodio depressivo;
+PAZ01125;2024-12-27;G43.9;Emicrania;Neurologia
+PAZ01125;2008-01-10;E78.5;Iperlipidemia;
+PAZ01126;2022-01-05;G70.0;Miastenia gravis;Neurologia
+PAZ01127;2025-03-10;C92.0;Leucemia mieloide acuta;Oncologia
+PAZ01128;22/01/2024;G70.0;Miastenia gravis;Neurologia
+PAZ01129;2024-04-21;C82.9;Linfoma follicolare;Ematologia
+PAZ01130;2023-11-19;C22.1;Colangiocarcinoma;Oncologia
+PAZ01131;2024-11-24;D66;Emofilia A;Ematologia
+PAZ01132;2020-11-05;G70.0;Miastenia gravis;Neurologia
+PAZ01133;2024-08-14;C54.1;Carcinoma dell'endometrio;Oncologia
+PAZ01134;2021-11-25;C43.9;Melanoma maligno;Oncologia
+PAZ01135;22/07/2022;M06.9;Artrite reumatoide;Immunologia
+PAZ01136;2021-07-17;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ01137;2020-12-26;M06.9;Artrite reumatoide;Immunologia
+PAZ01138;2022-06-23;C90.0;Mieloma multiplo;Ematologia
+PAZ01139;2019-05-01;C73;Carcinoma della tiroide;Oncologia
+PAZ01140;2025-05-04;D66;Emofilia A;Ematologia
+PAZ01141;2021-07-05;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ01142;2024-01-14;C43.9;Melanoma maligno;Oncologia
+PAZ01143;2020-09-19;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ01144;2021-11-05;M06.9;Artrite reumatoide;Immunologia
+PAZ01145;2024-09-21;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01146;2022-04-30;M06.9;Artrite reumatoide;Immunologia
+PAZ01147;2021-05-26;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01148;2023-07-31;D66;Emofilia A;Ematologia
+PAZ01149;2021-12-15;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ01150;2021-07-25;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01151;2022-01-31;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ01152;2021-07-24;G43.9;Emicrania;Neurologia
+PAZ01153;2021-09-26;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ01153;2011-02-10;E78.5;Iperlipidemia;
+PAZ01154;2025-10-09;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ01155;2024-12-06;G43.9;Emicrania;Neurologia
+PAZ01156;2022-06-29;M06.9;Artrite reumatoide;Immunologia
+PAZ01157;2024-04-14;L40.0;Psoriasi a placche;Immunologia
+PAZ01158;2025-10-07;N05.9;Glomerulopatia da C3;Ematologia
+PAZ01159;2021-04-27;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01160;2021-05-22;C34.9;Carcinoma del polmone;Oncologia
+PAZ01161;2021-08-18;G70.0;Miastenia gravis;Neurologia
+PAZ01162;2020-10-04;L40.0;Psoriasi a placche;Immunologia
+PAZ01163;2021-12-25;C61;Carcinoma della prostata;Oncologia
+PAZ01164;2021-06-22;J45.9;Asma grave;Immunologia
+PAZ01165;2023-09-25;C34.9;Carcinoma del polmone;Oncologia
+PAZ01166;2024-12-28;D66;Emofilia A;Ematologia
+PAZ01167;2025-09-07;M06.9;Artrite reumatoide;Immunologia
+PAZ01168;2022-11-24;K51.9;Colite ulcerosa;Immunologia
+PAZ01168;29/11/2004;I10;Ipertensione essenziale;
+PAZ01169;2023-08-02;C90.0;Mieloma multiplo;Ematologia
+PAZ01170;2023-11-12;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ01171;2023-05-29;G70.0;Miastenia gravis;Neurologia
+PAZ01172;2025-02-08;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ01173;2025-08-07;D66;Emofilia A;Ematologia
+PAZ01173;2014-02-08;E78.5;Iperlipidemia;
+PAZ01174;2024-04-26;L40.0;Psoriasi a placche;Immunologia
+PAZ01175;2023-04-12;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ01176;2022-03-03;G70.0;Miastenia gravis;Neurologia
+PAZ01177;2026-05-11;L40.0;Psoriasi a placche;Immunologia
+PAZ01178;2023-06-05;C22.0;Carcinoma epatocellulare;Oncologia
+PAZ01179;2022-11-21;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ01180;2023-06-30;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01181;2022-06-08;L40.0;Psoriasi a placche;Immunologia
+PAZ01182;2023-10-02;C56;Carcinoma dell'ovaio;Oncologia
+PAZ01183;2023-07-13;J45.9;Asma grave;Immunologia
+PAZ01184;2022-01-20;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ01185;2021-08-25;C34.9;Carcinoma del polmone;Oncologia
+PAZ01186;2025-09-17;D66;Emofilia A;Ematologia
+PAZ01187;2025-09-04;C90.0;Mieloma multiplo;Ematologia
+PAZ01187;2003-04-05;E78.5;Iperlipidemia;
+PAZ01188;2020-07-09;G70.0;Miastenia gravis;Neurologia
+PAZ01189;2024-02-13;G11.1;Atassia di Friedreich;Neurologia
+PAZ01190;2020-01-24;C22.1;Colangiocarcinoma;Oncologia
+PAZ01191;2024-03-21;C34.9;Carcinoma del polmone;Oncologia
+PAZ01192;2025-06-27;J45.9;Asma grave;Immunologia
+PAZ01193;2025-06-24;D66;Emofilia A;Ematologia
+PAZ01194;2024-03-14;C61;Carcinoma della prostata;Oncologia
+PAZ01194;2000-06-08;I10;Ipertensione essenziale;
+PAZ01195;2023-04-17;J45.9;Asma grave;Immunologia
+PAZ01196;2025-10-07;L40.0;Psoriasi a placche;Immunologia
+PAZ01197;2022-01-07;M06.9;Artrite reumatoide;Immunologia
+PAZ01198;2021-05-28;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ01199;2023-06-08;K51.9;Colite ulcerosa;Immunologia
+PAZ01200;2021-04-09;D47.4;Mielofibrosi;Ematologia
+PAZ01201;2021-08-07;C34.9;Carcinoma del polmone;Oncologia
+PAZ01202;2023-10-22;C82.9;Linfoma follicolare;Ematologia
+PAZ01203;2020-08-21;M06.9;Artrite reumatoide;Immunologia
+PAZ01203;2019-03-22;E78.5;Iperlipidemia;
+PAZ01204;2021-09-29;C90.0;Mieloma multiplo;Ematologia
+PAZ01205;2022-02-12;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ01206;2025-03-21;C90.0;Mieloma multiplo;Ematologia
+PAZ01206;2018-08-08;E11.9;Diabete mellito di tipo 2;
+PAZ01207;2021-10-03;C50.9;Carcinoma della mammella;Oncologia
+PAZ01208;26/10/2024;C73;Carcinoma della tiroide;Oncologia
+PAZ01208;2017-07-17;F32.9;Episodio depressivo;
+PAZ01209;2025-01-31;M06.9;Artrite reumatoide;Immunologia
+PAZ01209;2025-04-01;E78.5;Iperlipidemia;
+PAZ01210;2025-03-27;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ01211;2023-04-26;J45.9;Asma grave;Immunologia
+PAZ01212;16/04/2021;K51.9;Colite ulcerosa;Immunologia
+PAZ01213;2025-02-09;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ01214;2023-12-26;J45.9;Asma grave;Immunologia
+PAZ01215;2025-06-09;C61;Carcinoma della prostata;Oncologia
+PAZ01216;2021-12-09;C82.9;Linfoma follicolare;Ematologia
+PAZ01217;2025-01-27;C90.0;Mieloma multiplo;Ematologia
+PAZ01218;27/02/2023;G70.0;Miastenia gravis;Neurologia
+PAZ01219;2022-06-27;K51.9;Colite ulcerosa;Immunologia
+PAZ01220;2021-02-19;G43.9;Emicrania;Neurologia
+PAZ01221;2024-07-02;M06.9;Artrite reumatoide;Immunologia
+PAZ01222;2022-06-14;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ01223;2020-08-26;M06.9;Artrite reumatoide;Immunologia
+PAZ01224;2023-06-03;C16.9;Carcinoma gastrico;Oncologia
+PAZ01225;2026-01-04;G43.9;Emicrania;Neurologia
+PAZ01226;2023-06-20;K51.9;Colite ulcerosa;Immunologia
+PAZ01227;2024-08-14;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01228;2020-12-02;C34.9;Carcinoma del polmone;Oncologia
+PAZ01229;2020-07-01;G43.9;Emicrania;Neurologia
+PAZ01230;2023-10-02;C61;Carcinoma della prostata;Oncologia
+PAZ01231;2023-07-22;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ01232;2025-06-13;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ01233;2025-02-06;G70.0;Miastenia gravis;Neurologia
+PAZ01234;2025-03-17;G70.0;Miastenia gravis;Neurologia
+PAZ01235;2023-09-06;M06.9;Artrite reumatoide;Immunologia
+PAZ01236;2024-03-26;G70.0;Miastenia gravis;Neurologia
+PAZ01237;2023-06-22;C43.9;Melanoma maligno;Oncologia
+PAZ01238;2024-07-30;C43.9;Melanoma maligno;Oncologia
+PAZ01239;2024-05-31;C73;Carcinoma della tiroide;Oncologia
+PAZ01240;2024-05-30;L40.0;Psoriasi a placche;Immunologia
+PAZ01240;2025-08-03;I10;Ipertensione essenziale;
+PAZ01241;2023-08-16;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ01242;2024-04-23;G43.9;Emicrania;Neurologia
+PAZ01243;2023-11-25;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ01244;2022-03-18;C22.0;Carcinoma epatocellulare;Oncologia
+PAZ01244;1995-02-25;E11.9;Diabete mellito di tipo 2;
+PAZ01245;2021-09-03;L40.0;Psoriasi a placche;Immunologia
+PAZ01246;2022-11-24;C90.0;Mieloma multiplo;Ematologia
+PAZ01247;2023-02-09;M06.9;Artrite reumatoide;Immunologia
+PAZ01247;1993-09-25;I10;Ipertensione essenziale;
+PAZ01248;04/05/2022;N05.9;Glomerulopatia da C3;Ematologia
+PAZ01249;2024-05-19;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01249;2019-07-18;E78.5;Iperlipidemia;
+PAZ01250;2021-12-08;D66;Emofilia A;Ematologia
+PAZ01250;1982-03-14;F32.9;Episodio depressivo;
+PAZ01251;2023-03-22;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ01252;2024-05-11;D56.1;Beta-talassemia;Ematologia
+PAZ01253;2021-06-15;L40.0;Psoriasi a placche;Immunologia
+PAZ01254;2024-04-29;C61;Carcinoma della prostata;Oncologia
+PAZ01255;2024-01-04;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ01256;2022-08-13;D66;Emofilia A;Ematologia
+PAZ01257;03/04/2023;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01258;2025-12-13;L40.0;Psoriasi a placche;Immunologia
+PAZ01258;1982-03-07;E78.5;Iperlipidemia;
+PAZ01259;2021-10-01;C16.9;Carcinoma gastrico;Oncologia
+PAZ01260;2022-07-12;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01261;2021-11-23;C22.0;Carcinoma epatocellulare;Oncologia
+PAZ01262;2023-06-05;G43.9;Emicrania;Neurologia
+PAZ01263;2024-08-12;C4A.9;Carcinoma a cellule di Merkel;Oncologia
+PAZ01264;2020-03-27;C43.9;Melanoma maligno;Oncologia
+PAZ01265;2020-03-10;M06.9;Artrite reumatoide;Immunologia
+PAZ01266;2022-10-11;M06.9;Artrite reumatoide;Immunologia
+PAZ01267;2021-04-25;K51.9;Colite ulcerosa;Immunologia
+PAZ01268;2021-05-04;J45.9;Asma grave;Immunologia
+PAZ01269;09/10/2020;C61;Carcinoma della prostata;Oncologia
+PAZ01270;2025-01-28;J45.9;Asma grave;Immunologia
+PAZ01271;2022-03-06;L40.0;Psoriasi a placche;Immunologia
+PAZ01272;2025-07-01;K51.9;Colite ulcerosa;Immunologia
+PAZ01273;2021-12-29;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01274;2023-08-23;D66;Emofilia A;Ematologia
+PAZ01275;2022-02-05;G43.9;Emicrania;Neurologia
+PAZ01276;2022-04-05;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ01277;2025-03-19;G43.9;Emicrania;Neurologia
+PAZ01278;2023-07-24;G43.9;Emicrania;Neurologia
+PAZ01279;2022-12-17;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ01279;2011-01-11;F32.9;Episodio depressivo;
+PAZ01280;2021-11-15;M06.9;Artrite reumatoide;Immunologia
+PAZ01281;2023-01-18;C34.9;Carcinoma del polmone;Oncologia
+PAZ01282;2024-03-07;C43.9;Melanoma maligno;Oncologia
+PAZ01283;2021-07-20;C61;Carcinoma della prostata;Oncologia
+PAZ01284;2022-08-17;D66;Emofilia A;Ematologia
+PAZ01284;1996-12-04;F32.9;Episodio depressivo;
+PAZ01285;2022-09-21;C61;Carcinoma della prostata;Oncologia
+PAZ01286;2024-12-24;C90.0;Mieloma multiplo;Ematologia
+PAZ01287;2022-08-11;G11.1;Atassia di Friedreich;Neurologia
+PAZ01288;2025-07-20;G43.9;Emicrania;Neurologia
+PAZ01289;2023-06-04;D66;Emofilia A;Ematologia
+PAZ01290;2020-07-02;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ01291;2020-11-16;C22.0;Carcinoma epatocellulare;Oncologia
+PAZ01292;2022-08-15;C34.9;Carcinoma del polmone;Oncologia
+PAZ01293;2022-04-21;J45.9;Asma grave;Immunologia
+PAZ01294;2021-02-02;L40.0;Psoriasi a placche;Immunologia
+PAZ01294;2026-05-23;F32.9;Episodio depressivo;
+PAZ01295;2021-08-28;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01296;2022-07-07;G43.9;Emicrania;Neurologia
+PAZ01296;2014-08-22;I10;Ipertensione essenziale;
+PAZ01297;2023-02-24;M06.9;Artrite reumatoide;Immunologia
+PAZ01297;1999-07-24;E78.5;Iperlipidemia;
+PAZ01298;2021-03-25;C43.9;Melanoma maligno;Oncologia
+PAZ01299;2023-01-23;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01300;2026-06-24;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ01301;2024-05-08;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ01301;1991-09-07;F32.9;Episodio depressivo;
+PAZ01302;2021-09-15;C56;Carcinoma dell'ovaio;Oncologia
+PAZ01303;08/10/2024;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ01304;2025-01-30;G11.1;Atassia di Friedreich;Neurologia
+PAZ01305;2023-01-31;C56;Carcinoma dell'ovaio;Oncologia
+PAZ01305;1984-05-01;E11.9;Diabete mellito di tipo 2;
+PAZ01306;2023-09-24;G43.9;Emicrania;Neurologia
+PAZ01307;2026-03-24;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ01307;1974-09-23;E11.9;Diabete mellito di tipo 2;
+PAZ01308;2025-01-07;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ01309;13/06/2022;D66;Emofilia A;Ematologia
+PAZ01310;2025-12-28;C90.0;Mieloma multiplo;Ematologia
+PAZ01311;2023-03-08;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ01312;2021-05-11;C61;Carcinoma della prostata;Oncologia
+PAZ01313;2023-11-28;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ01313;2040-09-29;I10;Ipertensione essenziale;
+PAZ01314;2022-01-20;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01315;2023-03-15;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ01316;2020-06-08;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01317;2025-02-28;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ01318;2023-11-22;K51.9;Colite ulcerosa;Immunologia
+PAZ01319;2024-08-23;D47.4;Mielofibrosi;Ematologia
+PAZ01320;2025-11-27;C90.0;Mieloma multiplo;Ematologia
+PAZ01321;2024-06-20;M06.9;Artrite reumatoide;Immunologia
+PAZ01322;2023-07-12;M06.9;Artrite reumatoide;Immunologia
+PAZ01323;2023-09-22;M06.9;Artrite reumatoide;Immunologia
+PAZ01323;2025-09-23;F32.9;Episodio depressivo;
+PAZ01324;11/06/2021;K51.9;Colite ulcerosa;Immunologia
+PAZ01325;2021-01-24;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ01326;2024-06-11;C90.0;Mieloma multiplo;Ematologia
+PAZ01327;2024-01-09;D66;Emofilia A;Ematologia
+PAZ01328;29/07/2025;G43.9;Emicrania;Neurologia
+PAZ01329;2023-08-27;D66;Emofilia A;Ematologia
+PAZ01330;2025-01-22;C16.9;Carcinoma gastrico;Oncologia
+PAZ01331;2021-07-29;C82.9;Linfoma follicolare;Ematologia
+PAZ01332;2026-06-08;C90.0;Mieloma multiplo;Ematologia
+PAZ01333;2021-02-28;G11.1;Atassia di Friedreich;Neurologia
+PAZ01334;2022-03-15;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ01335;22/12/2019;D47.4;Mielofibrosi;Ematologia
+PAZ01335;1971-09-14;F32.9;Episodio depressivo;
+PAZ01336;28/06/2021;C16.9;Carcinoma gastrico;Oncologia
+PAZ01337;22/05/2026;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ01337;2022-11-09;F32.9;Episodio depressivo;
+PAZ01338;2024-05-06;G43.9;Emicrania;Neurologia
+PAZ01339;2021-08-17;D47.4;Mielofibrosi;Ematologia
+PAZ01340;2020-06-11;C71.9;Glioma;Oncologia
+PAZ01341;2022-04-01;C82.9;Linfoma follicolare;Ematologia
+PAZ01342;2021-03-07;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ01343;2023-04-18;L40.0;Psoriasi a placche;Immunologia
+PAZ01344;2019-12-21;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01345;2022-02-27;C34.9;Carcinoma del polmone;Oncologia
+PAZ01346;2020-03-20;M06.9;Artrite reumatoide;Immunologia
+PAZ01347;2021-11-09;C61;Carcinoma della prostata;Oncologia
+PAZ01348;2020-11-25;G11.1;Atassia di Friedreich;Neurologia
+PAZ01349;2025-05-25;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ01350;2022-06-27;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ01351;2021-10-02;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01352;2024-11-25;C90.0;Mieloma multiplo;Ematologia
+PAZ01353;2026-01-02;G70.0;Miastenia gravis;Neurologia
+PAZ01353;2022-10-13;I10;Ipertensione essenziale;
+PAZ01354;2021-03-19;M06.9;Artrite reumatoide;Immunologia
+PAZ01355;2024-04-11;C22.1;Colangiocarcinoma;Oncologia
+PAZ01356;2026-01-08;C90.0;Mieloma multiplo;Ematologia
+PAZ01357;2023-11-22;C56;Carcinoma dell'ovaio;Oncologia
+PAZ01358;2022-10-14;J45.9;Asma grave;Immunologia
+PAZ01359;2021-06-21;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ01360;2023-01-31;C61;Carcinoma della prostata;Oncologia
+PAZ01361;2023-07-17;C43.9;Melanoma maligno;Oncologia
+PAZ01362;2023-03-27;D47.4;Mielofibrosi;Ematologia
+PAZ01363;2025-07-31;C73;Carcinoma della tiroide;Oncologia
+PAZ01363;1989-04-25;I10;Ipertensione essenziale;
+PAZ01364;2020-02-16;G70.0;Miastenia gravis;Neurologia
+PAZ01365;2024-06-26;K51.9;Colite ulcerosa;Immunologia
+PAZ01366;2024-04-30;D66;Emofilia A;Ematologia
+PAZ01367;2024-05-30;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ01367;2016-10-16;E11.9;Diabete mellito di tipo 2;
+PAZ01368;2023-03-22;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ01369;2021-05-20;M06.9;Artrite reumatoide;Immunologia
+PAZ01369;1994-12-12;E11.9;Diabete mellito di tipo 2;
+PAZ01370;2025-10-30;C34.9;Carcinoma del polmone;Oncologia
+PAZ01371;2023-07-30;G70.0;Miastenia gravis;Neurologia
+PAZ01372;2024-02-08;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ01373;2021-09-01;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ01374;2023-12-06;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01375;2021-11-20;G11.1;Atassia di Friedreich;Neurologia
+PAZ01376;2022-12-05;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ01377;2022-07-05;C71.9;Glioma;Oncologia
+PAZ01378;2022-09-15;C22.1;Colangiocarcinoma;Oncologia
+PAZ01379;2024-09-05;D66;Emofilia A;Ematologia
+PAZ01379;03/07/1995;F32.9;Episodio depressivo;
+PAZ01380;2022-10-18;G43.9;Emicrania;Neurologia
+PAZ01381;2022-08-31;C61;Carcinoma della prostata;Oncologia
+PAZ01382;2024-10-28;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01382;2017-12-25;I10;Ipertensione essenziale;
+PAZ01383;2023-07-08;J45.9;Asma grave;Immunologia
+PAZ01384;2022-06-16;G43.9;Emicrania;Neurologia
+PAZ01385;2022-05-30;C61;Carcinoma della prostata;Oncologia
+PAZ01386;2024-09-14;C34.9;Carcinoma del polmone;Oncologia
+PAZ01387;2022-08-12;M06.9;Artrite reumatoide;Immunologia
+PAZ01388;2022-03-13;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ01389;2023-04-25;C50.9;Carcinoma della mammella;Oncologia
+PAZ01389;1994-03-04;E78.5;Iperlipidemia;
+PAZ01390;2022-06-27;C50.9;Carcinoma della mammella;Oncologia
+PAZ01391;2020-12-10;M06.9;Artrite reumatoide;Immunologia
+PAZ01392;2025-07-24;G70.0;Miastenia gravis;Neurologia
+PAZ01393;01/10/2022;C22.0;Carcinoma epatocellulare;Oncologia
+PAZ01394;2022-07-05;G11.1;Atassia di Friedreich;Neurologia
+PAZ01394;2021-06-18;I10;Ipertensione essenziale;
+PAZ01395;2023-08-31;C54.1;Carcinoma dell'endometrio;Oncologia
+PAZ01396;2022-01-02;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01397;2023-01-24;C16.9;Carcinoma gastrico;Oncologia
+PAZ01397;2001-01-12;E78.5;Iperlipidemia;
+PAZ01398;2020-06-27;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ01399;2021-11-02;D66;Emofilia A;Ematologia
+PAZ01399;1964-10-11;E78.5;Iperlipidemia;
+PAZ01400;2025-12-31;M06.9;Artrite reumatoide;Immunologia
+PAZ01401;2025-11-24;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ01402;2021-04-01;L40.0;Psoriasi a placche;Immunologia
+PAZ01403;2019-12-22;G70.0;Miastenia gravis;Neurologia
+PAZ01404;2022-09-16;J45.9;Asma grave;Immunologia
+PAZ01404;1989-04-05;I10;Ipertensione essenziale;
+PAZ01405;2022-11-03;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01405;2019-05-09;F32.9;Episodio depressivo;
+PAZ01406;2021-03-04;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ01407;2022-03-19;C90.0;Mieloma multiplo;Ematologia
+PAZ01407;26/03/2001;E78.5;Iperlipidemia;
+PAZ01408;2025-02-04;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ01409;23/05/2026;D66;Emofilia A;Ematologia
+PAZ01410;2025-01-14;G43.9;Emicrania;Neurologia
+PAZ01411;2024-06-20;G70.0;Miastenia gravis;Neurologia
+PAZ01412;2026-06-05;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ01413;2024-10-04;C56;Carcinoma dell'ovaio;Oncologia
+PAZ01413;1974-08-24;F32.9;Episodio depressivo;
+PAZ01414;2022-05-13;C43.9;Melanoma maligno;Oncologia
+PAZ01415;2021-06-11;C34.9;Carcinoma del polmone;Oncologia
+PAZ01416;2021-02-03;G43.9;Emicrania;Neurologia
+PAZ01416;2010-03-09;E78.5;Iperlipidemia;
+PAZ01417;2021-07-20;Q85.0;Neurofibromatosi di tipo 1;Oncologia
+PAZ01418;2023-08-17;K51.9;Colite ulcerosa;Immunologia
+PAZ01419;2023-01-10;D66;Emofilia A;Ematologia
+PAZ01420;2024-07-21;M06.9;Artrite reumatoide;Immunologia
+PAZ01421;2021-09-17;L40.0;Psoriasi a placche;Immunologia
+PAZ01422;2023-01-06;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ01423;2024-04-03;G11.1;Atassia di Friedreich;Neurologia
+PAZ01423;2018-11-21;F32.9;Episodio depressivo;
+PAZ01424;2026-02-03;G43.9;Emicrania;Neurologia
+PAZ01425;2022-04-21;G11.1;Atassia di Friedreich;Neurologia
+PAZ01425;1994-08-26;F32.9;Episodio depressivo;
+PAZ01426;2022-03-28;G70.0;Miastenia gravis;Neurologia
+PAZ01426;2010-07-13;I10;Ipertensione essenziale;
+PAZ01427;2026-03-04;G43.9;Emicrania;Neurologia
+PAZ01428;2023-01-03;C34.9;Carcinoma del polmone;Oncologia
+PAZ01428;1986-06-29;E78.5;Iperlipidemia;
+PAZ01429;2024-09-13;J45.9;Asma grave;Immunologia
+PAZ01430;2025-04-19;D66;Emofilia A;Ematologia
+PAZ01431;2024-05-07;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ01431;2034-03-14;E11.9;Diabete mellito di tipo 2;
+PAZ01432;2022-06-13;M06.9;Artrite reumatoide;Immunologia
+PAZ01433;2021-04-12;C61;Carcinoma della prostata;Oncologia
+PAZ01434;2021-06-12;C16.9;Carcinoma gastrico;Oncologia
+PAZ01435;2021-04-02;C50.9;Carcinoma della mammella;Oncologia
+PAZ01436;2020-08-18;C90.0;Mieloma multiplo;Ematologia
+PAZ01437;2024-01-07;J45.9;Asma grave;Immunologia
+PAZ01438;2025-01-07;G43.9;Emicrania;Neurologia
+PAZ01438;2026-02-15;E78.5;Iperlipidemia;
+PAZ01439;29/03/2024;D66;Emofilia A;Ematologia
+PAZ01440;2022-05-21;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ01441;2023-10-24;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ01441;2036-09-30;E78.5;Iperlipidemia;
+PAZ01442;2022-11-18;C90.0;Mieloma multiplo;Ematologia
+PAZ01443;2023-03-18;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01444;2024-06-10;L40.0;Psoriasi a placche;Immunologia
+PAZ01445;2021-09-28;G43.9;Emicrania;Neurologia
+PAZ01446;2024-02-28;L40.0;Psoriasi a placche;Immunologia
+PAZ01447;2023-06-22;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ01448;2022-03-12;C22.0;Carcinoma epatocellulare;Oncologia
+PAZ01449;2025-03-10;C43.9;Melanoma maligno;Oncologia
+PAZ01450;2022-11-29;C90.0;Mieloma multiplo;Ematologia
+PAZ01451;2022-02-07;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01452;2023-01-27;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ01453;2020-12-26;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01454;2021-04-14;M06.9;Artrite reumatoide;Immunologia
+PAZ01455;2024-11-12;C83.1;Linfoma a cellule mantellari;Ematologia
+PAZ01455;2015-11-30;I10;Ipertensione essenziale;
+PAZ01456;2024-07-29;K51.9;Colite ulcerosa;Immunologia
+PAZ01457;2022-11-22;C82.9;Linfoma follicolare;Ematologia
+PAZ01458;2023-08-17;D66;Emofilia A;Ematologia
+PAZ01458;05/03/2023;E78.5;Iperlipidemia;
+PAZ01459;2024-01-16;Q85.0;Neurofibromatosi di tipo 1;Oncologia
+PAZ01460;2023-06-17;K51.9;Colite ulcerosa;Immunologia
+PAZ01461;2024-07-26;C22.0;Carcinoma epatocellulare;Oncologia
+PAZ01462;2023-04-30;M06.9;Artrite reumatoide;Immunologia
+PAZ01463;2021-03-31;C50.9;Carcinoma della mammella;Oncologia
+PAZ01464;2025-10-05;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ01465;2025-06-20;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ01465;1989-09-30;F32.9;Episodio depressivo;
+PAZ01466;2021-04-17;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01466;2008-04-06;I10;Ipertensione essenziale;
+PAZ01467;2025-06-16;C34.9;Carcinoma del polmone;Oncologia
+PAZ01468;2024-04-27;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ01468;2008-12-04;I10;Ipertensione essenziale;
+PAZ01469;2022-05-05;L40.0;Psoriasi a placche;Immunologia
+PAZ01470;23/10/2023;K51.9;Colite ulcerosa;Immunologia
+PAZ01471;2025-04-12;D66;Emofilia A;Ematologia
+PAZ01472;2024-12-01;C90.0;Mieloma multiplo;Ematologia
+PAZ01473;2023-04-17;L40.0;Psoriasi a placche;Immunologia
+PAZ01474;2025-07-31;G70.0;Miastenia gravis;Neurologia
+PAZ01475;2024-09-15;C56;Carcinoma dell'ovaio;Oncologia
+PAZ01476;27/03/2021;C34.9;Carcinoma del polmone;Oncologia
+PAZ01477;2025-12-19;D66;Emofilia A;Ematologia
+PAZ01477;1998-11-02;F32.9;Episodio depressivo;
+PAZ01478;2023-06-05;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01479;2025-07-29;J45.9;Asma grave;Immunologia
+PAZ01480;2024-10-12;D66;Emofilia A;Ematologia
+PAZ01481;2026-02-16;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01482;2026-04-20;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ01483;2025-03-14;C71.9;Glioma;Oncologia
+PAZ01484;2021-04-05;K51.9;Colite ulcerosa;Immunologia
+PAZ01484;2024-02-16;E11.9;Diabete mellito di tipo 2;
+PAZ01485;18/10/2022;G43.9;Emicrania;Neurologia
+PAZ01486;2020-02-13;L40.0;Psoriasi a placche;Immunologia
+PAZ01487;2020-01-04;M06.9;Artrite reumatoide;Immunologia
+PAZ01487;2002-01-03;F32.9;Episodio depressivo;
+PAZ01488;2025-07-08;J45.9;Asma grave;Immunologia
+PAZ01489;2024-01-13;C82.9;Linfoma follicolare;Ematologia
+PAZ01490;2024-06-22;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01491;2024-12-21;D66;Emofilia A;Ematologia
+PAZ01492;2021-08-05;C43.9;Melanoma maligno;Oncologia
+PAZ01493;2025-04-01;C82.9;Linfoma follicolare;Ematologia
+PAZ01494;2021-09-04;G11.1;Atassia di Friedreich;Neurologia
+PAZ01495;2022-08-22;K51.9;Colite ulcerosa;Immunologia
+PAZ01496;2022-12-05;G43.9;Emicrania;Neurologia
+PAZ01497;2021-09-23;D47.4;Mielofibrosi;Ematologia
+PAZ01497;2022-05-31;I10;Ipertensione essenziale;
+PAZ01498;2024-03-18;G70.0;Miastenia gravis;Neurologia
+PAZ01499;2021-05-10;D66;Emofilia A;Ematologia
+PAZ01500;2022-06-20;G11.1;Atassia di Friedreich;Neurologia
+PAZ01501;2025-11-27;C61;Carcinoma della prostata;Oncologia
+PAZ01502;30/07/2025;G70.0;Miastenia gravis;Neurologia
+PAZ01503;2024-03-01;C50.9;Carcinoma della mammella;Oncologia
+PAZ01504;2023-01-16;J45.9;Asma grave;Immunologia
+PAZ01505;2022-12-03;K51.9;Colite ulcerosa;Immunologia
+PAZ01506;2022-08-23;C67.9;Carcinoma uroteliale;Oncologia
+PAZ01507;2024-11-11;G11.1;Atassia di Friedreich;Neurologia
+PAZ01508;2023-10-21;C71.9;Glioma;Oncologia
+PAZ01509;2025-01-31;C67.9;Carcinoma uroteliale;Oncologia
+PAZ01510;2021-08-13;C82.9;Linfoma follicolare;Ematologia
+PAZ01511;2024-08-13;L40.0;Psoriasi a placche;Immunologia
+PAZ01512;2021-05-28;K51.9;Colite ulcerosa;Immunologia
+PAZ01513;2024-04-03;M06.9;Artrite reumatoide;Immunologia
+PAZ01514;2024-08-08;C67.9;Carcinoma uroteliale;Oncologia
+PAZ01515;2023-08-06;G70.0;Miastenia gravis;Neurologia
+PAZ01516;2022-02-15;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ01517;2024-11-18;G43.9;Emicrania;Neurologia
+PAZ01518;2022-04-29;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ01519;2025-07-17;Q85.0;Neurofibromatosi di tipo 1;Oncologia
+PAZ01520;2023-07-22;G43.9;Emicrania;Neurologia
+PAZ01520;1998-05-10;E11.9;Diabete mellito di tipo 2;
+PAZ01521;14/04/2021;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01522;2021-08-23;C22.1;Colangiocarcinoma;Oncologia
+PAZ01523;24/04/2021;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ01524;2021-04-17;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ01525;2025-12-11;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ01526;2025-04-21;D66;Emofilia A;Ematologia
+PAZ01526;2012-04-07;I10;Ipertensione essenziale;
+PAZ01527;2023-10-19;J45.9;Asma grave;Immunologia
+PAZ01528;2021-10-02;C90.0;Mieloma multiplo;Ematologia
+PAZ01529;2022-05-11;D66;Emofilia A;Ematologia
+PAZ01530;2022-06-24;L40.0;Psoriasi a placche;Immunologia
+PAZ01531;2025-03-18;J45.9;Asma grave;Immunologia
+PAZ01532;2024-01-21;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ01533;2022-04-29;G70.0;Miastenia gravis;Neurologia
+PAZ01534;2024-04-13;C61;Carcinoma della prostata;Oncologia
+PAZ01535;2022-08-07;C90.0;Mieloma multiplo;Ematologia
+PAZ01536;2020-09-16;G70.0;Miastenia gravis;Neurologia
+PAZ01536;2009-05-09;E78.5;Iperlipidemia;
+PAZ01537;2022-10-25;C22.1;Colangiocarcinoma;Oncologia
+PAZ01538;24/06/2023;C67.9;Carcinoma uroteliale;Oncologia
+PAZ01538;2019-03-26;E11.9;Diabete mellito di tipo 2;
+PAZ01539;2021-11-08;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ01540;2022-12-26;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ01541;2023-10-17;J45.9;Asma grave;Immunologia
+PAZ01542;2023-08-04;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ01543;2019-11-12;M06.9;Artrite reumatoide;Immunologia
+PAZ01544;2023-03-24;G43.9;Emicrania;Neurologia
+PAZ01545;2020-06-16;G70.0;Miastenia gravis;Neurologia
+PAZ01545;2007-12-04;I10;Ipertensione essenziale;
+PAZ01546;2025-06-08;M06.9;Artrite reumatoide;Immunologia
+PAZ01547;2025-09-11;C34.9;Carcinoma del polmone;Oncologia
+PAZ01548;2023-09-22;M06.9;Artrite reumatoide;Immunologia
+PAZ01548;2016-01-28;E78.5;Iperlipidemia;
+PAZ01549;2020-11-09;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01550;2022-02-19;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01551;2022-02-02;G43.9;Emicrania;Neurologia
+PAZ01552;2026-04-14;C61;Carcinoma della prostata;Oncologia
+PAZ01553;2024-08-20;G70.0;Miastenia gravis;Neurologia
+PAZ01554;2024-06-05;C61;Carcinoma della prostata;Oncologia
+PAZ01555;2021-03-17;C90.0;Mieloma multiplo;Ematologia
+PAZ01556;2020-03-07;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01557;2020-02-20;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01558;11/06/2023;C56;Carcinoma dell'ovaio;Oncologia
+PAZ01559;2024-05-13;C67.9;Carcinoma uroteliale;Oncologia
+PAZ01559;1999-07-05;E78.5;Iperlipidemia;
+PAZ01560;2023-01-07;C16.9;Carcinoma gastrico;Oncologia
+PAZ01561;2024-05-01;M06.9;Artrite reumatoide;Immunologia
+PAZ01562;2021-06-17;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ01563;2024-04-19;G43.9;Emicrania;Neurologia
+PAZ01564;2020-01-28;C22.1;Colangiocarcinoma;Oncologia
+PAZ01565;2021-07-14;C34.9;Carcinoma del polmone;Oncologia
+PAZ01566;2024-02-27;C34.9;Carcinoma del polmone;Oncologia
+PAZ01567;2025-10-07;L40.0;Psoriasi a placche;Immunologia
+PAZ01568;2023-08-30;G43.9;Emicrania;Neurologia
+PAZ01569;2022-07-20;G11.1;Atassia di Friedreich;Neurologia
+PAZ01570;2021-03-03;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ01571;2026-06-23;C90.0;Mieloma multiplo;Ematologia
+PAZ01572;2023-12-23;G70.0;Miastenia gravis;Neurologia
+PAZ01573;2025-07-03;C34.9;Carcinoma del polmone;Oncologia
+PAZ01574;2025-10-08;C90.0;Mieloma multiplo;Ematologia
+PAZ01574;1969-05-19;F32.9;Episodio depressivo;
+PAZ01575;2025-02-14;G70.0;Miastenia gravis;Neurologia
+PAZ01576;2024-09-06;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ01577;2025-09-30;G70.0;Miastenia gravis;Neurologia
+PAZ01578;2024-04-13;G70.0;Miastenia gravis;Neurologia
+PAZ01578;2024-09-03;F32.9;Episodio depressivo;
+PAZ01579;2021-05-21;M06.9;Artrite reumatoide;Immunologia
+PAZ01580;2021-03-14;G43.9;Emicrania;Neurologia
+PAZ01581;2023-08-25;G43.9;Emicrania;Neurologia
+PAZ01582;27/07/2022;C34.9;Carcinoma del polmone;Oncologia
+PAZ01583;2025-05-29;J45.9;Asma grave;Immunologia
+PAZ01583;1998-08-24;E11.9;Diabete mellito di tipo 2;
+PAZ01584;2019-08-14;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01584;2022-07-24;F32.9;Episodio depressivo;
+PAZ01585;2026-02-10;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ01586;2026-05-08;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ01587;2023-03-12;D66;Emofilia A;Ematologia
+PAZ01587;2002-12-08;E11.9;Diabete mellito di tipo 2;
+PAZ01588;2024-01-05;Q85.0;Neurofibromatosi di tipo 1;Oncologia
+PAZ01589;2021-01-05;K51.9;Colite ulcerosa;Immunologia
+PAZ01590;2021-12-31;C61;Carcinoma della prostata;Oncologia
+PAZ01591;2020-03-15;C92.0;Leucemia mieloide acuta;Oncologia
+PAZ01592;2019-12-20;K51.9;Colite ulcerosa;Immunologia
+PAZ01593;2023-03-30;G43.9;Emicrania;Neurologia
+PAZ01594;2021-03-28;G70.0;Miastenia gravis;Neurologia
+PAZ01595;2023-06-04;G43.9;Emicrania;Neurologia
+PAZ01596;2021-04-28;G43.9;Emicrania;Neurologia
+PAZ01597;2024-07-13;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ01598;2021-07-10;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01599;2022-02-09;D66;Emofilia A;Ematologia
+PAZ01600;2024-05-07;C34.9;Carcinoma del polmone;Oncologia
+PAZ01601;2022-05-21;M06.9;Artrite reumatoide;Immunologia
+PAZ01602;2022-09-29;C34.9;Carcinoma del polmone;Oncologia
+PAZ01603;2020-03-02;G70.0;Miastenia gravis;Neurologia
+PAZ01604;2021-10-02;D47.4;Mielofibrosi;Ematologia
+PAZ01605;2024-01-23;G70.0;Miastenia gravis;Neurologia
+PAZ01606;2024-01-12;C73;Carcinoma della tiroide;Oncologia
+PAZ01607;2025-01-25;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ01607;02/09/2008;E11.9;Diabete mellito di tipo 2;
+PAZ01608;21/03/2024;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ01609;2023-03-25;G70.0;Miastenia gravis;Neurologia
+PAZ01610;2025-02-24;G11.1;Atassia di Friedreich;Neurologia
+PAZ01611;2020-09-18;K51.9;Colite ulcerosa;Immunologia
+PAZ01612;2021-10-27;K51.9;Colite ulcerosa;Immunologia
+PAZ01613;2021-06-21;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ01614;2025-03-26;D66;Emofilia A;Ematologia
+PAZ01615;2023-05-27;C90.0;Mieloma multiplo;Ematologia
+PAZ01616;2021-03-30;D66;Emofilia A;Ematologia
+PAZ01617;2020-07-30;M06.9;Artrite reumatoide;Immunologia
+PAZ01618;2025-08-18;G70.0;Miastenia gravis;Neurologia
+PAZ01619;2022-06-17;G43.9;Emicrania;Neurologia
+PAZ01620;2025-02-28;C90.0;Mieloma multiplo;Ematologia
+PAZ01621;2023-07-21;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ01622;2020-10-28;L40.0;Psoriasi a placche;Immunologia
+PAZ01623;2021-03-21;D66;Emofilia A;Ematologia
+PAZ01623;2016-06-05;E78.5;Iperlipidemia;
+PAZ01624;2022-01-11;C34.9;Carcinoma del polmone;Oncologia
+PAZ01625;2025-10-14;G11.1;Atassia di Friedreich;Neurologia
+PAZ01626;2024-07-22;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01627;2024-08-05;C90.0;Mieloma multiplo;Ematologia
+PAZ01628;13/06/2020;C43.9;Melanoma maligno;Oncologia
+PAZ01629;2020-12-08;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ01630;2020-12-30;D66;Emofilia A;Ematologia
+PAZ01630;1997-02-06;E11.9;Diabete mellito di tipo 2;
+PAZ01631;2021-06-01;D66;Emofilia A;Ematologia
+PAZ01632;2025-11-09;C43.9;Melanoma maligno;Oncologia
+PAZ01633;2021-04-02;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ01634;2021-07-16;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ01635;2024-04-23;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01635;2017-04-13;F32.9;Episodio depressivo;
+PAZ01636;2020-05-24;K51.9;Colite ulcerosa;Immunologia
+PAZ01637;2023-08-03;L40.0;Psoriasi a placche;Immunologia
+PAZ01638;2023-10-15;C16.9;Carcinoma gastrico;Oncologia
+PAZ01639;2024-10-24;K51.9;Colite ulcerosa;Immunologia
+PAZ01640;2025-05-06;J45.9;Asma grave;Immunologia
+PAZ01641;2021-08-14;C90.0;Mieloma multiplo;Ematologia
+PAZ01642;2025-07-08;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ01643;2020-06-12;C73;Carcinoma della tiroide;Oncologia
+PAZ01643;2004-08-27;E78.5;Iperlipidemia;
+PAZ01644;2026-04-27;D66;Emofilia A;Ematologia
+PAZ01644;2018-05-08;E78.5;Iperlipidemia;
+PAZ01645;2019-03-04;C22.0;Carcinoma epatocellulare;Oncologia
+PAZ01646;2021-09-23;C34.9;Carcinoma del polmone;Oncologia
+PAZ01647;2020-08-12;L40.0;Psoriasi a placche;Immunologia
+PAZ01648;2023-01-04;G43.9;Emicrania;Neurologia
+PAZ01649;2023-11-12;C43.9;Melanoma maligno;Oncologia
+PAZ01650;2023-07-24;K51.9;Colite ulcerosa;Immunologia
+PAZ01651;2020-06-26;C50.9;Carcinoma della mammella;Oncologia
+PAZ01651;1973-05-01;E11.9;Diabete mellito di tipo 2;
+PAZ01652;2026-04-01;K51.9;Colite ulcerosa;Immunologia
+PAZ01653;2024-05-09;D47.4;Mielofibrosi;Ematologia
+PAZ01653;2020-06-12;E11.9;Diabete mellito di tipo 2;
+PAZ01654;2024-08-16;C34.9;Carcinoma del polmone;Oncologia
+PAZ01655;2024-06-15;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01656;2021-05-12;D66;Emofilia A;Ematologia
+PAZ01657;2021-07-31;C16.9;Carcinoma gastrico;Oncologia
+PAZ01658;2022-11-22;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ01659;2024-02-20;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ01660;2024-11-19;C61;Carcinoma della prostata;Oncologia
+PAZ01661;2022-03-21;D66;Emofilia A;Ematologia
+PAZ01662;11/12/2021;C61;Carcinoma della prostata;Oncologia
+PAZ01662;04/04/1996;E11.9;Diabete mellito di tipo 2;
+PAZ01663;2023-03-19;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ01664;2024-03-30;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ01665;2022-03-16;K51.9;Colite ulcerosa;Immunologia
+PAZ01665;22/05/1977;E11.9;Diabete mellito di tipo 2;
+PAZ01666;2021-10-04;K51.9;Colite ulcerosa;Immunologia
+PAZ01667;2023-07-10;M06.9;Artrite reumatoide;Immunologia
+PAZ01667;2022-08-14;I10;Ipertensione essenziale;
+PAZ01668;2024-11-22;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ01669;2024-01-27;C50.9;Carcinoma della mammella;Oncologia
+PAZ01669;2003-09-29;E78.5;Iperlipidemia;
+PAZ01670;2023-08-17;L40.0;Psoriasi a placche;Immunologia
+PAZ01671;2023-01-29;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ01672;2024-01-02;G43.9;Emicrania;Neurologia
+PAZ01673;2021-12-01;J45.9;Asma grave;Immunologia
+PAZ01674;2023-02-25;M06.9;Artrite reumatoide;Immunologia
+PAZ01675;2021-09-22;L40.0;Psoriasi a placche;Immunologia
+PAZ01676;2023-10-11;M06.9;Artrite reumatoide;Immunologia
+PAZ01677;2021-05-29;G70.0;Miastenia gravis;Neurologia
+PAZ01678;2022-05-31;D66;Emofilia A;Ematologia
+PAZ01678;2026-09-03;E11.9;Diabete mellito di tipo 2;
+PAZ01679;09/01/2025;C82.9;Linfoma follicolare;Ematologia
+PAZ01680;2025-01-06;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ01681;2020-04-22;M06.9;Artrite reumatoide;Immunologia
+PAZ01682;23/07/2021;G43.9;Emicrania;Neurologia
+PAZ01683;11/03/2023;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01684;20/05/2024;D66;Emofilia A;Ematologia
+PAZ01684;1997-05-09;E11.9;Diabete mellito di tipo 2;
+PAZ01685;23/06/2025;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ01686;2023-05-26;G43.9;Emicrania;Neurologia
+PAZ01687;2025-12-07;D66;Emofilia A;Ematologia
+PAZ01688;2023-01-12;K51.9;Colite ulcerosa;Immunologia
+PAZ01689;2021-08-22;C34.9;Carcinoma del polmone;Oncologia
+PAZ01690;2022-01-26;K51.9;Colite ulcerosa;Immunologia
+PAZ01691;2023-11-07;K51.9;Colite ulcerosa;Immunologia
+PAZ01692;2023-11-05;J45.9;Asma grave;Immunologia
+PAZ01693;2020-06-26;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01694;26/12/2022;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ01695;2020-12-01;L40.0;Psoriasi a placche;Immunologia
+PAZ01696;03/03/2022;J45.9;Asma grave;Immunologia
+PAZ01697;2026-01-19;D66;Emofilia A;Ematologia
+PAZ01698;30/12/2023;C61;Carcinoma della prostata;Oncologia
+PAZ01699;2021-09-21;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01700;27/03/2021;K51.9;Colite ulcerosa;Immunologia
+PAZ01701;2023-11-11;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ01702;2023-07-24;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ01703;2022-05-03;C4A.9;Carcinoma a cellule di Merkel;Oncologia
+PAZ01704;2024-08-06;G43.9;Emicrania;Neurologia
+PAZ01704;1992-11-29;F32.9;Episodio depressivo;
+PAZ01705;2022-06-21;M06.9;Artrite reumatoide;Immunologia
+PAZ01706;2024-06-14;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ01707;2024-11-13;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ01708;2021-04-14;C56;Carcinoma dell'ovaio;Oncologia
+PAZ01708;1984-09-30;F32.9;Episodio depressivo;
+PAZ01709;2026-05-04;M06.9;Artrite reumatoide;Immunologia
+PAZ01710;2021-01-02;G43.9;Emicrania;Neurologia
+PAZ01711;2022-07-16;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ01712;2025-09-10;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01713;2023-09-03;G43.9;Emicrania;Neurologia
+PAZ01713;2003-12-07;E78.5;Iperlipidemia;
+PAZ01714;23/11/2020;G70.0;Miastenia gravis;Neurologia
+PAZ01715;2026-03-31;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ01716;11/05/2021;C50.9;Carcinoma della mammella;Oncologia
+PAZ01717;2020-11-02;G70.0;Miastenia gravis;Neurologia
+PAZ01718;2025-07-20;C22.0;Carcinoma epatocellulare;Oncologia
+PAZ01719;2025-12-13;C50.9;Carcinoma della mammella;Oncologia
+PAZ01720;2025-08-30;C67.9;Carcinoma uroteliale;Oncologia
+PAZ01720;1998-04-05;F32.9;Episodio depressivo;
+PAZ01721;21/02/2024;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ01722;2025-05-15;D66;Emofilia A;Ematologia
+PAZ01723;2022-03-08;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ01724;2025-11-30;C43.9;Melanoma maligno;Oncologia
+PAZ01725;2021-03-28;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ01726;2024-05-05;G11.1;Atassia di Friedreich;Neurologia
+PAZ01727;2024-09-15;L40.0;Psoriasi a placche;Immunologia
+PAZ01727;2025-10-06;I10;Ipertensione essenziale;
+PAZ01728;2022-11-17;C92.0;Leucemia mieloide acuta;Oncologia
+PAZ01729;2023-10-25;L40.0;Psoriasi a placche;Immunologia
+PAZ01730;2024-02-27;C71.9;Glioma;Oncologia
+PAZ01731;24/07/2021;K51.9;Colite ulcerosa;Immunologia
+PAZ01731;1996-04-16;F32.9;Episodio depressivo;
+PAZ01732;2022-01-19;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ01733;2024-02-27;D66;Emofilia A;Ematologia
+PAZ01734;2021-05-31;C90.0;Mieloma multiplo;Ematologia
+PAZ01735;2025-11-12;C90.0;Mieloma multiplo;Ematologia
+PAZ01736;2026-02-03;C85.9;Linfoma non Hodgkin;Oncologia
+PAZ01737;2021-10-17;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ01737;2031-05-02;E78.5;Iperlipidemia;
+PAZ01738;2020-12-18;G43.9;Emicrania;Neurologia
+PAZ01738;2025-07-30;I10;Ipertensione essenziale;
+PAZ01739;2022-08-13;C16.9;Carcinoma gastrico;Oncologia
+PAZ01740;2024-05-09;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ01741;2023-08-13;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ01742;2025-09-02;C82.9;Linfoma follicolare;Ematologia
+PAZ01743;2024-07-31;C67.9;Carcinoma uroteliale;Oncologia
+PAZ01744;2025-01-04;G43.9;Emicrania;Neurologia
+PAZ01744;2005-12-18;E78.5;Iperlipidemia;
+PAZ01745;2019-12-12;G70.0;Miastenia gravis;Neurologia
+PAZ01746;2021-06-18;C61;Carcinoma della prostata;Oncologia
+PAZ01747;2022-10-28;M06.9;Artrite reumatoide;Immunologia
+PAZ01748;2021-09-05;G43.9;Emicrania;Neurologia
+PAZ01748;2007-12-28;E78.5;Iperlipidemia;
+PAZ01749;2021-11-26;C82.9;Linfoma follicolare;Ematologia
+PAZ01750;2022-02-27;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ01751;2023-12-24;C67.9;Carcinoma uroteliale;Oncologia
+PAZ01752;2021-06-08;G43.9;Emicrania;Neurologia
+PAZ01753;2025-04-08;C34.9;Carcinoma del polmone;Oncologia
+PAZ01753;05/07/2009;E78.5;Iperlipidemia;
+PAZ01754;2022-11-12;L40.0;Psoriasi a placche;Immunologia
+PAZ01755;2025-12-11;J45.9;Asma grave;Immunologia
+PAZ01756;2022-01-04;C53.9;Carcinoma della cervice uterina;Oncologia
+PAZ01757;2021-07-19;K51.9;Colite ulcerosa;Immunologia
+PAZ01758;2022-01-29;M06.9;Artrite reumatoide;Immunologia
+PAZ01759;18/09/2023;G70.0;Miastenia gravis;Neurologia
+PAZ01760;2023-07-28;C34.9;Carcinoma del polmone;Oncologia
+PAZ01761;2020-12-28;K51.9;Colite ulcerosa;Immunologia
+PAZ01762;2024-08-21;L40.0;Psoriasi a placche;Immunologia
+PAZ01763;2023-02-25;J45.9;Asma grave;Immunologia
+PAZ01764;2023-04-20;C22.1;Colangiocarcinoma;Oncologia
+PAZ01764;2019-07-12;I10;Ipertensione essenziale;
+PAZ01765;2020-07-19;G70.0;Miastenia gravis;Neurologia
+PAZ01766;2021-06-30;G70.0;Miastenia gravis;Neurologia
+PAZ01767;2021-03-10;C54.1;Carcinoma dell'endometrio;Oncologia
+PAZ01768;2023-11-16;K51.9;Colite ulcerosa;Immunologia
+PAZ01768;2017-09-01;I10;Ipertensione essenziale;
+PAZ01769;2024-05-19;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ01770;2024-11-05;K51.9;Colite ulcerosa;Immunologia
+PAZ01771;2021-08-02;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ01771;2015-11-19;I10;Ipertensione essenziale;
+PAZ01772;2020-10-12;L40.0;Psoriasi a placche;Immunologia
+PAZ01773;21/07/2023;C90.0;Mieloma multiplo;Ematologia
+PAZ01774;2021-07-24;D66;Emofilia A;Ematologia
+PAZ01775;2022-06-16;G43.9;Emicrania;Neurologia
+PAZ01776;2023-08-15;G70.0;Miastenia gravis;Neurologia
+PAZ01777;2025-10-18;C82.9;Linfoma follicolare;Ematologia
+PAZ01778;08/01/2021;Q85.0;Neurofibromatosi di tipo 1;Oncologia
+PAZ01779;12/08/2021;K51.9;Colite ulcerosa;Immunologia
+PAZ01780;28/08/2023;G43.9;Emicrania;Neurologia
+PAZ01781;2021-08-01;C43.9;Melanoma maligno;Oncologia
+PAZ01782;2022-08-17;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01783;2022-03-28;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01784;2026-03-31;D66;Emofilia A;Ematologia
+PAZ01785;2025-11-10;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ01786;2021-05-12;C83.1;Linfoma a cellule mantellari;Ematologia
+PAZ01786;1973-08-19;E11.9;Diabete mellito di tipo 2;
+PAZ01787;2025-08-26;G43.9;Emicrania;Neurologia
+PAZ01788;2021-01-13;L40.0;Psoriasi a placche;Immunologia
+PAZ01789;2020-09-22;C50.9;Carcinoma della mammella;Oncologia
+PAZ01790;2021-07-09;C82.9;Linfoma follicolare;Ematologia
+PAZ01791;2022-05-16;L40.0;Psoriasi a placche;Immunologia
+PAZ01792;2021-10-24;D66;Emofilia A;Ematologia
+PAZ01793;12/03/2020;M06.9;Artrite reumatoide;Immunologia
+PAZ01794;2021-01-19;C22.0;Carcinoma epatocellulare;Oncologia
+PAZ01794;2006-04-27;E11.9;Diabete mellito di tipo 2;
+PAZ01795;2023-08-30;D66;Emofilia A;Ematologia
+PAZ01796;2022-06-19;J45.9;Asma grave;Immunologia
+PAZ01797;2025-08-09;C22.1;Colangiocarcinoma;Oncologia
+PAZ01798;2022-01-27;C71.9;Glioma;Oncologia
+PAZ01798;2025-03-22;I10;Ipertensione essenziale;
+PAZ01799;2023-02-01;G70.0;Miastenia gravis;Neurologia
+PAZ01800;2019-12-17;C34.9;Carcinoma del polmone;Oncologia
+PAZ01800;2024-05-01;F32.9;Episodio depressivo;
+PAZ01801;2023-07-31;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ01802;2022-08-03;K51.9;Colite ulcerosa;Immunologia
+PAZ01803;2022-11-25;C83.1;Linfoma a cellule mantellari;Ematologia
+PAZ01804;2023-02-25;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ01805;2020-12-18;L40.0;Psoriasi a placche;Immunologia
+PAZ01806;2020-02-10;K51.9;Colite ulcerosa;Immunologia
+PAZ01807;2023-10-09;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01808;2021-06-08;C22.1;Colangiocarcinoma;Oncologia
+PAZ01808;2014-06-21;E78.5;Iperlipidemia;
+PAZ01809;2020-03-02;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01810;2021-03-05;D66;Emofilia A;Ematologia
+PAZ01811;2021-12-10;K51.9;Colite ulcerosa;Immunologia
+PAZ01812;2022-09-24;K51.9;Colite ulcerosa;Immunologia
+PAZ01813;2023-02-18;D66;Emofilia A;Ematologia
+PAZ01814;2023-04-06;J45.9;Asma grave;Immunologia
+PAZ01814;2008-07-04;E78.5;Iperlipidemia;
+PAZ01815;19/03/2023;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ01815;2015-08-17;E78.5;Iperlipidemia;
+PAZ01816;2023-02-24;G43.9;Emicrania;Neurologia
+PAZ01817;2021-02-27;K51.9;Colite ulcerosa;Immunologia
+PAZ01818;2022-08-29;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01819;2022-07-31;G43.9;Emicrania;Neurologia
+PAZ01820;2025-08-06;G11.1;Atassia di Friedreich;Neurologia
+PAZ01821;2024-05-28;D66;Emofilia A;Ematologia
+PAZ01821;2011-11-13;F32.9;Episodio depressivo;
+PAZ01822;2024-09-13;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ01823;2026-04-30;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ01823;2003-01-29;E78.5;Iperlipidemia;
+PAZ01824;2025-09-20;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01825;2023-01-22;G43.9;Emicrania;Neurologia
+PAZ01826;2022-10-09;G43.9;Emicrania;Neurologia
+PAZ01827;2025-01-28;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ01828;2021-05-11;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ01829;2022-12-20;C82.9;Linfoma follicolare;Ematologia
+PAZ01829;2003-12-04;I10;Ipertensione essenziale;
+PAZ01830;2022-02-20;C43.9;Melanoma maligno;Oncologia
+PAZ01831;2024-08-17;J45.9;Asma grave;Immunologia
+PAZ01832;2024-09-17;G70.0;Miastenia gravis;Neurologia
+PAZ01833;2025-12-28;J45.9;Asma grave;Immunologia
+PAZ01834;2022-04-18;Q85.0;Neurofibromatosi di tipo 1;Oncologia
+PAZ01835;2022-12-31;L40.0;Psoriasi a placche;Immunologia
+PAZ01836;2024-07-24;C43.9;Melanoma maligno;Oncologia
+PAZ01837;2026-04-21;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ01838;2021-05-07;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ01839;2025-04-12;G11.1;Atassia di Friedreich;Neurologia
+PAZ01840;2023-03-04;D66;Emofilia A;Ematologia
+PAZ01841;2024-01-09;L40.0;Psoriasi a placche;Immunologia
+PAZ01842;2020-10-07;K51.9;Colite ulcerosa;Immunologia
+PAZ01842;2001-04-05;E11.9;Diabete mellito di tipo 2;
+PAZ01843;2021-11-14;C34.9;Carcinoma del polmone;Oncologia
+PAZ01843;1993-05-31;F32.9;Episodio depressivo;
+PAZ01844;2022-03-26;C67.9;Carcinoma uroteliale;Oncologia
+PAZ01845;2021-10-11;D66;Emofilia A;Ematologia
+PAZ01846;2022-04-08;K51.9;Colite ulcerosa;Immunologia
+PAZ01847;2023-08-07;D66;Emofilia A;Ematologia
+PAZ01848;2023-01-22;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ01849;2023-10-13;C71.9;Glioma;Oncologia
+PAZ01850;2021-11-10;J45.9;Asma grave;Immunologia
+PAZ01850;2002-02-03;E11.9;Diabete mellito di tipo 2;
+PAZ01851;05/12/2021;D66;Emofilia A;Ematologia
+PAZ01852;2023-01-01;C56;Carcinoma dell'ovaio;Oncologia
+PAZ01853;2023-06-13;C67.9;Carcinoma uroteliale;Oncologia
+PAZ01854;2024-08-25;G70.0;Miastenia gravis;Neurologia
+PAZ01855;2022-12-03;L40.0;Psoriasi a placche;Immunologia
+PAZ01856;2021-04-13;G70.0;Miastenia gravis;Neurologia
+PAZ01856;2025-12-28;F32.9;Episodio depressivo;
+PAZ01857;2021-07-03;K51.9;Colite ulcerosa;Immunologia
+PAZ01858;2025-11-18;C50.9;Carcinoma della mammella;Oncologia
+PAZ01859;2023-05-24;L40.0;Psoriasi a placche;Immunologia
+PAZ01860;2023-01-21;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ01861;2022-01-16;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01862;2023-01-28;G11.1;Atassia di Friedreich;Neurologia
+PAZ01863;2023-05-25;G43.9;Emicrania;Neurologia
+PAZ01863;2025-09-28;E78.5;Iperlipidemia;
+PAZ01864;2024-03-01;C43.9;Melanoma maligno;Oncologia
+PAZ01865;15/03/2021;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01865;2016-03-21;I10;Ipertensione essenziale;
+PAZ01866;2021-06-17;C83.1;Linfoma a cellule mantellari;Ematologia
+PAZ01867;2023-05-26;D66;Emofilia A;Ematologia
+PAZ01867;2010-06-20;I10;Ipertensione essenziale;
+PAZ01868;2024-10-21;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ01869;2024-09-01;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ01870;2021-03-05;C61;Carcinoma della prostata;Oncologia
+PAZ01871;2024-01-10;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ01872;2020-07-14;G43.9;Emicrania;Neurologia
+PAZ01873;2024-04-15;K51.9;Colite ulcerosa;Immunologia
+PAZ01874;2021-06-04;C43.9;Melanoma maligno;Oncologia
+PAZ01875;06/07/2022;D66;Emofilia A;Ematologia
+PAZ01876;2024-10-29;G70.0;Miastenia gravis;Neurologia
+PAZ01877;2021-09-18;L40.0;Psoriasi a placche;Immunologia
+PAZ01877;2018-09-20;F32.9;Episodio depressivo;
+PAZ01878;2024-07-18;C43.9;Melanoma maligno;Oncologia
+PAZ01879;2020-04-29;C34.9;Carcinoma del polmone;Oncologia
+PAZ01880;2024-02-03;C82.9;Linfoma follicolare;Ematologia
+PAZ01881;28/11/2020;C92.0;Leucemia mieloide acuta;Oncologia
+PAZ01882;2021-05-30;C83.1;Linfoma a cellule mantellari;Ematologia
+PAZ01883;2023-02-06;G43.9;Emicrania;Neurologia
+PAZ01884;2022-01-03;C61;Carcinoma della prostata;Oncologia
+PAZ01884;22/01/1999;I10;Ipertensione essenziale;
+PAZ01885;2024-10-17;D66;Emofilia A;Ematologia
+PAZ01886;2020-07-12;G70.0;Miastenia gravis;Neurologia
+PAZ01887;2022-10-13;G11.1;Atassia di Friedreich;Neurologia
+PAZ01888;2021-11-27;C82.9;Linfoma follicolare;Ematologia
+PAZ01889;2025-07-10;D66;Emofilia A;Ematologia
+PAZ01890;2024-03-04;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01891;2021-08-26;Q85.0;Neurofibromatosi di tipo 1;Oncologia
+PAZ01891;2012-03-09;I10;Ipertensione essenziale;
+PAZ01892;2021-08-05;D66;Emofilia A;Ematologia
+PAZ01892;2012-04-30;E11.9;Diabete mellito di tipo 2;
+PAZ01893;2021-01-13;K51.9;Colite ulcerosa;Immunologia
+PAZ01894;2023-04-27;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ01894;24/05/2004;F32.9;Episodio depressivo;
+PAZ01895;2022-08-06;C90.0;Mieloma multiplo;Ematologia
+PAZ01896;2024-07-29;C34.9;Carcinoma del polmone;Oncologia
+PAZ01897;2023-06-27;D66;Emofilia A;Ematologia
+PAZ01898;2023-11-29;D66;Emofilia A;Ematologia
+PAZ01899;04/11/2024;G11.1;Atassia di Friedreich;Neurologia
+PAZ01900;2022-12-15;D66;Emofilia A;Ematologia
+PAZ01901;2022-08-16;C43.9;Melanoma maligno;Oncologia
+PAZ01902;2024-02-04;C82.9;Linfoma follicolare;Ematologia
+PAZ01903;2024-11-02;C85.9;Linfoma non Hodgkin;Oncologia
+PAZ01904;2024-02-16;G43.9;Emicrania;Neurologia
+PAZ01904;2021-12-07;I10;Ipertensione essenziale;
+PAZ01905;2024-05-18;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ01906;2024-07-24;C90.0;Mieloma multiplo;Ematologia
+PAZ01907;2025-02-11;J45.9;Asma grave;Immunologia
+PAZ01908;2023-07-05;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ01909;2024-03-10;D66;Emofilia A;Ematologia
+PAZ01910;2022-05-22;J45.9;Asma grave;Immunologia
+PAZ01911;2024-02-09;C50.9;Carcinoma della mammella;Oncologia
+PAZ01912;2023-08-26;D66;Emofilia A;Ematologia
+PAZ01913;2021-07-21;C56;Carcinoma dell'ovaio;Oncologia
+PAZ01913;2015-12-13;E78.5;Iperlipidemia;
+PAZ01914;2020-05-04;C34.9;Carcinoma del polmone;Oncologia
+PAZ01915;15/09/2024;G43.9;Emicrania;Neurologia
+PAZ01916;2023-04-29;G70.0;Miastenia gravis;Neurologia
+PAZ01917;2025-11-27;C82.9;Linfoma follicolare;Ematologia
+PAZ01918;2025-11-14;G43.9;Emicrania;Neurologia
+PAZ01918;2021-01-11;E78.5;Iperlipidemia;
+PAZ01919;2020-01-02;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01920;2023-12-08;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01921;2024-09-30;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ01921;1997-09-13;E11.9;Diabete mellito di tipo 2;
+PAZ01922;2024-11-03;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ01923;2026-05-06;G70.0;Miastenia gravis;Neurologia
+PAZ01924;2026-01-26;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ01925;2022-06-04;G43.9;Emicrania;Neurologia
+PAZ01926;2024-09-13;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ01927;2021-04-18;C67.9;Carcinoma uroteliale;Oncologia
+PAZ01928;28/01/2023;C61;Carcinoma della prostata;Oncologia
+PAZ01929;2025-07-03;D47.4;Mielofibrosi;Ematologia
+PAZ01930;2021-02-19;C92.0;Leucemia mieloide acuta;Oncologia
+PAZ01931;2025-10-05;K51.9;Colite ulcerosa;Immunologia
+PAZ01932;2024-11-23;L40.0;Psoriasi a placche;Immunologia
+PAZ01933;2020-10-06;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01934;2024-02-10;K51.9;Colite ulcerosa;Immunologia
+PAZ01934;2025-09-09;E11.9;Diabete mellito di tipo 2;
+PAZ01935;2021-08-20;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ01936;2022-03-12;L40.0;Psoriasi a placche;Immunologia
+PAZ01937;2021-10-04;Q85.0;Neurofibromatosi di tipo 1;Oncologia
+PAZ01938;2022-02-16;C73;Carcinoma della tiroide;Oncologia
+PAZ01939;2024-01-05;C50.9;Carcinoma della mammella;Oncologia
+PAZ01940;2022-12-14;K51.9;Colite ulcerosa;Immunologia
+PAZ01941;2025-02-11;G43.9;Emicrania;Neurologia
+PAZ01942;2023-06-26;C34.9;Carcinoma del polmone;Oncologia
+PAZ01943;2021-12-22;G70.0;Miastenia gravis;Neurologia
+PAZ01944;2021-07-27;C43.9;Melanoma maligno;Oncologia
+PAZ01945;2024-09-18;C43.9;Melanoma maligno;Oncologia
+PAZ01945;1999-07-15;E11.9;Diabete mellito di tipo 2;
+PAZ01946;2024-08-06;D66;Emofilia A;Ematologia
+PAZ01947;2024-05-25;G70.0;Miastenia gravis;Neurologia
+PAZ01947;1998-08-18;F32.9;Episodio depressivo;
+PAZ01948;2023-03-27;C34.9;Carcinoma del polmone;Oncologia
+PAZ01949;2024-11-18;J45.9;Asma grave;Immunologia
+PAZ01950;2021-02-01;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ01951;2022-03-04;C34.9;Carcinoma del polmone;Oncologia
+PAZ01952;2022-09-03;L40.0;Psoriasi a placche;Immunologia
+PAZ01953;2019-11-07;C92.0;Leucemia mieloide acuta;Oncologia
+PAZ01954;2022-11-27;C22.1;Colangiocarcinoma;Oncologia
+PAZ01955;2023-03-07;J45.9;Asma grave;Immunologia
+PAZ01956;2021-11-08;D66;Emofilia A;Ematologia
+PAZ01957;2026-03-24;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ01958;2026-04-30;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ01959;24/12/2025;D66;Emofilia A;Ematologia
+PAZ01960;2024-08-26;C50.9;Carcinoma della mammella;Oncologia
+PAZ01961;2022-03-28;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01961;2022-05-27;E78.5;Iperlipidemia;
+PAZ01962;2021-12-15;C34.9;Carcinoma del polmone;Oncologia
+PAZ01963;2022-08-28;C83.1;Linfoma a cellule mantellari;Ematologia
+PAZ01964;2023-10-10;M06.9;Artrite reumatoide;Immunologia
+PAZ01965;2022-08-12;G43.9;Emicrania;Neurologia
+PAZ01966;2020-03-30;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ01967;2022-02-15;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ01968;2019-06-12;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01969;2025-04-07;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01970;2023-10-04;C34.9;Carcinoma del polmone;Oncologia
+PAZ01971;11/09/2023;G43.9;Emicrania;Neurologia
+PAZ01972;2021-04-28;L40.0;Psoriasi a placche;Immunologia
+PAZ01973;2022-11-12;G11.1;Atassia di Friedreich;Neurologia
+PAZ01974;2023-01-30;G70.0;Miastenia gravis;Neurologia
+PAZ01975;08/09/2020;C50.9;Carcinoma della mammella;Oncologia
+PAZ01976;2022-02-11;Q85.0;Neurofibromatosi di tipo 1;Oncologia
+PAZ01977;2025-03-19;J45.9;Asma grave;Immunologia
+PAZ01978;2022-12-03;J45.9;Asma grave;Immunologia
+PAZ01979;2023-09-04;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01979;1992-05-02;I10;Ipertensione essenziale;
+PAZ01980;2024-06-13;N05.9;Glomerulopatia da C3;Ematologia
+PAZ01981;2021-04-11;C53.9;Carcinoma della cervice uterina;Oncologia
+PAZ01982;2021-03-07;L40.0;Psoriasi a placche;Immunologia
+PAZ01983;2021-03-15;G70.0;Miastenia gravis;Neurologia
+PAZ01984;2024-02-07;L40.0;Psoriasi a placche;Immunologia
+PAZ01984;2001-12-28;E78.5;Iperlipidemia;
+PAZ01985;2024-04-30;D66;Emofilia A;Ematologia
+PAZ01986;2021-10-07;D47.4;Mielofibrosi;Ematologia
+PAZ01987;2023-02-12;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ01988;2025-08-24;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ01989;2020-11-07;C54.1;Carcinoma dell'endometrio;Oncologia
+PAZ01990;2026-02-03;J45.9;Asma grave;Immunologia
+PAZ01990;1975-12-24;I10;Ipertensione essenziale;
+PAZ01991;2024-07-30;C50.9;Carcinoma della mammella;Oncologia
+PAZ01992;2026-02-06;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ01993;30/06/2023;C61;Carcinoma della prostata;Oncologia
+PAZ01994;2025-12-21;C61;Carcinoma della prostata;Oncologia
+PAZ01995;2025-10-14;C22.0;Carcinoma epatocellulare;Oncologia
+PAZ01996;2022-12-04;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ01997;2024-03-23;M06.9;Artrite reumatoide;Immunologia
+PAZ01998;2025-05-14;G70.0;Miastenia gravis;Neurologia
+PAZ01999;2023-04-23;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02000;2024-05-28;C90.0;Mieloma multiplo;Ematologia
+PAZ02001;2023-11-27;G43.9;Emicrania;Neurologia
+PAZ02002;2023-05-21;D66;Emofilia A;Ematologia
+PAZ02003;2023-12-23;C73;Carcinoma della tiroide;Oncologia
+PAZ02004;2023-04-20;C82.9;Linfoma follicolare;Ematologia
+PAZ02005;2022-09-02;C67.9;Carcinoma uroteliale;Oncologia
+PAZ02006;2023-08-09;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02007;2020-01-15;C73;Carcinoma della tiroide;Oncologia
+PAZ02008;2020-11-15;C34.9;Carcinoma del polmone;Oncologia
+PAZ02009;2025-06-10;G70.0;Miastenia gravis;Neurologia
+PAZ02010;2022-02-05;J45.9;Asma grave;Immunologia
+PAZ02011;2025-08-22;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ02012;2021-12-07;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ02013;2022-01-07;D47.4;Mielofibrosi;Ematologia
+PAZ02014;2022-08-23;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ02015;2022-04-29;M06.9;Artrite reumatoide;Immunologia
+PAZ02016;2022-11-19;G43.9;Emicrania;Neurologia
+PAZ02017;03/06/2021;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02018;2025-02-17;K51.9;Colite ulcerosa;Immunologia
+PAZ02019;2022-04-23;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ02020;2024-04-19;C34.9;Carcinoma del polmone;Oncologia
+PAZ02021;2022-01-15;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ02022;2021-09-24;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02023;2021-07-27;L40.0;Psoriasi a placche;Immunologia
+PAZ02024;2022-02-03;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ02025;2021-09-23;C34.9;Carcinoma del polmone;Oncologia
+PAZ02026;2025-09-02;C16.9;Carcinoma gastrico;Oncologia
+PAZ02026;2004-10-28;E78.5;Iperlipidemia;
+PAZ02027;2021-11-17;C50.9;Carcinoma della mammella;Oncologia
+PAZ02028;2024-02-27;C67.9;Carcinoma uroteliale;Oncologia
+PAZ02029;2024-12-17;G70.0;Miastenia gravis;Neurologia
+PAZ02030;2022-04-02;C43.9;Melanoma maligno;Oncologia
+PAZ02031;2024-02-07;D66;Emofilia A;Ematologia
+PAZ02032;2022-09-01;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ02033;2025-06-21;D66;Emofilia A;Ematologia
+PAZ02034;2024-09-18;D66;Emofilia A;Ematologia
+PAZ02034;28/11/2017;I10;Ipertensione essenziale;
+PAZ02035;2024-05-19;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ02036;2022-07-29;C73;Carcinoma della tiroide;Oncologia
+PAZ02037;2020-12-25;G43.9;Emicrania;Neurologia
+PAZ02038;2021-05-10;G70.0;Miastenia gravis;Neurologia
+PAZ02039;2021-11-19;L40.0;Psoriasi a placche;Immunologia
+PAZ02040;2022-08-11;C82.9;Linfoma follicolare;Ematologia
+PAZ02041;2023-08-19;G11.1;Atassia di Friedreich;Neurologia
+PAZ02041;19/11/2008;F32.9;Episodio depressivo;
+PAZ02042;2025-05-02;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ02043;2023-04-06;G43.9;Emicrania;Neurologia
+PAZ02044;2025-11-03;K51.9;Colite ulcerosa;Immunologia
+PAZ02045;09/02/2021;C82.9;Linfoma follicolare;Ematologia
+PAZ02046;2022-02-06;C50.9;Carcinoma della mammella;Oncologia
+PAZ02047;2023-09-30;L40.0;Psoriasi a placche;Immunologia
+PAZ02048;2022-04-09;C56;Carcinoma dell'ovaio;Oncologia
+PAZ02049;2022-01-10;L40.0;Psoriasi a placche;Immunologia
+PAZ02050;10/12/2021;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ02051;2024-01-09;J45.9;Asma grave;Immunologia
+PAZ02052;2024-02-13;D66;Emofilia A;Ematologia
+PAZ02053;2022-05-02;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02054;2020-12-22;G43.9;Emicrania;Neurologia
+PAZ02055;2022-02-07;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ02056;2022-12-12;G11.1;Atassia di Friedreich;Neurologia
+PAZ02056;1994-04-03;E78.5;Iperlipidemia;
+PAZ02057;2025-12-09;D47.4;Mielofibrosi;Ematologia
+PAZ02058;2020-08-08;D47.4;Mielofibrosi;Ematologia
+PAZ02059;2023-09-04;D66;Emofilia A;Ematologia
+PAZ02060;01/11/2019;L40.0;Psoriasi a placche;Immunologia
+PAZ02061;23/10/2025;J45.9;Asma grave;Immunologia
+PAZ02062;2023-12-26;J45.9;Asma grave;Immunologia
+PAZ02063;08/12/2020;G11.1;Atassia di Friedreich;Neurologia
+PAZ02064;2020-10-27;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ02065;2025-08-25;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ02066;2022-07-09;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ02066;1964-05-17;I10;Ipertensione essenziale;
+PAZ02067;2022-10-19;C50.9;Carcinoma della mammella;Oncologia
+PAZ02068;2024-05-31;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ02069;2022-12-12;G43.9;Emicrania;Neurologia
+PAZ02069;2013-10-04;E78.5;Iperlipidemia;
+PAZ02070;2025-08-28;D66;Emofilia A;Ematologia
+PAZ02070;08/08/2022;F32.9;Episodio depressivo;
+PAZ02071;2025-05-09;C82.9;Linfoma follicolare;Ematologia
+PAZ02072;29/07/2021;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02072;2032-06-13;F32.9;Episodio depressivo;
+PAZ02073;17/03/2026;C56;Carcinoma dell'ovaio;Oncologia
+PAZ02073;1963-12-30;E78.5;Iperlipidemia;
+PAZ02074;2026-02-19;G11.1;Atassia di Friedreich;Neurologia
+PAZ02075;2020-06-15;G70.0;Miastenia gravis;Neurologia
+PAZ02075;2016-05-14;F32.9;Episodio depressivo;
+PAZ02076;2024-07-29;D66;Emofilia A;Ematologia
+PAZ02077;2025-08-22;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ02078;2025-04-24;G43.9;Emicrania;Neurologia
+PAZ02079;10/11/2024;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ02080;2021-05-31;C50.9;Carcinoma della mammella;Oncologia
+PAZ02080;1996-03-27;F32.9;Episodio depressivo;
+PAZ02081;2025-01-17;C90.0;Mieloma multiplo;Ematologia
+PAZ02082;2021-01-12;L40.0;Psoriasi a placche;Immunologia
+PAZ02083;2022-06-23;K51.9;Colite ulcerosa;Immunologia
+PAZ02084;2025-07-10;C67.9;Carcinoma uroteliale;Oncologia
+PAZ02085;2022-09-19;K51.9;Colite ulcerosa;Immunologia
+PAZ02086;2024-09-12;C82.9;Linfoma follicolare;Ematologia
+PAZ02087;2025-06-11;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ02088;2023-11-17;C67.9;Carcinoma uroteliale;Oncologia
+PAZ02089;2022-05-10;C34.9;Carcinoma del polmone;Oncologia
+PAZ02090;2022-01-01;C16.9;Carcinoma gastrico;Oncologia
+PAZ02091;2021-01-18;M06.9;Artrite reumatoide;Immunologia
+PAZ02092;2022-10-03;D66;Emofilia A;Ematologia
+PAZ02093;01/12/2022;C34.9;Carcinoma del polmone;Oncologia
+PAZ02094;2024-03-08;M06.9;Artrite reumatoide;Immunologia
+PAZ02095;2025-11-22;C43.9;Melanoma maligno;Oncologia
+PAZ02096;2022-02-12;C85.9;Linfoma non Hodgkin;Oncologia
+PAZ02097;24/11/2025;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ02098;2022-11-23;C73;Carcinoma della tiroide;Oncologia
+PAZ02099;2025-06-26;J45.9;Asma grave;Immunologia
+PAZ02100;2025-06-19;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ02101;2019-11-14;G70.0;Miastenia gravis;Neurologia
+PAZ02102;2022-04-21;J45.9;Asma grave;Immunologia
+PAZ02103;16/01/2023;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ02104;2025-02-25;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ02105;2024-10-15;G70.0;Miastenia gravis;Neurologia
+PAZ02106;2025-05-15;K51.9;Colite ulcerosa;Immunologia
+PAZ02107;2022-10-13;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02107;2037-10-28;E11.9;Diabete mellito di tipo 2;
+PAZ02108;2020-03-10;C73;Carcinoma della tiroide;Oncologia
+PAZ02109;2026-01-23;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02110;18/04/2023;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ02111;2021-08-15;D66;Emofilia A;Ematologia
+PAZ02112;2025-07-14;C50.9;Carcinoma della mammella;Oncologia
+PAZ02113;2021-02-04;G70.0;Miastenia gravis;Neurologia
+PAZ02114;2025-04-18;D47.4;Mielofibrosi;Ematologia
+PAZ02114;2008-03-12;F32.9;Episodio depressivo;
+PAZ02115;2024-04-26;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ02116;2023-07-13;C61;Carcinoma della prostata;Oncologia
+PAZ02117;2025-12-14;C56;Carcinoma dell'ovaio;Oncologia
+PAZ02118;2024-10-21;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02119;2022-07-09;K51.9;Colite ulcerosa;Immunologia
+PAZ02119;2007-08-17;E78.5;Iperlipidemia;
+PAZ02120;2024-10-19;L40.0;Psoriasi a placche;Immunologia
+PAZ02121;2023-11-20;C34.9;Carcinoma del polmone;Oncologia
+PAZ02122;2024-05-27;G70.0;Miastenia gravis;Neurologia
+PAZ02123;2021-11-12;C43.9;Melanoma maligno;Oncologia
+PAZ02123;1982-09-30;E11.9;Diabete mellito di tipo 2;
+PAZ02124;28/07/2024;K51.9;Colite ulcerosa;Immunologia
+PAZ02125;2022-05-16;L40.0;Psoriasi a placche;Immunologia
+PAZ02126;2026-03-15;C90.0;Mieloma multiplo;Ematologia
+PAZ02127;13/08/2022;C83.1;Linfoma a cellule mantellari;Ematologia
+PAZ02128;2024-05-19;C82.9;Linfoma follicolare;Ematologia
+PAZ02129;2024-05-15;G11.1;Atassia di Friedreich;Neurologia
+PAZ02130;2025-02-24;L40.0;Psoriasi a placche;Immunologia
+PAZ02131;08/12/2022;C34.9;Carcinoma del polmone;Oncologia
+PAZ02131;2011-12-31;E78.5;Iperlipidemia;
+PAZ02132;2025-01-16;D66;Emofilia A;Ematologia
+PAZ02133;2026-05-14;G43.9;Emicrania;Neurologia
+PAZ02134;2021-03-21;C90.0;Mieloma multiplo;Ematologia
+PAZ02135;2025-03-30;L40.0;Psoriasi a placche;Immunologia
+PAZ02136;2023-08-18;M06.9;Artrite reumatoide;Immunologia
+PAZ02137;2025-08-15;L40.0;Psoriasi a placche;Immunologia
+PAZ02138;2025-07-25;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ02139;2022-06-21;G70.0;Miastenia gravis;Neurologia
+PAZ02139;2017-06-07;I10;Ipertensione essenziale;
+PAZ02140;2022-01-12;J45.9;Asma grave;Immunologia
+PAZ02141;2025-08-09;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ02141;2038-12-27;E78.5;Iperlipidemia;
+PAZ02142;2024-07-18;C71.9;Glioma;Oncologia
+PAZ02143;2021-07-01;G43.9;Emicrania;Neurologia
+PAZ02144;2025-05-23;C73;Carcinoma della tiroide;Oncologia
+PAZ02145;2021-05-19;D66;Emofilia A;Ematologia
+PAZ02146;2021-12-20;C61;Carcinoma della prostata;Oncologia
+PAZ02147;2022-05-16;D66;Emofilia A;Ematologia
+PAZ02148;2024-03-18;C16.9;Carcinoma gastrico;Oncologia
+PAZ02149;2024-08-17;G70.0;Miastenia gravis;Neurologia
+PAZ02150;2023-03-04;G11.1;Atassia di Friedreich;Neurologia
+PAZ02151;2024-10-11;G70.0;Miastenia gravis;Neurologia
+PAZ02151;2017-04-25;E11.9;Diabete mellito di tipo 2;
+PAZ02152;2023-07-09;C34.9;Carcinoma del polmone;Oncologia
+PAZ02153;2025-08-30;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ02154;2025-03-13;G70.0;Miastenia gravis;Neurologia
+PAZ02155;2024-01-14;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02156;2026-07-04;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02157;2022-05-16;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ02157;1999-02-11;F32.9;Episodio depressivo;
+PAZ02158;2022-07-09;D66;Emofilia A;Ematologia
+PAZ02159;2025-02-13;L40.0;Psoriasi a placche;Immunologia
+PAZ02160;2021-04-15;G43.9;Emicrania;Neurologia
+PAZ02161;2021-07-11;G43.9;Emicrania;Neurologia
+PAZ02162;2026-02-04;D66;Emofilia A;Ematologia
+PAZ02163;2022-03-03;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02164;2024-06-07;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ02164;2022-07-27;E78.5;Iperlipidemia;
+PAZ02165;25/09/2025;G70.0;Miastenia gravis;Neurologia
+PAZ02166;2021-08-10;M06.9;Artrite reumatoide;Immunologia
+PAZ02166;07/06/2013;I10;Ipertensione essenziale;
+PAZ02167;2024-06-23;C61;Carcinoma della prostata;Oncologia
+PAZ02168;2026-04-30;C67.9;Carcinoma uroteliale;Oncologia
+PAZ02169;2023-05-12;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02170;2022-04-06;C56;Carcinoma dell'ovaio;Oncologia
+PAZ02171;2023-09-14;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ02172;2026-06-03;C56;Carcinoma dell'ovaio;Oncologia
+PAZ02173;2021-02-09;C82.9;Linfoma follicolare;Ematologia
+PAZ02173;2004-05-03;E78.5;Iperlipidemia;
+PAZ02174;2023-02-20;D66;Emofilia A;Ematologia
+PAZ02174;2021-01-22;E11.9;Diabete mellito di tipo 2;
+PAZ02175;06/10/2023;J45.9;Asma grave;Immunologia
+PAZ02176;2021-05-01;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ02177;2021-08-14;K51.9;Colite ulcerosa;Immunologia
+PAZ02178;2022-02-07;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02179;17/02/2020;M06.9;Artrite reumatoide;Immunologia
+PAZ02180;2020-06-08;G70.0;Miastenia gravis;Neurologia
+PAZ02181;2022-03-13;L40.0;Psoriasi a placche;Immunologia
+PAZ02182;2021-01-16;D47.4;Mielofibrosi;Ematologia
+PAZ02183;2024-08-31;C16.9;Carcinoma gastrico;Oncologia
+PAZ02184;2022-12-15;C61;Carcinoma della prostata;Oncologia
+PAZ02185;2024-12-12;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02186;2022-05-17;K51.9;Colite ulcerosa;Immunologia
+PAZ02187;2024-10-29;L40.0;Psoriasi a placche;Immunologia
+PAZ02188;2022-08-14;G70.0;Miastenia gravis;Neurologia
+PAZ02189;2020-05-22;G70.0;Miastenia gravis;Neurologia
+PAZ02190;2021-10-07;C34.9;Carcinoma del polmone;Oncologia
+PAZ02191;2022-04-17;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ02192;2022-08-15;C43.9;Melanoma maligno;Oncologia
+PAZ02193;2021-01-17;C43.9;Melanoma maligno;Oncologia
+PAZ02194;2023-11-21;M06.9;Artrite reumatoide;Immunologia
+PAZ02195;2021-07-24;J45.9;Asma grave;Immunologia
+PAZ02196;2023-07-18;C22.0;Carcinoma epatocellulare;Oncologia
+PAZ02197;2022-05-18;G43.9;Emicrania;Neurologia
+PAZ02198;2023-06-21;G70.0;Miastenia gravis;Neurologia
+PAZ02199;2024-05-24;C34.9;Carcinoma del polmone;Oncologia
+PAZ02200;2022-07-06;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ02201;2024-11-09;J45.9;Asma grave;Immunologia
+PAZ02202;2021-12-23;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ02203;2024-01-07;C61;Carcinoma della prostata;Oncologia
+PAZ02204;2024-05-21;G43.9;Emicrania;Neurologia
+PAZ02205;2021-07-13;G70.0;Miastenia gravis;Neurologia
+PAZ02206;2024-06-08;J45.9;Asma grave;Immunologia
+PAZ02207;2026-02-15;C54.1;Carcinoma dell'endometrio;Oncologia
+PAZ02208;2022-08-25;J45.9;Asma grave;Immunologia
+PAZ02209;2022-07-30;G43.9;Emicrania;Neurologia
+PAZ02209;22/11/2004;E11.9;Diabete mellito di tipo 2;
+PAZ02210;2022-06-26;C90.0;Mieloma multiplo;Ematologia
+PAZ02211;2023-06-19;C82.9;Linfoma follicolare;Ematologia
+PAZ02211;2007-01-06;E78.5;Iperlipidemia;
+PAZ02212;2023-12-28;D47.4;Mielofibrosi;Ematologia
+PAZ02213;2022-10-17;K51.9;Colite ulcerosa;Immunologia
+PAZ02214;2025-02-12;D66;Emofilia A;Ematologia
+PAZ02215;2022-06-28;G70.0;Miastenia gravis;Neurologia
+PAZ02216;2022-08-21;C43.9;Melanoma maligno;Oncologia
+PAZ02217;2021-11-11;C61;Carcinoma della prostata;Oncologia
+PAZ02218;2025-02-07;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02219;2025-01-12;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ02220;2022-11-14;G11.1;Atassia di Friedreich;Neurologia
+PAZ02221;2023-04-11;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ02222;2024-05-22;G70.0;Miastenia gravis;Neurologia
+PAZ02223;2023-10-17;M06.9;Artrite reumatoide;Immunologia
+PAZ02224;2021-02-05;J45.9;Asma grave;Immunologia
+PAZ02225;2023-03-05;C90.0;Mieloma multiplo;Ematologia
+PAZ02226;2025-12-18;D66;Emofilia A;Ematologia
+PAZ02227;2024-06-03;K51.9;Colite ulcerosa;Immunologia
+PAZ02228;2024-04-28;D47.4;Mielofibrosi;Ematologia
+PAZ02228;2006-10-28;E78.5;Iperlipidemia;
+PAZ02229;2024-02-29;C34.9;Carcinoma del polmone;Oncologia
+PAZ02230;2025-01-09;C90.0;Mieloma multiplo;Ematologia
+PAZ02230;1999-04-22;E78.5;Iperlipidemia;
+PAZ02231;2024-11-01;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ02232;2022-09-18;L40.0;Psoriasi a placche;Immunologia
+PAZ02233;2022-02-06;M06.9;Artrite reumatoide;Immunologia
+PAZ02234;2022-10-15;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ02235;2024-02-21;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02235;2030-10-11;I10;Ipertensione essenziale;
+PAZ02236;2023-01-20;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ02237;2022-11-09;C56;Carcinoma dell'ovaio;Oncologia
+PAZ02238;2022-04-18;C61;Carcinoma della prostata;Oncologia
+PAZ02239;2022-05-16;C61;Carcinoma della prostata;Oncologia
+PAZ02240;2022-08-07;L40.0;Psoriasi a placche;Immunologia
+PAZ02241;2023-12-19;G43.9;Emicrania;Neurologia
+PAZ02242;2021-04-04;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ02243;2025-11-27;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ02244;2026-04-30;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ02245;2025-02-23;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02246;2024-03-28;C82.9;Linfoma follicolare;Ematologia
+PAZ02247;2025-10-26;L40.0;Psoriasi a placche;Immunologia
+PAZ02248;2026-02-26;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ02249;2020-12-13;C92.0;Leucemia mieloide acuta;Oncologia
+PAZ02250;2022-06-05;C22.1;Colangiocarcinoma;Oncologia
+PAZ02251;2025-06-01;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ02252;2021-06-25;C71.9;Glioma;Oncologia
+PAZ02253;2022-10-25;D66;Emofilia A;Ematologia
+PAZ02254;2024-09-12;J45.9;Asma grave;Immunologia
+PAZ02255;2020-07-27;C22.1;Colangiocarcinoma;Oncologia
+PAZ02255;1996-04-02;E78.5;Iperlipidemia;
+PAZ02256;2022-04-18;J45.9;Asma grave;Immunologia
+PAZ02257;2021-07-16;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ02258;2023-01-30;D66;Emofilia A;Ematologia
+PAZ02259;2021-03-10;C43.9;Melanoma maligno;Oncologia
+PAZ02260;2023-12-24;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ02261;2024-03-12;L40.0;Psoriasi a placche;Immunologia
+PAZ02262;2022-10-06;C61;Carcinoma della prostata;Oncologia
+PAZ02263;2022-07-08;C43.9;Melanoma maligno;Oncologia
+PAZ02263;1999-01-25;E11.9;Diabete mellito di tipo 2;
+PAZ02264;2024-10-01;C34.9;Carcinoma del polmone;Oncologia
+PAZ02265;2021-09-14;J45.9;Asma grave;Immunologia
+PAZ02266;31/10/2024;C34.9;Carcinoma del polmone;Oncologia
+PAZ02267;2023-09-05;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ02268;2021-09-09;C50.9;Carcinoma della mammella;Oncologia
+PAZ02269;2021-06-10;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ02270;2023-03-12;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ02271;2025-06-14;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ02272;2021-08-20;C61;Carcinoma della prostata;Oncologia
+PAZ02273;2022-10-10;M06.9;Artrite reumatoide;Immunologia
+PAZ02273;2013-10-29;I10;Ipertensione essenziale;
+PAZ02274;2022-09-07;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ02275;2023-12-17;J45.9;Asma grave;Immunologia
+PAZ02276;2022-02-02;G11.1;Atassia di Friedreich;Neurologia
+PAZ02277;16/12/2023;J45.9;Asma grave;Immunologia
+PAZ02278;17/12/2024;D66;Emofilia A;Ematologia
+PAZ02278;1999-05-06;E11.9;Diabete mellito di tipo 2;
+PAZ02279;2024-09-11;K51.9;Colite ulcerosa;Immunologia
+PAZ02280;2023-02-20;C73;Carcinoma della tiroide;Oncologia
+PAZ02280;1986-01-21;E11.9;Diabete mellito di tipo 2;
+PAZ02281;2023-03-07;G70.0;Miastenia gravis;Neurologia
+PAZ02282;2025-02-16;Q85.0;Neurofibromatosi di tipo 1;Oncologia
+PAZ02283;2023-07-24;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ02284;2022-02-09;C82.9;Linfoma follicolare;Ematologia
+PAZ02285;2020-06-12;C92.0;Leucemia mieloide acuta;Oncologia
+PAZ02286;2024-07-07;G43.9;Emicrania;Neurologia
+PAZ02286;2019-01-14;E78.5;Iperlipidemia;
+PAZ02287;2023-01-19;M06.9;Artrite reumatoide;Immunologia
+PAZ02288;2024-08-07;K51.9;Colite ulcerosa;Immunologia
+PAZ02289;2021-09-21;M06.9;Artrite reumatoide;Immunologia
+PAZ02290;2022-10-01;G43.9;Emicrania;Neurologia
+PAZ02291;2021-08-25;G70.0;Miastenia gravis;Neurologia
+PAZ02292;2023-02-28;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ02292;2016-10-17;E78.5;Iperlipidemia;
+PAZ02293;2025-08-08;C54.1;Carcinoma dell'endometrio;Oncologia
+PAZ02294;2021-12-03;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ02295;2023-08-23;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ02296;2022-06-07;Q85.0;Neurofibromatosi di tipo 1;Oncologia
+PAZ02297;2023-08-31;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02298;2021-09-27;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ02299;2024-08-19;C34.9;Carcinoma del polmone;Oncologia
+PAZ02300;2025-04-18;G11.1;Atassia di Friedreich;Neurologia
+PAZ02301;2025-06-09;C61;Carcinoma della prostata;Oncologia
+PAZ02302;2023-08-13;G43.9;Emicrania;Neurologia
+PAZ02303;2021-07-08;C34.9;Carcinoma del polmone;Oncologia
+PAZ02304;2024-10-01;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ02305;2023-10-01;C22.0;Carcinoma epatocellulare;Oncologia
+PAZ02306;2023-12-01;D66;Emofilia A;Ematologia
+PAZ02307;2021-09-04;G43.9;Emicrania;Neurologia
+PAZ02308;2021-04-18;C34.9;Carcinoma del polmone;Oncologia
+PAZ02309;2024-06-11;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ02309;2009-03-17;I10;Ipertensione essenziale;
+PAZ02310;2023-02-05;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02311;2021-03-10;K51.9;Colite ulcerosa;Immunologia
+PAZ02312;2024-06-09;D66;Emofilia A;Ematologia
+PAZ02313;2023-03-20;C22.1;Colangiocarcinoma;Oncologia
+PAZ02314;2024-12-29;C67.9;Carcinoma uroteliale;Oncologia
+PAZ02315;2023-12-04;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ02315;1994-05-19;E11.9;Diabete mellito di tipo 2;
+PAZ02316;2022-05-31;D66;Emofilia A;Ematologia
+PAZ02317;2024-01-04;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ02318;06/10/2025;K51.9;Colite ulcerosa;Immunologia
+PAZ02319;2023-06-30;C34.9;Carcinoma del polmone;Oncologia
+PAZ02319;22/08/2023;I10;Ipertensione essenziale;
+PAZ02320;2021-08-25;C61;Carcinoma della prostata;Oncologia
+PAZ02321;2023-12-03;C82.9;Linfoma follicolare;Ematologia
+PAZ02322;2022-02-28;G70.0;Miastenia gravis;Neurologia
+PAZ02322;2012-12-23;F32.9;Episodio depressivo;
+PAZ02323;2024-02-28;D66;Emofilia A;Ematologia
+PAZ02324;2021-03-29;G11.1;Atassia di Friedreich;Neurologia
+PAZ02325;2024-11-16;G43.9;Emicrania;Neurologia
+PAZ02326;2022-06-03;G43.9;Emicrania;Neurologia
+PAZ02327;2021-06-22;C67.9;Carcinoma uroteliale;Oncologia
+PAZ02328;2024-09-05;G70.0;Miastenia gravis;Neurologia
+PAZ02329;2020-12-03;D66;Emofilia A;Ematologia
+PAZ02330;09/12/2023;G70.0;Miastenia gravis;Neurologia
+PAZ02331;2022-01-25;C67.9;Carcinoma uroteliale;Oncologia
+PAZ02331;2000-12-07;E78.5;Iperlipidemia;
+PAZ02332;2024-11-17;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ02333;2022-10-09;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02334;2025-07-03;G70.0;Miastenia gravis;Neurologia
+PAZ02335;2020-10-25;M06.9;Artrite reumatoide;Immunologia
+PAZ02336;2021-12-31;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ02337;22/03/2022;C16.9;Carcinoma gastrico;Oncologia
+PAZ02338;2023-04-14;C34.9;Carcinoma del polmone;Oncologia
+PAZ02339;2021-10-11;D47.4;Mielofibrosi;Ematologia
+PAZ02340;2023-08-09;C54.1;Carcinoma dell'endometrio;Oncologia
+PAZ02341;2022-04-17;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ02342;2021-04-04;C56;Carcinoma dell'ovaio;Oncologia
+PAZ02343;2025-01-25;C22.1;Colangiocarcinoma;Oncologia
+PAZ02344;2020-08-04;G70.0;Miastenia gravis;Neurologia
+PAZ02345;22/04/2026;C50.9;Carcinoma della mammella;Oncologia
+PAZ02346;2025-02-13;L40.0;Psoriasi a placche;Immunologia
+PAZ02347;26/08/2022;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02348;13/07/2023;C90.0;Mieloma multiplo;Ematologia
+PAZ02348;2015-03-28;E78.5;Iperlipidemia;
+PAZ02349;2024-01-07;G43.9;Emicrania;Neurologia
+PAZ02350;2023-07-07;C82.9;Linfoma follicolare;Ematologia
+PAZ02351;2025-03-29;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ02352;2025-06-24;C61;Carcinoma della prostata;Oncologia
+PAZ02353;2021-02-24;K51.9;Colite ulcerosa;Immunologia
+PAZ02354;2025-02-06;G70.0;Miastenia gravis;Neurologia
+PAZ02355;2024-12-15;M06.9;Artrite reumatoide;Immunologia
+PAZ02356;2023-03-05;L40.0;Psoriasi a placche;Immunologia
+PAZ02357;2024-02-14;C43.9;Melanoma maligno;Oncologia
+PAZ02358;2023-02-27;C34.9;Carcinoma del polmone;Oncologia
+PAZ02359;2021-07-02;C73;Carcinoma della tiroide;Oncologia
+PAZ02360;2021-08-29;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02361;2022-03-12;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ02362;2022-06-26;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ02363;2023-06-08;G11.1;Atassia di Friedreich;Neurologia
+PAZ02364;2025-08-31;C56;Carcinoma dell'ovaio;Oncologia
+PAZ02365;2025-08-15;M06.9;Artrite reumatoide;Immunologia
+PAZ02366;2023-06-12;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ02367;2026-03-04;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ02368;2022-07-23;J45.9;Asma grave;Immunologia
+PAZ02369;2020-10-24;M06.9;Artrite reumatoide;Immunologia
+PAZ02369;2011-01-31;E11.9;Diabete mellito di tipo 2;
+PAZ02370;2022-08-26;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ02371;2021-08-13;M06.9;Artrite reumatoide;Immunologia
+PAZ02372;2022-07-11;C82.9;Linfoma follicolare;Ematologia
+PAZ02373;2021-04-03;G43.9;Emicrania;Neurologia
+PAZ02373;2022-09-03;F32.9;Episodio depressivo;
+PAZ02374;2021-03-13;L40.0;Psoriasi a placche;Immunologia
+PAZ02375;2022-05-21;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02376;19/03/2023;G70.0;Miastenia gravis;Neurologia
+PAZ02377;2024-03-06;C43.9;Melanoma maligno;Oncologia
+PAZ02378;2020-11-21;G70.0;Miastenia gravis;Neurologia
+PAZ02379;2025-01-16;C34.9;Carcinoma del polmone;Oncologia
+PAZ02380;2019-02-14;M06.9;Artrite reumatoide;Immunologia
+PAZ02381;2024-07-30;K51.9;Colite ulcerosa;Immunologia
+PAZ02382;2022-10-25;C61;Carcinoma della prostata;Oncologia
+PAZ02383;2024-09-29;D66;Emofilia A;Ematologia
+PAZ02384;2024-07-02;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ02385;2026-04-28;J45.9;Asma grave;Immunologia
+PAZ02386;2021-11-04;G11.1;Atassia di Friedreich;Neurologia
+PAZ02387;2024-05-16;C22.0;Carcinoma epatocellulare;Oncologia
+PAZ02388;2022-01-29;J45.9;Asma grave;Immunologia
+PAZ02389;2026-02-26;C82.9;Linfoma follicolare;Ematologia
+PAZ02390;2023-11-29;G43.9;Emicrania;Neurologia
+PAZ02391;2024-01-16;C54.1;Carcinoma dell'endometrio;Oncologia
+PAZ02392;2023-09-25;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ02393;2021-08-10;C34.9;Carcinoma del polmone;Oncologia
+PAZ02394;2025-09-03;G43.9;Emicrania;Neurologia
+PAZ02395;2023-01-05;C82.9;Linfoma follicolare;Ematologia
+PAZ02396;2024-12-31;C22.0;Carcinoma epatocellulare;Oncologia
+PAZ02397;2021-12-10;D66;Emofilia A;Ematologia
+PAZ02398;2022-05-21;G70.0;Miastenia gravis;Neurologia
+PAZ02399;2025-11-07;C34.9;Carcinoma del polmone;Oncologia
+PAZ02400;2020-11-12;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ02401;2025-12-09;M06.9;Artrite reumatoide;Immunologia
+PAZ02402;2021-10-24;K51.9;Colite ulcerosa;Immunologia
+PAZ02402;2012-09-20;E78.5;Iperlipidemia;
+PAZ02403;2023-03-30;K51.9;Colite ulcerosa;Immunologia
+PAZ02404;07/08/2022;C92.0;Leucemia mieloide acuta;Oncologia
+PAZ02405;2020-12-22;C82.9;Linfoma follicolare;Ematologia
+PAZ02406;2023-07-05;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ02407;2020-03-09;C61;Carcinoma della prostata;Oncologia
+PAZ02408;2024-10-28;C61;Carcinoma della prostata;Oncologia
+PAZ02409;2022-06-22;G43.9;Emicrania;Neurologia
+PAZ02409;2006-08-21;E11.9;Diabete mellito di tipo 2;
+PAZ02410;2022-10-26;K51.9;Colite ulcerosa;Immunologia
+PAZ02411;2025-10-01;C83.1;Linfoma a cellule mantellari;Ematologia
+PAZ02412;2024-08-03;G70.0;Miastenia gravis;Neurologia
+PAZ02413;19/06/2023;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ02413;2035-11-09;I10;Ipertensione essenziale;
+PAZ02414;2024-09-26;C61;Carcinoma della prostata;Oncologia
+PAZ02415;2023-02-01;C82.9;Linfoma follicolare;Ematologia
+PAZ02416;2023-02-18;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ02417;2024-02-27;C34.9;Carcinoma del polmone;Oncologia
+PAZ02418;2025-02-03;L40.0;Psoriasi a placche;Immunologia
+PAZ02419;2025-01-29;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ02420;2022-06-08;K51.9;Colite ulcerosa;Immunologia
+PAZ02421;2021-08-22;L40.0;Psoriasi a placche;Immunologia
+PAZ02422;01/10/2025;G43.9;Emicrania;Neurologia
+PAZ02423;2023-02-25;C90.0;Mieloma multiplo;Ematologia
+PAZ02424;2024-01-24;D66;Emofilia A;Ematologia
+PAZ02425;2024-08-23;D47.4;Mielofibrosi;Ematologia
+PAZ02426;2024-06-08;C50.9;Carcinoma della mammella;Oncologia
+PAZ02427;2020-12-15;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ02428;2026-01-19;G11.1;Atassia di Friedreich;Neurologia
+PAZ02429;2025-11-09;C90.0;Mieloma multiplo;Ematologia
+PAZ02430;2022-08-10;C16.9;Carcinoma gastrico;Oncologia
+PAZ02431;2023-08-20;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ02432;2025-03-01;C90.0;Mieloma multiplo;Ematologia
+PAZ02433;2025-04-02;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ02434;2022-02-04;D47.4;Mielofibrosi;Ematologia
+PAZ02435;2025-05-28;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02436;2023-02-20;C67.9;Carcinoma uroteliale;Oncologia
+PAZ02437;18/04/2022;C67.9;Carcinoma uroteliale;Oncologia
+PAZ02438;2024-04-13;K51.9;Colite ulcerosa;Immunologia
+PAZ02439;2022-03-22;C16.9;Carcinoma gastrico;Oncologia
+PAZ02440;2022-09-22;G70.0;Miastenia gravis;Neurologia
+PAZ02440;2010-01-25;F32.9;Episodio depressivo;
+PAZ02441;2022-03-02;L40.0;Psoriasi a placche;Immunologia
+PAZ02441;2016-07-23;I10;Ipertensione essenziale;
+PAZ02442;25/04/2020;C67.9;Carcinoma uroteliale;Oncologia
+PAZ02443;2021-08-03;G43.9;Emicrania;Neurologia
+PAZ02444;2022-04-13;J45.9;Asma grave;Immunologia
+PAZ02445;2025-11-21;G43.9;Emicrania;Neurologia
+PAZ02446;2021-11-08;D56.1;Beta-talassemia;Ematologia
+PAZ02447;2022-09-29;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ02448;2024-11-26;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02449;2022-04-08;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ02449;1997-05-09;E78.5;Iperlipidemia;
+PAZ02450;2023-03-05;J45.9;Asma grave;Immunologia
+PAZ02451;2024-08-28;C83.1;Linfoma a cellule mantellari;Ematologia
+PAZ02452;13/11/2019;G43.9;Emicrania;Neurologia
+PAZ02453;2023-03-04;C34.9;Carcinoma del polmone;Oncologia
+PAZ02453;2014-03-23;E78.5;Iperlipidemia;
+PAZ02454;2025-06-09;G43.9;Emicrania;Neurologia
+PAZ02455;20/08/2021;G43.9;Emicrania;Neurologia
+PAZ02456;2025-02-15;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ02457;2025-08-14;D66;Emofilia A;Ematologia
+PAZ02458;2021-03-02;D66;Emofilia A;Ematologia
+PAZ02459;2024-03-13;D47.4;Mielofibrosi;Ematologia
+PAZ02460;2025-04-29;C61;Carcinoma della prostata;Oncologia
+PAZ02461;2024-12-12;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ02462;2023-05-04;L40.0;Psoriasi a placche;Immunologia
+PAZ02463;2025-09-12;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02464;2023-03-15;G43.9;Emicrania;Neurologia
+PAZ02465;2021-07-23;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ02466;2024-07-16;C50.9;Carcinoma della mammella;Oncologia
+PAZ02467;2025-05-13;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ02468;2021-03-13;N05.9;Glomerulopatia da C3;Ematologia
+PAZ02469;2022-05-08;K51.9;Colite ulcerosa;Immunologia
+PAZ02470;2024-12-15;K51.9;Colite ulcerosa;Immunologia
+PAZ02471;2026-04-14;C90.0;Mieloma multiplo;Ematologia
+PAZ02472;2021-10-08;G43.9;Emicrania;Neurologia
+PAZ02473;2021-02-04;C34.9;Carcinoma del polmone;Oncologia
+PAZ02474;2025-01-12;D66;Emofilia A;Ematologia
+PAZ02475;2023-03-26;C56;Carcinoma dell'ovaio;Oncologia
+PAZ02475;2019-08-08;E78.5;Iperlipidemia;
+PAZ02476;01/02/2026;C82.9;Linfoma follicolare;Ematologia
+PAZ02477;2021-07-14;D66;Emofilia A;Ematologia
+PAZ02478;11/04/2023;C34.9;Carcinoma del polmone;Oncologia
+PAZ02479;2022-10-04;C34.9;Carcinoma del polmone;Oncologia
+PAZ02480;2022-11-16;M06.9;Artrite reumatoide;Immunologia
+PAZ02481;2025-07-25;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ02482;2021-03-08;C82.9;Linfoma follicolare;Ematologia
+PAZ02483;2023-01-26;C90.0;Mieloma multiplo;Ematologia
+PAZ02484;2022-11-24;C34.9;Carcinoma del polmone;Oncologia
+PAZ02485;2024-03-13;G43.9;Emicrania;Neurologia
+PAZ02486;2020-11-21;C34.9;Carcinoma del polmone;Oncologia
+PAZ02487;2026-02-08;J45.9;Asma grave;Immunologia
+PAZ02488;2025-10-29;J45.9;Asma grave;Immunologia
+PAZ02489;24/06/2023;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ02490;2022-04-05;C16.9;Carcinoma gastrico;Oncologia
+PAZ02491;2023-11-20;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ02492;2022-05-02;C90.0;Mieloma multiplo;Ematologia
+PAZ02493;2023-08-15;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ02494;2021-01-10;G43.9;Emicrania;Neurologia
+PAZ02495;2024-01-14;D66;Emofilia A;Ematologia
+PAZ02496;2024-04-06;C56;Carcinoma dell'ovaio;Oncologia
+PAZ02497;2025-05-15;J45.9;Asma grave;Immunologia
+PAZ02498;2021-04-20;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ02499;2024-04-01;C61;Carcinoma della prostata;Oncologia
+PAZ02500;2026-06-23;C90.0;Mieloma multiplo;Ematologia
+PAZ02501;2021-11-11;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ02502;2023-02-21;G70.0;Miastenia gravis;Neurologia
+PAZ02502;2025-12-11;E11.9;Diabete mellito di tipo 2;
+PAZ02503;2021-06-08;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ02503;2001-02-27;I10;Ipertensione essenziale;
+PAZ02504;2023-11-25;C90.0;Mieloma multiplo;Ematologia
+PAZ02505;2023-11-19;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02506;2023-07-16;C50.9;Carcinoma della mammella;Oncologia
+PAZ02507;2022-12-27;D66;Emofilia A;Ematologia
+PAZ02508;2021-12-30;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ02508;17/02/2012;F32.9;Episodio depressivo;
+PAZ02509;2024-06-20;G70.0;Miastenia gravis;Neurologia
+PAZ02510;2024-09-17;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ02510;2013-12-21;I10;Ipertensione essenziale;
+PAZ02511;2024-08-29;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ02512;2022-12-06;C82.9;Linfoma follicolare;Ematologia
+PAZ02513;2021-12-30;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ02514;2019-11-15;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ02515;2024-01-05;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02516;2025-10-19;G43.9;Emicrania;Neurologia
+PAZ02517;2022-01-10;D66;Emofilia A;Ematologia
+PAZ02518;2022-04-09;C22.0;Carcinoma epatocellulare;Oncologia
+PAZ02519;2024-01-12;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ02520;2025-06-26;G43.9;Emicrania;Neurologia
+PAZ02521;2022-01-06;C56;Carcinoma dell'ovaio;Oncologia
+PAZ02522;2023-12-09;M06.9;Artrite reumatoide;Immunologia
+PAZ02523;2020-09-15;G11.1;Atassia di Friedreich;Neurologia
+PAZ02524;2022-02-18;L40.0;Psoriasi a placche;Immunologia
+PAZ02525;2023-05-02;G11.1;Atassia di Friedreich;Neurologia
+PAZ02526;2025-02-08;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ02527;2022-09-25;G70.0;Miastenia gravis;Neurologia
+PAZ02528;11/10/2020;C61;Carcinoma della prostata;Oncologia
+PAZ02529;2022-07-06;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ02530;30/06/2021;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02531;2022-02-01;M06.9;Artrite reumatoide;Immunologia
+PAZ02532;2021-10-04;C67.9;Carcinoma uroteliale;Oncologia
+PAZ02533;2023-12-21;N05.9;Glomerulopatia da C3;Ematologia
+PAZ02534;2021-02-11;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ02535;2021-12-01;D47.4;Mielofibrosi;Ematologia
+PAZ02536;2020-07-23;D47.4;Mielofibrosi;Ematologia
+PAZ02537;2022-09-02;J45.9;Asma grave;Immunologia
+PAZ02537;2006-05-04;F32.9;Episodio depressivo;
+PAZ02538;2024-12-05;C61;Carcinoma della prostata;Oncologia
+PAZ02539;2025-07-13;C34.9;Carcinoma del polmone;Oncologia
+PAZ02540;27/10/2023;M06.9;Artrite reumatoide;Immunologia
+PAZ02541;2025-03-17;M06.9;Artrite reumatoide;Immunologia
+PAZ02542;03/05/2022;C61;Carcinoma della prostata;Oncologia
+PAZ02543;2020-02-26;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ02544;2022-05-14;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ02545;2025-12-06;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ02546;2020-04-06;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ02546;2022-05-08;I10;Ipertensione essenziale;
+PAZ02547;2023-09-01;C22.0;Carcinoma epatocellulare;Oncologia
+PAZ02548;2022-07-18;M06.9;Artrite reumatoide;Immunologia
+PAZ02549;2020-04-30;C34.9;Carcinoma del polmone;Oncologia
+PAZ02550;2024-02-15;C34.9;Carcinoma del polmone;Oncologia
+PAZ02551;2021-08-29;G70.0;Miastenia gravis;Neurologia
+PAZ02552;2021-11-14;C82.9;Linfoma follicolare;Ematologia
+PAZ02553;2020-09-21;G43.9;Emicrania;Neurologia
+PAZ02554;2021-06-26;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ02555;2022-12-11;C56;Carcinoma dell'ovaio;Oncologia
+PAZ02556;2025-09-10;G43.9;Emicrania;Neurologia
+PAZ02557;2021-03-03;D66;Emofilia A;Ematologia
+PAZ02558;03/11/2024;C90.0;Mieloma multiplo;Ematologia
+PAZ02558;2005-03-06;E11.9;Diabete mellito di tipo 2;
+PAZ02559;2021-04-08;K51.9;Colite ulcerosa;Immunologia
+PAZ02560;2022-10-01;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ02561;2023-08-06;C73;Carcinoma della tiroide;Oncologia
+PAZ02562;05/06/2021;C50.9;Carcinoma della mammella;Oncologia
+PAZ02563;2025-01-21;C34.9;Carcinoma del polmone;Oncologia
+PAZ02564;2022-04-21;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ02565;2022-03-08;C67.9;Carcinoma uroteliale;Oncologia
+PAZ02566;2024-07-18;L40.0;Psoriasi a placche;Immunologia
+PAZ02566;2013-09-30;I10;Ipertensione essenziale;
+PAZ02567;2020-10-25;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ02567;2021-11-05;F32.9;Episodio depressivo;
+PAZ02568;2024-08-24;C54.1;Carcinoma dell'endometrio;Oncologia
+PAZ02569;2022-04-18;M06.9;Artrite reumatoide;Immunologia
+PAZ02570;2024-09-13;M06.9;Artrite reumatoide;Immunologia
+PAZ02571;2025-10-04;M06.9;Artrite reumatoide;Immunologia
+PAZ02572;2025-05-03;C90.0;Mieloma multiplo;Ematologia
+PAZ02573;2021-04-09;C22.1;Colangiocarcinoma;Oncologia
+PAZ02573;08/04/2020;E11.9;Diabete mellito di tipo 2;
+PAZ02574;28/06/2024;C90.0;Mieloma multiplo;Ematologia
+PAZ02575;2024-08-11;D66;Emofilia A;Ematologia
+PAZ02576;2021-10-31;C61;Carcinoma della prostata;Oncologia
+PAZ02577;2022-09-13;C22.1;Colangiocarcinoma;Oncologia
+PAZ02578;2023-06-18;D66;Emofilia A;Ematologia
+PAZ02579;2024-05-23;C56;Carcinoma dell'ovaio;Oncologia
+PAZ02580;2023-06-18;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ02581;2020-09-29;L40.0;Psoriasi a placche;Immunologia
+PAZ02582;2025-10-30;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ02583;2023-02-14;D66;Emofilia A;Ematologia
+PAZ02583;2025-09-11;E78.5;Iperlipidemia;
+PAZ02584;2024-06-01;C56;Carcinoma dell'ovaio;Oncologia
+PAZ02585;12/12/2022;C90.0;Mieloma multiplo;Ematologia
+PAZ02586;2024-10-03;M06.9;Artrite reumatoide;Immunologia
+PAZ02587;2021-09-18;J45.9;Asma grave;Immunologia
+PAZ02588;2020-12-06;L40.0;Psoriasi a placche;Immunologia
+PAZ02588;2008-01-28;E78.5;Iperlipidemia;
+PAZ02589;2021-04-08;M06.9;Artrite reumatoide;Immunologia
+PAZ02590;2022-06-15;L40.0;Psoriasi a placche;Immunologia
+PAZ02591;2022-05-06;G43.9;Emicrania;Neurologia
+PAZ02592;2024-11-13;C22.0;Carcinoma epatocellulare;Oncologia
+PAZ02593;2022-04-06;L40.0;Psoriasi a placche;Immunologia
+PAZ02593;2024-03-27;E11.9;Diabete mellito di tipo 2;
+PAZ02594;2023-06-25;L40.0;Psoriasi a placche;Immunologia
+PAZ02594;1993-07-10;E78.5;Iperlipidemia;
+PAZ02595;2026-03-21;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02596;2025-07-09;G43.9;Emicrania;Neurologia
+PAZ02597;2024-08-29;K51.9;Colite ulcerosa;Immunologia
+PAZ02597;05/11/2003;E11.9;Diabete mellito di tipo 2;
+PAZ02598;2020-06-23;C61;Carcinoma della prostata;Oncologia
+PAZ02599;2019-08-10;C22.0;Carcinoma epatocellulare;Oncologia
+PAZ02600;2022-04-10;C90.0;Mieloma multiplo;Ematologia
+PAZ02601;2021-10-06;D66;Emofilia A;Ematologia
+PAZ02602;10/05/2024;C53.9;Carcinoma della cervice uterina;Oncologia
+PAZ02603;2022-05-15;C22.1;Colangiocarcinoma;Oncologia
+PAZ02604;2022-11-18;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02605;2022-11-05;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02606;2023-12-11;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ02607;13/03/2026;D47.4;Mielofibrosi;Ematologia
+PAZ02608;2022-06-24;D66;Emofilia A;Ematologia
+PAZ02609;2025-06-21;C92.0;Leucemia mieloide acuta;Oncologia
+PAZ02610;2021-03-25;G43.9;Emicrania;Neurologia
+PAZ02611;2023-06-06;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ02612;2026-01-31;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02613;2025-10-28;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ02613;2009-12-31;I10;Ipertensione essenziale;
+PAZ02614;2022-07-19;G43.9;Emicrania;Neurologia
+PAZ02615;2025-04-28;C50.9;Carcinoma della mammella;Oncologia
+PAZ02615;2011-06-27;F32.9;Episodio depressivo;
+PAZ02616;2024-06-06;M06.9;Artrite reumatoide;Immunologia
+PAZ02617;2022-10-23;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ02618;2024-05-24;D66;Emofilia A;Ematologia
+PAZ02619;2022-12-21;L40.0;Psoriasi a placche;Immunologia
+PAZ02620;2026-02-22;C85.9;Linfoma non Hodgkin;Oncologia
+PAZ02621;2024-02-04;C90.0;Mieloma multiplo;Ematologia
+PAZ02622;2023-04-15;C56;Carcinoma dell'ovaio;Oncologia
+PAZ02623;2021-03-17;C34.9;Carcinoma del polmone;Oncologia
+PAZ02624;2021-05-15;M06.9;Artrite reumatoide;Immunologia
+PAZ02625;2024-02-20;C82.9;Linfoma follicolare;Ematologia
+PAZ02626;2024-06-11;C53.9;Carcinoma della cervice uterina;Oncologia
+PAZ02627;2022-01-22;C61;Carcinoma della prostata;Oncologia
+PAZ02628;14/12/2021;C43.9;Melanoma maligno;Oncologia
+PAZ02629;2024-06-03;J45.9;Asma grave;Immunologia
+PAZ02630;2023-08-09;G43.9;Emicrania;Neurologia
+PAZ02630;2003-11-14;F32.9;Episodio depressivo;
+PAZ02631;2022-05-06;C83.1;Linfoma a cellule mantellari;Ematologia
+PAZ02632;2023-04-21;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02633;2020-10-15;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ02634;2023-10-17;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ02634;1997-05-28;F32.9;Episodio depressivo;
+PAZ02635;2022-03-07;D66;Emofilia A;Ematologia
+PAZ02636;2024-06-30;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ02637;15/09/2020;M06.9;Artrite reumatoide;Immunologia
+PAZ02638;2025-04-22;D66;Emofilia A;Ematologia
+PAZ02639;2024-05-16;C61;Carcinoma della prostata;Oncologia
+PAZ02640;2022-10-13;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ02641;2024-02-13;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ02642;2022-11-25;Q85.0;Neurofibromatosi di tipo 1;Oncologia
+PAZ02643;2023-08-27;L40.0;Psoriasi a placche;Immunologia
+PAZ02644;2025-05-29;D66;Emofilia A;Ematologia
+PAZ02645;2023-04-23;M06.9;Artrite reumatoide;Immunologia
+PAZ02646;2023-05-08;G70.0;Miastenia gravis;Neurologia
+PAZ02647;2023-05-30;D66;Emofilia A;Ematologia
+PAZ02648;2021-05-03;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ02649;2023-02-14;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02650;2023-07-18;K51.9;Colite ulcerosa;Immunologia
+PAZ02651;2019-11-18;C82.9;Linfoma follicolare;Ematologia
+PAZ02652;2022-09-17;J45.9;Asma grave;Immunologia
+PAZ02652;2000-02-21;I10;Ipertensione essenziale;
+PAZ02653;2025-10-21;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ02654;2023-09-19;C67.9;Carcinoma uroteliale;Oncologia
+PAZ02655;2025-06-21;C90.0;Mieloma multiplo;Ematologia
+PAZ02656;2025-02-08;K51.9;Colite ulcerosa;Immunologia
+PAZ02657;2026-01-24;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02658;2023-12-09;C53.9;Carcinoma della cervice uterina;Oncologia
+PAZ02659;2021-09-14;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ02660;2020-04-27;M06.9;Artrite reumatoide;Immunologia
+PAZ02660;2010-09-04;I10;Ipertensione essenziale;
+PAZ02661;2023-02-07;D47.4;Mielofibrosi;Ematologia
+PAZ02662;2025-05-09;G70.0;Miastenia gravis;Neurologia
+PAZ02663;2021-10-30;G43.9;Emicrania;Neurologia
+PAZ02664;2021-12-20;L40.0;Psoriasi a placche;Immunologia
+PAZ02665;2020-09-06;D66;Emofilia A;Ematologia
+PAZ02666;2025-01-04;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ02667;07/11/2020;K51.9;Colite ulcerosa;Immunologia
+PAZ02668;2022-04-10;C34.9;Carcinoma del polmone;Oncologia
+PAZ02669;2021-01-20;G70.0;Miastenia gravis;Neurologia
+PAZ02670;2024-06-15;C56;Carcinoma dell'ovaio;Oncologia
+PAZ02671;2023-09-07;C16.9;Carcinoma gastrico;Oncologia
+PAZ02672;2024-12-30;M06.9;Artrite reumatoide;Immunologia
+PAZ02673;2023-03-20;C22.1;Colangiocarcinoma;Oncologia
+PAZ02674;2021-02-03;M06.9;Artrite reumatoide;Immunologia
+PAZ02675;2024-05-21;M06.9;Artrite reumatoide;Immunologia
+PAZ02676;2025-09-12;D66;Emofilia A;Ematologia
+PAZ02676;2016-01-27;F32.9;Episodio depressivo;
+PAZ02677;2025-04-17;G70.0;Miastenia gravis;Neurologia
+PAZ02678;2021-05-12;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ02679;2022-06-12;J45.9;Asma grave;Immunologia
+PAZ02680;24/04/2026;C90.0;Mieloma multiplo;Ematologia
+PAZ02681;2021-12-28;C50.9;Carcinoma della mammella;Oncologia
+PAZ02682;2025-04-12;C61;Carcinoma della prostata;Oncologia
+PAZ02683;2026-06-16;J45.9;Asma grave;Immunologia
+PAZ02684;2022-09-05;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ02685;07/07/2023;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ02686;2020-09-02;L40.0;Psoriasi a placche;Immunologia
+PAZ02686;2007-02-27;E11.9;Diabete mellito di tipo 2;
+PAZ02687;2026-06-23;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ02688;2024-03-05;M06.9;Artrite reumatoide;Immunologia
+PAZ02688;2007-06-13;I10;Ipertensione essenziale;
+PAZ02689;2022-02-21;G11.1;Atassia di Friedreich;Neurologia
+PAZ02690;2021-03-18;C90.0;Mieloma multiplo;Ematologia
+PAZ02691;2021-05-20;C56;Carcinoma dell'ovaio;Oncologia
+PAZ02692;2022-09-05;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ02693;2022-03-07;C90.0;Mieloma multiplo;Ematologia
+PAZ02694;2021-09-24;D66;Emofilia A;Ematologia
+PAZ02695;2022-05-25;D66;Emofilia A;Ematologia
+PAZ02695;2021-04-12;E78.5;Iperlipidemia;
+PAZ02696;2021-08-05;G70.0;Miastenia gravis;Neurologia
+PAZ02697;2022-07-26;L40.0;Psoriasi a placche;Immunologia
+PAZ02697;1995-12-11;E78.5;Iperlipidemia;
+PAZ02698;2024-11-05;L40.0;Psoriasi a placche;Immunologia
+PAZ02699;2019-06-18;K51.9;Colite ulcerosa;Immunologia
+PAZ02700;2024-01-31;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02700;17/05/2031;F32.9;Episodio depressivo;
+PAZ02701;2022-04-26;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02702;2024-09-13;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ02703;2020-07-16;G70.0;Miastenia gravis;Neurologia
+PAZ02704;2023-04-22;C16.9;Carcinoma gastrico;Oncologia
+PAZ02705;2022-05-17;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ02706;2023-09-19;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ02707;2024-03-25;G43.9;Emicrania;Neurologia
+PAZ02708;2023-03-17;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ02708;2022-11-06;E11.9;Diabete mellito di tipo 2;
+PAZ02709;2024-06-22;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ02710;2021-12-11;M06.9;Artrite reumatoide;Immunologia
+PAZ02711;2021-12-26;M06.9;Artrite reumatoide;Immunologia
+PAZ02712;2022-11-10;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02713;2019-07-13;L40.0;Psoriasi a placche;Immunologia
+PAZ02714;2022-11-19;D47.4;Mielofibrosi;Ematologia
+PAZ02715;2023-01-14;D66;Emofilia A;Ematologia
+PAZ02716;2023-04-14;D66;Emofilia A;Ematologia
+PAZ02717;2023-11-28;C85.9;Linfoma non Hodgkin;Oncologia
+PAZ02717;2012-05-06;I10;Ipertensione essenziale;
+PAZ02718;2023-05-31;C34.9;Carcinoma del polmone;Oncologia
+PAZ02719;2024-12-23;L40.0;Psoriasi a placche;Immunologia
+PAZ02720;2024-06-09;C56;Carcinoma dell'ovaio;Oncologia
+PAZ02720;2006-12-25;I10;Ipertensione essenziale;
+PAZ02721;2023-10-21;C61;Carcinoma della prostata;Oncologia
+PAZ02722;2021-02-27;G43.9;Emicrania;Neurologia
+PAZ02723;2022-04-25;C61;Carcinoma della prostata;Oncologia
+PAZ02724;05/02/2024;G70.0;Miastenia gravis;Neurologia
+PAZ02725;2024-05-03;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ02726;2020-07-16;M06.9;Artrite reumatoide;Immunologia
+PAZ02727;2024-11-30;C61;Carcinoma della prostata;Oncologia
+PAZ02728;2024-05-19;C34.9;Carcinoma del polmone;Oncologia
+PAZ02729;2022-01-03;G43.9;Emicrania;Neurologia
+PAZ02730;2021-07-22;C43.9;Melanoma maligno;Oncologia
+PAZ02731;2023-01-09;K51.9;Colite ulcerosa;Immunologia
+PAZ02732;2023-01-28;G11.1;Atassia di Friedreich;Neurologia
+PAZ02733;2021-03-19;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ02734;2025-03-03;D66;Emofilia A;Ematologia
+PAZ02735;2024-05-13;K51.9;Colite ulcerosa;Immunologia
+PAZ02736;2024-04-13;C90.0;Mieloma multiplo;Ematologia
+PAZ02737;22/07/2022;K51.9;Colite ulcerosa;Immunologia
+PAZ02737;2022-03-17;I10;Ipertensione essenziale;
+PAZ02738;2022-06-04;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ02739;2022-06-27;L40.0;Psoriasi a placche;Immunologia
+PAZ02740;2022-12-20;L40.0;Psoriasi a placche;Immunologia
+PAZ02741;2021-06-29;L40.0;Psoriasi a placche;Immunologia
+PAZ02741;1988-02-12;E78.5;Iperlipidemia;
+PAZ02742;2024-01-08;D66;Emofilia A;Ematologia
+PAZ02743;2022-08-10;L40.0;Psoriasi a placche;Immunologia
+PAZ02744;2020-11-04;C90.0;Mieloma multiplo;Ematologia
+PAZ02745;2023-06-28;D66;Emofilia A;Ematologia
+PAZ02746;2025-02-05;C43.9;Melanoma maligno;Oncologia
+PAZ02746;2019-09-10;E78.5;Iperlipidemia;
+PAZ02747;2023-08-30;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ02748;2025-07-18;G43.9;Emicrania;Neurologia
+PAZ02749;2024-09-29;D66;Emofilia A;Ematologia
+PAZ02750;2025-12-20;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02750;2034-11-28;E78.5;Iperlipidemia;
+PAZ02751;2024-01-10;C61;Carcinoma della prostata;Oncologia
+PAZ02752;2025-03-08;G11.1;Atassia di Friedreich;Neurologia
+PAZ02753;2022-12-23;K51.9;Colite ulcerosa;Immunologia
+PAZ02754;2024-05-13;G11.1;Atassia di Friedreich;Neurologia
+PAZ02755;2022-10-21;C73;Carcinoma della tiroide;Oncologia
+PAZ02756;2021-07-12;C90.0;Mieloma multiplo;Ematologia
+PAZ02757;2022-03-29;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ02758;2021-06-24;G70.0;Miastenia gravis;Neurologia
+PAZ02759;2024-12-28;L40.0;Psoriasi a placche;Immunologia
+PAZ02760;2023-07-23;C90.0;Mieloma multiplo;Ematologia
+PAZ02761;04/05/2022;L40.0;Psoriasi a placche;Immunologia
+PAZ02762;2024-09-18;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ02763;2023-07-12;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ02764;2024-06-28;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ02765;2023-12-03;C43.9;Melanoma maligno;Oncologia
+PAZ02766;2021-08-31;C50.9;Carcinoma della mammella;Oncologia
+PAZ02767;2022-12-24;G70.0;Miastenia gravis;Neurologia
+PAZ02768;2020-12-23;G70.0;Miastenia gravis;Neurologia
+PAZ02769;2024-06-12;G43.9;Emicrania;Neurologia
+PAZ02770;2021-09-16;G43.9;Emicrania;Neurologia
+PAZ02771;2022-03-30;G70.0;Miastenia gravis;Neurologia
+PAZ02772;06/07/2025;D66;Emofilia A;Ematologia
+PAZ02773;2024-07-22;C50.9;Carcinoma della mammella;Oncologia
+PAZ02774;2024-03-12;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ02775;2024-03-27;D66;Emofilia A;Ematologia
+PAZ02776;2021-04-25;J45.9;Asma grave;Immunologia
+PAZ02777;2022-12-17;L40.0;Psoriasi a placche;Immunologia
+PAZ02778;2023-01-11;D66;Emofilia A;Ematologia
+PAZ02779;2022-11-21;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ02780;2025-02-10;C53.9;Carcinoma della cervice uterina;Oncologia
+PAZ02781;2022-09-30;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ02782;2025-06-07;C71.9;Glioma;Oncologia
+PAZ02783;2024-09-09;M06.9;Artrite reumatoide;Immunologia
+PAZ02783;2023-04-01;E11.9;Diabete mellito di tipo 2;
+PAZ02784;2023-11-03;J45.9;Asma grave;Immunologia
+PAZ02785;2025-08-03;C34.9;Carcinoma del polmone;Oncologia
+PAZ02786;2023-12-18;C82.9;Linfoma follicolare;Ematologia
+PAZ02787;2021-11-08;D66;Emofilia A;Ematologia
+PAZ02788;2022-11-16;C43.9;Melanoma maligno;Oncologia
+PAZ02789;2023-08-21;C82.9;Linfoma follicolare;Ematologia
+PAZ02790;2024-06-01;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ02791;2023-08-29;C67.9;Carcinoma uroteliale;Oncologia
+PAZ02792;2025-07-17;N05.9;Glomerulopatia da C3;Ematologia
+PAZ02793;2021-12-23;G43.9;Emicrania;Neurologia
+PAZ02794;2023-05-12;G11.1;Atassia di Friedreich;Neurologia
+PAZ02795;2022-01-10;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ02795;2009-03-09;E11.9;Diabete mellito di tipo 2;
+PAZ02796;2020-03-10;K51.9;Colite ulcerosa;Immunologia
+PAZ02797;2024-01-12;C56;Carcinoma dell'ovaio;Oncologia
+PAZ02797;2014-11-17;F32.9;Episodio depressivo;
+PAZ02798;2021-06-04;G70.0;Miastenia gravis;Neurologia
+PAZ02799;2024-05-30;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ02800;11/05/2023;D66;Emofilia A;Ematologia
+PAZ02801;2021-11-26;K51.9;Colite ulcerosa;Immunologia
+PAZ02802;2024-08-08;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ02803;2020-09-21;G11.1;Atassia di Friedreich;Neurologia
+PAZ02804;26/12/2025;C34.9;Carcinoma del polmone;Oncologia
+PAZ02805;2021-10-09;C16.9;Carcinoma gastrico;Oncologia
+PAZ02806;2025-01-14;C43.9;Melanoma maligno;Oncologia
+PAZ02807;2025-12-17;D66;Emofilia A;Ematologia
+PAZ02807;1996-07-11;E78.5;Iperlipidemia;
+PAZ02808;2022-10-21;C50.9;Carcinoma della mammella;Oncologia
+PAZ02809;2023-02-27;C54.1;Carcinoma dell'endometrio;Oncologia
+PAZ02810;2022-06-13;G43.9;Emicrania;Neurologia
+PAZ02811;2021-03-09;G70.0;Miastenia gravis;Neurologia
+PAZ02812;2021-06-24;N05.9;Glomerulopatia da C3;Ematologia
+PAZ02812;2007-09-15;I10;Ipertensione essenziale;
+PAZ02813;2021-08-24;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02814;2022-04-23;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ02815;2021-03-06;C67.9;Carcinoma uroteliale;Oncologia
+PAZ02815;2023-04-02;E78.5;Iperlipidemia;
+PAZ02816;2022-06-26;J45.9;Asma grave;Immunologia
+PAZ02817;2024-03-22;C34.9;Carcinoma del polmone;Oncologia
+PAZ02818;2021-11-15;J45.9;Asma grave;Immunologia
+PAZ02819;2020-05-29;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ02820;2024-05-14;L40.0;Psoriasi a placche;Immunologia
+PAZ02821;2022-12-31;G43.9;Emicrania;Neurologia
+PAZ02822;2019-10-19;C73;Carcinoma della tiroide;Oncologia
+PAZ02823;2023-09-18;J45.9;Asma grave;Immunologia
+PAZ02824;2021-12-31;L40.0;Psoriasi a placche;Immunologia
+PAZ02825;2021-07-05;L40.0;Psoriasi a placche;Immunologia
+PAZ02826;2024-01-02;C90.0;Mieloma multiplo;Ematologia
+PAZ02827;2021-04-27;C34.9;Carcinoma del polmone;Oncologia
+PAZ02828;2023-06-07;D66;Emofilia A;Ematologia
+PAZ02829;2024-01-04;C61;Carcinoma della prostata;Oncologia
+PAZ02830;2024-02-20;G70.0;Miastenia gravis;Neurologia
+PAZ02830;2002-10-01;E78.5;Iperlipidemia;
+PAZ02831;2023-06-02;M06.9;Artrite reumatoide;Immunologia
+PAZ02831;2009-01-29;I10;Ipertensione essenziale;
+PAZ02832;2023-11-24;L40.0;Psoriasi a placche;Immunologia
+PAZ02833;2022-04-03;C34.9;Carcinoma del polmone;Oncologia
+PAZ02834;2022-10-31;M06.9;Artrite reumatoide;Immunologia
+PAZ02835;2024-03-18;C61;Carcinoma della prostata;Oncologia
+PAZ02836;2021-09-03;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02837;2022-06-01;G11.1;Atassia di Friedreich;Neurologia
+PAZ02838;2021-11-24;J45.9;Asma grave;Immunologia
+PAZ02839;2023-12-03;G11.1;Atassia di Friedreich;Neurologia
+PAZ02840;2024-04-23;G43.9;Emicrania;Neurologia
+PAZ02841;2023-09-18;G11.1;Atassia di Friedreich;Neurologia
+PAZ02842;2025-02-26;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ02843;2023-05-12;L40.0;Psoriasi a placche;Immunologia
+PAZ02844;2023-09-06;C82.9;Linfoma follicolare;Ematologia
+PAZ02845;11/10/2021;G11.1;Atassia di Friedreich;Neurologia
+PAZ02846;2025-11-06;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02847;2024-12-20;D66;Emofilia A;Ematologia
+PAZ02848;2021-10-16;K51.9;Colite ulcerosa;Immunologia
+PAZ02849;2022-02-18;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ02850;2024-06-26;C61;Carcinoma della prostata;Oncologia
+PAZ02851;2023-04-30;D66;Emofilia A;Ematologia
+PAZ02852;2021-05-24;K51.9;Colite ulcerosa;Immunologia
+PAZ02853;2021-11-15;D66;Emofilia A;Ematologia
+PAZ02854;2023-05-07;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ02855;2020-11-01;G43.9;Emicrania;Neurologia
+PAZ02856;2023-09-27;D66;Emofilia A;Ematologia
+PAZ02857;2021-02-08;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ02857;2038-11-26;F32.9;Episodio depressivo;
+PAZ02858;2021-05-02;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ02859;2024-05-23;K51.9;Colite ulcerosa;Immunologia
+PAZ02860;2025-11-27;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02861;2024-12-14;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02862;2020-12-18;C34.9;Carcinoma del polmone;Oncologia
+PAZ02863;2022-05-16;M06.9;Artrite reumatoide;Immunologia
+PAZ02863;1981-06-23;E11.9;Diabete mellito di tipo 2;
+PAZ02864;15/04/2022;G43.9;Emicrania;Neurologia
+PAZ02865;2021-06-20;J45.9;Asma grave;Immunologia
+PAZ02866;2025-02-05;C71.9;Glioma;Oncologia
+PAZ02867;2025-07-13;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ02868;2021-07-25;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02868;2033-12-10;I10;Ipertensione essenziale;
+PAZ02869;2026-03-01;C56;Carcinoma dell'ovaio;Oncologia
+PAZ02870;2024-07-14;C90.0;Mieloma multiplo;Ematologia
+PAZ02871;2019-09-27;C61;Carcinoma della prostata;Oncologia
+PAZ02871;2025-05-02;E78.5;Iperlipidemia;
+PAZ02872;2026-01-23;J45.9;Asma grave;Immunologia
+PAZ02873;21/01/2023;K51.9;Colite ulcerosa;Immunologia
+PAZ02874;2023-12-04;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ02874;2014-01-31;F32.9;Episodio depressivo;
+PAZ02875;2021-02-24;D66;Emofilia A;Ematologia
+PAZ02875;2018-08-16;E11.9;Diabete mellito di tipo 2;
+PAZ02876;2022-03-09;C71.9;Glioma;Oncologia
+PAZ02877;2023-08-10;C54.1;Carcinoma dell'endometrio;Oncologia
+PAZ02878;2021-02-23;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ02879;2023-05-06;L40.0;Psoriasi a placche;Immunologia
+PAZ02880;07/03/2023;K51.9;Colite ulcerosa;Immunologia
+PAZ02881;2020-09-04;D66;Emofilia A;Ematologia
+PAZ02882;2023-05-07;G11.1;Atassia di Friedreich;Neurologia
+PAZ02883;2023-10-14;G11.1;Atassia di Friedreich;Neurologia
+PAZ02884;2022-12-03;M06.9;Artrite reumatoide;Immunologia
+PAZ02885;2021-10-25;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02886;18/06/2025;D66;Emofilia A;Ematologia
+PAZ02887;2024-08-10;C90.0;Mieloma multiplo;Ematologia
+PAZ02888;2021-06-04;D66;Emofilia A;Ematologia
+PAZ02889;2022-03-01;C50.9;Carcinoma della mammella;Oncologia
+PAZ02890;2023-08-23;C56;Carcinoma dell'ovaio;Oncologia
+PAZ02891;2022-06-15;C34.9;Carcinoma del polmone;Oncologia
+PAZ02892;2022-09-28;C90.0;Mieloma multiplo;Ematologia
+PAZ02893;2024-12-27;G43.9;Emicrania;Neurologia
+PAZ02894;2021-04-29;C90.0;Mieloma multiplo;Ematologia
+PAZ02895;2021-12-10;C67.9;Carcinoma uroteliale;Oncologia
+PAZ02896;2021-10-18;C22.0;Carcinoma epatocellulare;Oncologia
+PAZ02897;2024-11-05;K51.9;Colite ulcerosa;Immunologia
+PAZ02898;2022-11-06;D66;Emofilia A;Ematologia
+PAZ02899;2025-02-04;C43.9;Melanoma maligno;Oncologia
+PAZ02900;2023-06-26;L40.0;Psoriasi a placche;Immunologia
+PAZ02901;2023-04-30;G11.1;Atassia di Friedreich;Neurologia
+PAZ02902;2024-02-12;C71.9;Glioma;Oncologia
+PAZ02902;1992-11-21;E78.5;Iperlipidemia;
+PAZ02903;14/08/2025;G70.0;Miastenia gravis;Neurologia
+PAZ02904;2021-09-15;G43.9;Emicrania;Neurologia
+PAZ02905;2022-06-11;D66;Emofilia A;Ematologia
+PAZ02906;2022-06-14;D66;Emofilia A;Ematologia
+PAZ02906;2018-06-04;E11.9;Diabete mellito di tipo 2;
+PAZ02907;2022-07-17;C82.9;Linfoma follicolare;Ematologia
+PAZ02908;2020-06-12;G43.9;Emicrania;Neurologia
+PAZ02909;2024-03-03;K51.9;Colite ulcerosa;Immunologia
+PAZ02910;2025-05-26;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ02911;2023-10-27;G43.9;Emicrania;Neurologia
+PAZ02912;2020-03-21;L40.0;Psoriasi a placche;Immunologia
+PAZ02913;2025-02-10;C61;Carcinoma della prostata;Oncologia
+PAZ02913;1996-03-19;E78.5;Iperlipidemia;
+PAZ02914;2024-03-28;L40.0;Psoriasi a placche;Immunologia
+PAZ02914;2008-05-19;E78.5;Iperlipidemia;
+PAZ02915;2020-09-15;M06.9;Artrite reumatoide;Immunologia
+PAZ02916;2022-04-24;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ02917;2023-11-19;G43.9;Emicrania;Neurologia
+PAZ02918;2024-07-02;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ02919;2024-04-02;M06.9;Artrite reumatoide;Immunologia
+PAZ02920;2021-02-16;M06.9;Artrite reumatoide;Immunologia
+PAZ02921;2022-06-20;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02922;2022-12-27;C90.0;Mieloma multiplo;Ematologia
+PAZ02923;2021-08-07;G43.9;Emicrania;Neurologia
+PAZ02924;2024-01-06;M06.9;Artrite reumatoide;Immunologia
+PAZ02924;2010-02-20;I10;Ipertensione essenziale;
+PAZ02925;2021-03-26;L40.0;Psoriasi a placche;Immunologia
+PAZ02926;2020-10-07;G43.9;Emicrania;Neurologia
+PAZ02926;2008-04-24;F32.9;Episodio depressivo;
+PAZ02927;2023-06-09;D66;Emofilia A;Ematologia
+PAZ02928;2020-08-13;G43.9;Emicrania;Neurologia
+PAZ02929;2021-03-03;M06.9;Artrite reumatoide;Immunologia
+PAZ02930;2024-02-07;G70.0;Miastenia gravis;Neurologia
+PAZ02931;2023-04-20;K51.9;Colite ulcerosa;Immunologia
+PAZ02932;2020-08-08;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ02933;2023-02-11;C71.9;Glioma;Oncologia
+PAZ02933;2003-02-15;F32.9;Episodio depressivo;
+PAZ02934;2022-05-20;C67.9;Carcinoma uroteliale;Oncologia
+PAZ02934;1993-12-17;E78.5;Iperlipidemia;
+PAZ02935;2024-06-18;G11.1;Atassia di Friedreich;Neurologia
+PAZ02936;2021-01-06;C56;Carcinoma dell'ovaio;Oncologia
+PAZ02937;2025-12-27;J45.9;Asma grave;Immunologia
+PAZ02938;2024-08-17;L40.0;Psoriasi a placche;Immunologia
+PAZ02939;2021-01-29;N05.9;Glomerulopatia da C3;Ematologia
+PAZ02940;2024-06-27;M06.9;Artrite reumatoide;Immunologia
+PAZ02941;2024-04-16;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ02942;2019-10-21;C90.0;Mieloma multiplo;Ematologia
+PAZ02943;2021-01-12;C92.0;Leucemia mieloide acuta;Oncologia
+PAZ02944;2021-10-08;D66;Emofilia A;Ematologia
+PAZ02945;2025-06-02;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ02946;2023-05-22;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02947;28/10/2023;G11.1;Atassia di Friedreich;Neurologia
+PAZ02948;2022-02-24;J45.9;Asma grave;Immunologia
+PAZ02948;2019-04-18;I10;Ipertensione essenziale;
+PAZ02949;13/03/2022;L40.0;Psoriasi a placche;Immunologia
+PAZ02950;2024-02-20;J45.9;Asma grave;Immunologia
+PAZ02950;1996-06-07;E78.5;Iperlipidemia;
+PAZ02951;2020-06-26;C61;Carcinoma della prostata;Oncologia
+PAZ02951;2023-04-18;I10;Ipertensione essenziale;
+PAZ02952;2022-04-06;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ02953;30/06/2023;D66;Emofilia A;Ematologia
+PAZ02954;2025-07-27;D66;Emofilia A;Ematologia
+PAZ02955;2021-01-28;M31.3;Vasculite associata ad ANCA;Immunologia
+PAZ02956;2023-08-10;G70.0;Miastenia gravis;Neurologia
+PAZ02957;2021-01-03;G43.9;Emicrania;Neurologia
+PAZ02958;2021-11-01;G43.9;Emicrania;Neurologia
+PAZ02959;2025-01-10;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ02960;2021-10-14;G70.0;Miastenia gravis;Neurologia
+PAZ02961;2020-12-19;D47.4;Mielofibrosi;Ematologia
+PAZ02962;2023-12-14;D59.5;Emoglobinuria parossistica notturna;Ematologia
+PAZ02963;2021-08-05;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02964;2022-12-10;G43.9;Emicrania;Neurologia
+PAZ02965;2025-11-29;J45.9;Asma grave;Immunologia
+PAZ02966;2021-01-27;G11.1;Atassia di Friedreich;Neurologia
+PAZ02967;2021-02-17;M06.9;Artrite reumatoide;Immunologia
+PAZ02967;2013-09-13;F32.9;Episodio depressivo;
+PAZ02968;2022-04-04;L40.0;Psoriasi a placche;Immunologia
+PAZ02969;2023-08-07;M06.9;Artrite reumatoide;Immunologia
+PAZ02970;2025-08-27;C90.0;Mieloma multiplo;Ematologia
+PAZ02971;2022-06-09;D66;Emofilia A;Ematologia
+PAZ02972;2023-06-30;C82.9;Linfoma follicolare;Ematologia
+PAZ02973;2021-08-05;C54.1;Carcinoma dell'endometrio;Oncologia
+PAZ02974;2022-05-04;C61;Carcinoma della prostata;Oncologia
+PAZ02975;30/04/2020;C16.9;Carcinoma gastrico;Oncologia
+PAZ02976;2020-07-07;D47.4;Mielofibrosi;Ematologia
+PAZ02977;2024-08-01;D66;Emofilia A;Ematologia
+PAZ02978;2024-07-01;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ02979;2020-08-23;L40.0;Psoriasi a placche;Immunologia
+PAZ02980;2024-02-11;C56;Carcinoma dell'ovaio;Oncologia
+PAZ02981;2022-03-26;L40.0;Psoriasi a placche;Immunologia
+PAZ02982;2023-04-22;E85.1;Amiloidosi ereditaria da transtiretina;Neurologia
+PAZ02983;2022-06-12;G70.0;Miastenia gravis;Neurologia
+PAZ02983;2009-03-03;E78.5;Iperlipidemia;
+PAZ02984;2025-10-11;C43.9;Melanoma maligno;Oncologia
+PAZ02985;2021-01-08;C34.9;Carcinoma del polmone;Oncologia
+PAZ02986;2025-11-15;D66;Emofilia A;Ematologia
+PAZ02987;2022-04-23;G43.9;Emicrania;Neurologia
+PAZ02988;2023-06-24;G70.0;Miastenia gravis;Neurologia
+PAZ02989;2022-03-03;G70.0;Miastenia gravis;Neurologia
+PAZ02990;2025-09-08;C61;Carcinoma della prostata;Oncologia
+PAZ02991;2024-08-26;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ02992;2024-12-10;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02993;05/01/2024;G12.1;Atrofia muscolare spinale;Neurologia
+PAZ02994;2021-05-21;C85.9;Linfoma non Hodgkin;Ematologia
+PAZ02995;2024-07-29;D66;Emofilia A;Ematologia
+PAZ02996;2023-05-15;G71.0;Distrofia muscolare di Duchenne;Neurologia
+PAZ02997;2024-11-18;C18.9;Carcinoma del colon-retto;Oncologia
+PAZ02998;2024-09-24;G43.9;Emicrania;Neurologia
+PAZ02998;2008-01-20;E78.5;Iperlipidemia;
+PAZ02999;2023-03-25;G70.0;Miastenia gravis;Neurologia
+PAZ03000;2024-12-14;C43.9;Melanoma maligno;Oncologia
