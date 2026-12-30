@@ -8,7 +8,7 @@ from datetime import date
 import streamlit as st
 
 from db import check_prescrivibilita, oracle_available, run_query
-from llm_assistant import generate_sql_with_llm, validate_readonly_sql
+from llm_assistant import ask_assistant, get_llm_status, save_llm_config
 
 st.set_page_config(
     page_title="Osservatorio Farmaci Innovativi — Regione Campania",
@@ -23,20 +23,24 @@ def cached_query(sql_oracle: str, sql_sqlite: str | None = None, readonly: bool 
     return run_query(sql_oracle, sql_sqlite, readonly=readonly)
 
 
-@st.dialog("Risposta Assistente SQL (Sola lettura)", width="large")
+@st.dialog("Risposta Assistente SQL (Sola lettura · Zero LIMIT)", width="large")
 def show_ai_dialog(question: str, dialect: str):
     st.markdown(f"**Domanda:** {question}")
     try:
-        sql_gen, _ = generate_sql_with_llm(question, dialect=dialect)
-        ok, reason = validate_readonly_sql(sql_gen)
-
-        if not ok:
-            st.error(reason, title="Query bloccata dal controllo di sicurezza", icon=":material/gpp_bad:")
+        res = ask_assistant(question=question, dialect=dialect, run_query_fn=run_query)
+        if not res["ok"]:
+            st.error(res.get("error", "Query non valida"), title="Query bloccata dal controllo di sicurezza", icon=":material/gpp_bad:")
         else:
-            df_res, engine_used = run_query(sql_gen, sql_gen, readonly=True)
-            st.caption(f"Trovate **{len(df_res)}** righe in sola lettura (`{engine_used}`).")
+            df_res = res["df"]
+            retry_txt = f" · Auto-corretta ({res['retries']} retry)" if res.get("retries") else ""
+            st.caption(
+                f"Motore: **{res.get('source', 'LLM')}**{retry_txt} · "
+                f"Trovate **{len(df_res)}** righe in sola lettura (`{res['engine']}`)."
+            )
+            if res.get("summary"):
+                st.info(res["summary"], icon=":material/auto_awesome:")
             if df_res.empty:
-                st.info("Nessun dato corrisponde alla richiesta.", title="Nessun risultato")
+                st.warning("Nessun dato corrisponde alla richiesta.")
             else:
                 num_cols = df_res.select_dtypes(include="number").columns.tolist()
                 cat_cols = [c for c in df_res.columns if c not in num_cols]
@@ -54,8 +58,9 @@ def show_ai_dialog(question: str, dialect: str):
                         alt=f"Grafico automatico di {num_cols[0]} per {cat_cols[0]}",
                     )
                 st.dataframe(df_res, hide_index=True, width="stretch", alt="Risultato tabellare della query generata")
-        with st.expander("Mostra query SQL generata"):
-            st.code(sql_gen, language="sql")
+        if res.get("sql"):
+            with st.expander("Mostra query SQL generata (conforme: zero LIMIT / FETCH)"):
+                st.code(res["sql"], language="sql")
     except Exception as exc:
         st.error(f"Errore durante l'elaborazione: {exc}", title="Errore assistente")
 
@@ -68,11 +73,14 @@ dialect = "Oracle" if is_oracle else "SQLite"
 
 PAGES = [
     "Panoramica",
+    "Filiera e tracciabilità",
     "Spesa e farmaci",
     "Conformità e scadenze",
     "Regolatorio e simulatore",
     "Pazienti e follow-up",
 ]
+
+llm_st = get_llm_status(autostart_ollama=False)
 
 with st.sidebar:
     st.markdown("## Osservatorio AIFA")
@@ -93,7 +101,13 @@ with st.sidebar:
 
     st.divider()
     st.caption(f"Database: **{'Oracle Live' if is_oracle else 'Preview Locale (SQLite)'}**")
-    st.caption("Assistente AI: **Sempre attivo in basso (automatico)**")
+    st.caption(f"Motore LLM: **{llm_st['active_engine']}**")
+    with st.expander("Configura Motore LLM"):
+        prov_sel = st.selectbox("Modalità", ["Auto", "Gemini", "Ollama"], index=["Auto", "Gemini", "Ollama"].index(llm_st["provider"]) if llm_st["provider"] in ("Auto", "Gemini", "Ollama") else 0)
+        key_in = st.text_input("Gemini API Key (opzionale)", type="password", placeholder=llm_st["gemini_key_masked"] or "AIzaSy...")
+        if st.button("Salva motore LLM", width="stretch"):
+            save_llm_config(provider=prov_sel, gemini_api_key=key_in if key_in.strip() else None, persist_env=True)
+            st.rerun()
     if st.button("Ricarica dati", icon=":material/refresh:", width="stretch"):
         st.cache_data.clear()
         st.rerun()
@@ -147,7 +161,7 @@ if active_page == "Panoramica":
     """
     df_asl, _ = cached_query(q_asl, q_asl)
 
-    q_str_ora = f"""
+    q_str_all = f"""
         SELECT s.denominazione,
                COUNT(DISTINCT pt.codice_paziente) AS pazienti,
                ROUND(COALESCE(SUM(er.costo_euro), 0) / 1000000.0, 2) AS spesa_mln
@@ -159,9 +173,9 @@ if active_page == "Panoramica":
         WHERE 1=1 {area_ind}
         GROUP BY s.denominazione
         ORDER BY spesa_mln DESC
-        FETCH FIRST 10 ROWS ONLY
     """
-    df_str, _ = cached_query(q_str_ora, q_str_ora.replace("FETCH FIRST 10 ROWS ONLY", "LIMIT 10"))
+    df_str, _ = cached_query(q_str_all, q_str_all)
+    df_str = df_str.head(10)
 
     col_l, col_r = st.columns(2, gap="medium")
     with col_l:
@@ -196,6 +210,53 @@ if active_page == "Panoramica":
                 height=310,
                 alt="Prime dieci strutture prescrittrici per spesa",
             )
+
+# =============================================================================
+# 1B. FILIERA E TRACCIABILITÀ END-TO-END
+# =============================================================================
+elif active_page == "Filiera e tracciabilità":
+    st.title("Filiera e tracciabilità end-to-end", anchor=False)
+    st.caption(f"Percorso completo EMA → AIFA / GU → Regione Campania → Centri → Piani / Erogazioni / Follow-up · Area: {selected_area}")
+
+    df_fil, _ = cached_query(
+        f"SELECT * FROM V_FILIERA_FARMACO WHERE 1=1 {area_sql} ORDER BY spesa_totale_euro DESC, principio_attivo ASC",
+        f"SELECT * FROM V_FILIERA_FARMACO WHERE 1=1 {area_sql} ORDER BY spesa_totale_euro DESC, principio_attivo ASC",
+    )
+
+    with st.grid(4, gap="medium"):
+        st.metric("Principi a catalogo", f"{len(df_fil):,}", border=True)
+        st.metric("Determinati AIFA", f"{int((df_fil['num_determine_aifa'] > 0).sum()):,}", border=True)
+        st.metric("Recepiti in Regione", f"{int((df_fil['num_atti_regionali'] > 0).sum()):,}", border=True)
+        st.metric("In uso clinico", f"{int(((df_fil['num_piani'] > 0) | (df_fil['num_erogazioni'] > 0)).sum()):,}", border=True)
+
+    with st.container(border=True):
+        st.subheader("Esplora tutti i passaggi di un principio attivo")
+        pa_list = df_fil["principio_attivo"].tolist()
+        def_idx = pa_list.index("ibrutinib") if "ibrutinib" in pa_list else 0
+        sel_pa = st.selectbox("Seleziona principio attivo", pa_list, index=def_idx)
+        row_pa = df_fil.loc[df_fil["principio_attivo"] == sel_pa].iloc[0]
+        st.markdown(
+            f"**Stato filiera:** `{row_pa['stato_filiera']}` · **Medicinale:** `{row_pa['medicinale'] or 'N/D'}` · "
+            f"**ATC:** `{row_pa['codice_atc'] or 'N/D'}` · **Spesa erogata:** € {float(row_pa['spesa_totale_euro']):,.2f}"
+        )
+        tappe_df = [
+            {"Tappa": "1. EMA (UE)", "Data": row_pa["data_decisione_ce"] or row_pa["data_parere_chmp"], "Esito / Stato": row_pa["esito_ema"] or "Assente"},
+            {"Tappa": "2. AIFA & Gazzetta Ufficiale", "Data": row_pa["prima_gu_data"] or row_pa["prima_data_determina"], "Esito / Stato": row_pa["esito_aifa"] or "Non valutato"},
+            {"Tappa": "3. Recepimento Regione Campania", "Data": row_pa["prima_data_atto"], "Esito / Stato": f"{int(row_pa['num_atti_regionali'])} atti regionali"},
+            {"Tappa": "4. Confezioni AIC & Registri", "Data": "-", "Esito / Stato": f"{int(row_pa['num_confezioni_aic'])} AIC · {int(row_pa['num_registri_aifa'])} registri"},
+            {"Tappa": "5. Centri Ospedalieri Attivi", "Data": "-", "Esito / Stato": f"{int(row_pa['num_strutture_attive'])} strutture attive"},
+            {"Tappa": "6. Piani, Prescrizioni & Erogazioni", "Data": "-", "Esito / Stato": f"{int(row_pa['num_piani'])} piani · {int(row_pa['num_erogazioni'])} erogazioni"},
+            {"Tappa": "7. Visite di Follow-up", "Data": "-", "Esito / Stato": f"{int(row_pa['num_visite_followup'])} visite"},
+        ]
+        st.dataframe(tappe_df, hide_index=True, width="stretch")
+
+    with st.container(border=True):
+        st.subheader("Matrice completa della filiera (156 principi attivi)")
+        st.dataframe(
+            df_fil[["principio_attivo", "medicinale", "stato_filiera", "esito_ema", "esito_aifa", "num_atti_regionali", "num_strutture_attive", "num_piani", "num_erogazioni", "spesa_totale_euro"]],
+            hide_index=True,
+            width="stretch",
+        )
 
 # =============================================================================
 # 2. SPESA E FARMACI

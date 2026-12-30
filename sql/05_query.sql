@@ -102,6 +102,136 @@ SELECT ar_atto.id_atto,
  WHERE ar_atto.data_atto IS NOT NULL
    AND det.gu_data IS NOT NULL;
 
+-- Vista 4: Filiera end-to-end del Farmaco (EMA -> AIFA/GU -> Regione -> Centri -> Clinica)
+CREATE OR REPLACE VIEW V_FILIERA_FARMACO AS
+WITH ue_agg AS (
+    SELECT principio_attivo,
+           COUNT(*) AS num_procedure_ema,
+           MIN(medicinale) AS medicinale_ema,
+           MIN(data_parere_chmp) AS data_parere_chmp,
+           MIN(data_decisione_ce) AS data_decisione_ce,
+           CASE
+               WHEN SUM(CASE WHEN esito_parere = 'Positivo' THEN 1 ELSE 0 END) > 0 THEN 'Positivo'
+               ELSE MAX(esito_parere)
+           END AS esito_ema
+      FROM AUTORIZZAZIONE_UE
+     GROUP BY principio_attivo
+),
+det_agg AS (
+    SELECT dp.principio_attivo,
+           COUNT(DISTINCT d.id_determina) AS num_determine_aifa,
+           MIN(dp.medicinale) AS medicinale_aifa,
+           MIN(d.data_determina) AS prima_data_determina,
+           MIN(d.gu_data) AS prima_gu_data,
+           CASE
+               WHEN SUM(CASE WHEN d.esito = 'Ammesso alla rimborsabilità' THEN 1 ELSE 0 END) > 0
+               THEN 'Ammesso alla rimborsabilità'
+               ELSE MAX(d.esito)
+           END AS esito_aifa
+      FROM DETERMINA_PRINCIPIO dp
+      JOIN DETERMINA_AIFA d ON d.id_determina = dp.id_determina
+     GROUP BY dp.principio_attivo
+),
+atti_unione AS (
+    SELECT dp.principio_attivo, a.id_atto, a.data_atto
+      FROM ATTO_REGIONALE a
+      JOIN DETERMINA_PRINCIPIO dp ON dp.id_determina = a.id_determina_recepita
+    UNION
+    SELECT ar.principio_attivo, a.id_atto, a.data_atto
+      FROM AUTORIZZAZIONE_REGIONALE ar
+      JOIN ATTO_REGIONALE a ON a.id_atto = ar.id_atto
+),
+atti_agg AS (
+    SELECT principio_attivo,
+           COUNT(DISTINCT id_atto) AS num_atti_regionali,
+           MIN(data_atto) AS prima_data_atto
+      FROM atti_unione
+     GROUP BY principio_attivo
+),
+ind_agg AS (
+    SELECT principio_attivo,
+           MIN(area_terapeutica) AS area_terapeutica,
+           COUNT(*) AS num_indicazioni,
+           COUNT(DISTINCT codice_registro) AS num_registri_aifa
+      FROM INDICAZIONE
+     GROUP BY principio_attivo
+),
+aic_agg AS (
+    SELECT principio_attivo,
+           MIN(medicinale) AS medicinale_aic,
+           COUNT(*) AS num_confezioni_aic
+      FROM FARMACO
+     GROUP BY principio_attivo
+),
+aut_agg AS (
+    SELECT principio_attivo,
+           COUNT(DISTINCT CASE WHEN stato = 'ATTIVA' AND codice_struttura IS NOT NULL THEN codice_struttura END) AS num_strutture_attive,
+           COUNT(DISTINCT CASE WHEN codice_struttura IS NOT NULL THEN codice_struttura END) AS num_strutture_totali
+      FROM AUTORIZZAZIONE_REGIONALE
+     GROUP BY principio_attivo
+),
+pt_agg AS (
+    SELECT pt.principio_attivo,
+           COUNT(DISTINCT pt.codice_piano) AS num_piani,
+           COUNT(DISTINCT pt.codice_paziente) AS num_pazienti,
+           COUNT(DISTINCT pr.codice_prescrizione) AS num_prescrizioni,
+           COUNT(DISTINCT vf.codice_visita) AS num_visite_followup
+      FROM PIANO_TERAPEUTICO pt
+      LEFT JOIN PRESCRIZIONE pr    ON pr.codice_piano = pt.codice_piano
+      LEFT JOIN VISITA_FOLLOWUP vf ON vf.codice_piano = pt.codice_piano
+     GROUP BY pt.principio_attivo
+),
+er_agg AS (
+    SELECT f.principio_attivo,
+           COUNT(er.codice_erogazione) AS num_erogazioni,
+           ROUND(COALESCE(SUM(er.costo_euro), 0), 2) AS spesa_totale_euro
+      FROM FARMACO f
+      JOIN EROGAZIONE er ON er.codice_aic = f.codice_aic
+     GROUP BY f.principio_attivo
+)
+SELECT pa.principio_attivo,
+       pa.codice_atc,
+       COALESCE(aic.medicinale_aic, det.medicinale_aifa, ue.medicinale_ema) AS medicinale,
+       ind.area_terapeutica,
+       COALESCE(ue.num_procedure_ema, 0) AS num_procedure_ema,
+       ue.data_parere_chmp,
+       ue.esito_ema,
+       ue.data_decisione_ce,
+       COALESCE(det.num_determine_aifa, 0) AS num_determine_aifa,
+       det.esito_aifa,
+       det.prima_data_determina,
+       det.prima_gu_data,
+       COALESCE(atti.num_atti_regionali, 0) AS num_atti_regionali,
+       atti.prima_data_atto,
+       COALESCE(ind.num_indicazioni, 0) AS num_indicazioni,
+       COALESCE(ind.num_registri_aifa, 0) AS num_registri_aifa,
+       COALESCE(aic.num_confezioni_aic, 0) AS num_confezioni_aic,
+       COALESCE(aut.num_strutture_attive, 0) AS num_strutture_attive,
+       COALESCE(pt.num_piani, 0) AS num_piani,
+       COALESCE(pt.num_pazienti, 0) AS num_pazienti,
+       COALESCE(pt.num_prescrizioni, 0) AS num_prescrizioni,
+       COALESCE(er.num_erogazioni, 0) AS num_erogazioni,
+       COALESCE(er.spesa_totale_euro, 0) AS spesa_totale_euro,
+       COALESCE(pt.num_visite_followup, 0) AS num_visite_followup,
+       CASE
+           WHEN COALESCE(er.num_erogazioni, 0) > 0 OR COALESCE(pt.num_piani, 0) > 0 THEN 'In uso clinico'
+           WHEN COALESCE(aut.num_strutture_attive, 0) > 0 THEN 'Centri autorizzati (nessun piano)'
+           WHEN COALESCE(atti.num_atti_regionali, 0) > 0 THEN 'Recepito in Regione (senza centri attivi)'
+           WHEN det.esito_aifa = 'Ammesso alla rimborsabilità' THEN 'Ammesso AIFA (attesa recepimento)'
+           WHEN det.esito_aifa = 'Non ammesso alla rimborsabilità' THEN 'Non rimborsabile SSN (bocciato AIFA)'
+           WHEN COALESCE(ue.num_procedure_ema, 0) > 0 THEN 'Solo valutazione EMA'
+           ELSE 'Censito (senza iter EMA/AIFA)'
+       END AS stato_filiera
+  FROM PRINCIPIO_ATTIVO pa
+  LEFT JOIN ue_agg   ue   ON ue.principio_attivo   = pa.principio_attivo
+  LEFT JOIN det_agg  det  ON det.principio_attivo  = pa.principio_attivo
+  LEFT JOIN atti_agg atti ON atti.principio_attivo = pa.principio_attivo
+  LEFT JOIN ind_agg  ind  ON ind.principio_attivo  = pa.principio_attivo
+  LEFT JOIN aic_agg  aic  ON aic.principio_attivo  = pa.principio_attivo
+  LEFT JOIN aut_agg  aut  ON aut.principio_attivo  = pa.principio_attivo
+  LEFT JOIN pt_agg   pt   ON pt.principio_attivo   = pa.principio_attivo
+  LEFT JOIN er_agg   er   ON er.principio_attivo   = pa.principio_attivo;
+
 -- -----------------------------------------------------------------------------
 -- QUERY 1A: Confronto ASL di residenza per pazienti in terapia e spesa media
 -- -----------------------------------------------------------------------------

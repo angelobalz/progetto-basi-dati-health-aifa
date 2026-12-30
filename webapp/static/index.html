@@ -38,6 +38,12 @@
             </button>
           </li>
           <li>
+            <button type="button" class="nav-item" data-view="filiera">
+              <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.75"><circle cx="5" cy="6" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="18" r="2"/><path d="M6.7 7.3l3.6 3.4M13.7 13.3l3.6 3.4" stroke-linecap="round"/></svg>
+              <span>Filiera e tracciabilità</span>
+            </button>
+          </li>
+          <li>
             <button type="button" class="nav-item" data-view="spending">
               <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M3 3v18h18"/><path d="M7 14l4-4 4 3 5-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
               <span>Spesa e farmaci</span>
@@ -129,9 +135,11 @@
         <div class="ai-panel-title-wrap">
           <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
           <span class="ai-panel-title">Assistente SQL automatico</span>
-          <span class="badge badge-neutral">Sola lettura</span>
+          <span id="ai-engine-badge" class="badge badge-ok">Rilevamento LLM...</span>
+          <span class="badge badge-neutral">Sola lettura · No LIMIT</span>
         </div>
         <div class="ai-panel-actions">
+          <button type="button" id="ai-open-config-btn" class="btn btn-ghost" title="Configura Gemini API Key o Ollama locale">Motore LLM</button>
           <button type="button" id="ai-export-btn" class="btn btn-ghost hidden">Esporta CSV</button>
           <button type="button" id="ai-close-panel-btn" class="icon-btn" aria-label="Riduci pannello assistente">
             <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12" stroke-linecap="round"/></svg>
@@ -150,9 +158,12 @@
         id="ai-spotlight-input"
         type="text"
         autocomplete="off"
-        placeholder="Chiedi ai dati in italiano (es. Quali piani scadono entro 30 giorni?)…"
+        placeholder="Chiedi ai dati in italiano (es. Quanti pazienti sono in cura al Cardarelli con Imbruvica?)…"
       />
       <kbd class="kbd-hint" aria-hidden="true">Ctrl K</kbd>
+      <button type="button" id="ai-bar-config-btn" class="icon-btn" aria-label="Configura motore LLM" title="Configura Gemini o Ollama">
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+      </button>
       <button type="button" id="ai-toggle-panel-btn" class="btn btn-ghost" aria-expanded="false" aria-controls="ai-panel">
         Suggerimenti
       </button>
@@ -160,8 +171,52 @@
     </form>
   </section>
 
+  <!-- Dialog Configurazione Motore LLM (Gemini + Ollama) -->
+  <dialog id="llm-config-dialog" class="modal-dialog" closedby="any" aria-labelledby="llm-config-title">
+    <div class="drawer-shell">
+      <div class="drawer-header">
+        <div>
+          <p class="drawer-kicker">Text-to-SQL · Sola lettura</p>
+          <h1 id="llm-config-title" class="drawer-title">Configurazione Motore LLM</h1>
+        </div>
+        <button type="button" id="llm-config-close-btn" class="icon-btn" aria-label="Chiudi configurazione LLM">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <form id="llm-config-form" class="drawer-body">
+        <div id="llm-status-banner" class="sim-result ok" style="margin-top:0"></div>
+        <div class="field">
+          <label for="cfg-provider">Modalità selezione motore</label>
+          <select id="cfg-provider" class="select-control">
+            <option value="Auto">Auto (Gemini API se configurata → altrimenti Ollama locale)</option>
+            <option value="Gemini">Solo Google Gemini API</option>
+            <option value="Ollama">Solo Ollama locale (offline sul Mac)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="cfg-gemini-key">Gemini API Key (opzionale, salvata solo in .env locale)</label>
+          <input id="cfg-gemini-key" type="password" class="input-control mono" placeholder="AIzaSy... (lascia vuoto per mantenere l'attuale o usare Ollama)" autocomplete="off" />
+        </div>
+        <div class="grid-2">
+          <div class="field">
+            <label for="cfg-gemini-model">Modello Gemini</label>
+            <input id="cfg-gemini-model" type="text" class="input-control mono" value="gemini-2.5-flash" />
+          </div>
+          <div class="field">
+            <label for="cfg-ollama-model">Modello Ollama locale</label>
+            <select id="cfg-ollama-model" class="select-control"></select>
+          </div>
+        </div>
+        <div style="display:flex;justify-content:flex-end;gap:0.5rem;margin-top:0.25rem">
+          <button type="button" id="llm-config-cancel-btn" class="btn btn-secondary">Annulla</button>
+          <button type="submit" class="btn btn-primary">Salva configurazione</button>
+        </div>
+      </form>
+    </div>
+  </dialog>
+
   <!-- Drawer Laterale Destro per Dettagli (Struttura, Principio, Delibera, Paziente) -->
-  <dialog id="detail-drawer" class="drawer-dialog" aria-labelledby="drawer-title">
+  <dialog id="detail-drawer" class="drawer-dialog" closedby="any" aria-labelledby="drawer-title">
     <div class="drawer-shell">
       <div class="drawer-header">
         <div>
@@ -177,7 +232,7 @@
   </dialog>
 
   <!-- Mobile Navigation Drawer -->
-  <dialog id="mobile-nav-dialog" class="mobile-drawer" aria-label="Menu di navigazione mobile">
+  <dialog id="mobile-nav-dialog" class="mobile-drawer" closedby="any" aria-label="Menu di navigazione mobile">
     <div class="drawer-header">
       <span class="brand-title">Osservatorio AIFA</span>
       <button type="button" id="mobile-nav-close" class="icon-btn" aria-label="Chiudi menu">
@@ -186,6 +241,7 @@
     </div>
     <ul class="nav-list mobile-nav-list" role="list">
       <li><button type="button" class="nav-item" data-view="overview">Panoramica</button></li>
+      <li><button type="button" class="nav-item" data-view="filiera">Filiera e tracciabilità</button></li>
       <li><button type="button" class="nav-item" data-view="spending">Spesa e farmaci</button></li>
       <li><button type="button" class="nav-item" data-view="compliance">Conformità e scadenze</button></li>
       <li><button type="button" class="nav-item" data-view="regulatory">Regolatorio e simulatore</button></li>

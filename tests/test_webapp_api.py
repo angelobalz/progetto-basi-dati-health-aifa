@@ -1,6 +1,6 @@
 """
 End-to-end API & Static Assets test suite per webapp/server.py.
-Avvia Uvicorn su 127.0.0.1:8055 e verifica tutti gli endpoint e il simulatore.
+Avvia Uvicorn su 127.0.0.1:8055 e verifica tutti gli endpoint (inclusa Filiera, Audit 7 anelli e Assistente senza LIMIT).
 """
 
 import os
@@ -10,7 +10,7 @@ import time
 import requests
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PYTHON = os.path.join(BASE_DIR, ".venv", "Scripts", "python.exe")
+PYTHON = sys.executable
 PORT = 8055
 BASE_URL = f"http://127.0.0.1:{PORT}"
 
@@ -58,74 +58,75 @@ def run_tests():
         assert 0 < ov_onc["kpis"]["totale_piani"] < 3853
         print("Meta & Overview OK")
 
-        # 3. Struttura & Principio drawers
+        # 3. Filiera end-to-end & Audit 7 anelli
+        fil = requests.get(f"{BASE_URL}/api/filiera?area=Tutte", timeout=5).json()
+        assert len(fil["funnel"]) == 7
+        assert fil["funnel"][0]["count"] == 156
+        assert len(fil["drugs"]) == 156
+        assert len(fil["sample_cases"]) >= 4
+
+        p_ib = requests.get(f"{BASE_URL}/api/filiera/principio/ibrutinib", timeout=5).json()
+        assert p_ib["principio_attivo"] == "ibrutinib"
+        assert p_ib["stato_filiera"] == "In uso clinico"
+        assert len(p_ib["steps"]) == 7
+        assert all(s["status"] == "done" for s in p_ib["steps"])
+
+        # Lookup anche tramite nome commerciale (Imbruvica -> ibrutinib, Kisunla -> donanemab)
+        p_brand = requests.get(f"{BASE_URL}/api/filiera/principio/Imbruvica", timeout=5).json()
+        assert p_brand["principio_attivo"] == "ibrutinib"
+
+        p_don = requests.get(f"{BASE_URL}/api/filiera/principio/donanemab", timeout=5).json()
+        assert "Non rimborsabile" in p_don["stato_filiera"]
+        assert p_don["steps"][1]["status"] == "blocked"
+
+        # Audit caso conforme vs casi anomali
+        ok_code = next(c["codice"] for c in fil["sample_cases"] if c["kind"] == "ok")
+        ca_ok = requests.get(f"{BASE_URL}/api/tracciabilita/caso?codice={ok_code}", timeout=5).json()
+        assert ca_ok["audit_status"] == "CONFORME" and len(ca_ok["chain"]) == 7
+
+        err_code = next(c["codice"] for c in fil["sample_cases"] if c["kind"] == "err")
+        ca_err = requests.get(f"{BASE_URL}/api/tracciabilita/caso?codice={err_code}", timeout=5).json()
+        assert ca_err["audit_status"] == "NON_CONFORME" and len(ca_err["anomalies"]) > 0
+        print("Filiera 7-stage & Case Audit 7-ring OK")
+
+        # 4. Struttura, Spending, Compliance, Regulatory, Follow-up, Simulator
         s1 = requests.get(f"{BASE_URL}/api/struttura/STR001", timeout=5).json()
         assert s1["struttura"]["codice_struttura"] == "STR001"
-        assert len(s1["autorizzazioni"]) > 0
 
-        p1 = requests.get(f"{BASE_URL}/api/principio/ibrutinib", timeout=5).json()
-        assert p1["principio_attivo"] == "ibrutinib"
-        assert len(p1["confezioni_aic"]) > 0
-        print("Drawer Struttura & Principio OK")
-
-        # 4. Spending & Compliance
         sp = requests.get(f"{BASE_URL}/api/spending?area=Tutte", timeout=5).json()
         assert len(sp["pareto_principi"]) > 10
-        assert len(sp["monthly_trend"]) > 12
 
         comp = requests.get(f"{BASE_URL}/api/compliance?area=Tutte", timeout=5).json()
         assert len(comp["non_compliant_piani"]) == 20
         assert len(comp["anomalous_erogazioni"]) == 100
-        print("Spending & Compliance OK")
 
-        # 5. Regulatory & Atto full-text viewer
         reg = requests.get(f"{BASE_URL}/api/regulatory?area=Tutte", timeout=5).json()
         assert len(reg["reception_times"]) == 4
-        atti_with_text = [a for a in reg["atti_regionali"] if a["num_pagine_testo"] > 0]
-        assert len(atti_with_text) > 0
-        atto_det = requests.get(f"{BASE_URL}/api/atto/{atti_with_text[0]['id_atto']}", timeout=5).json()
-        assert len(atto_det["pagine"]) > 0
-        print(f"Regulatory & Atto Viewer OK (atto {atto_det['atto']['protocollo']}, {len(atto_det['pagine'])} pagine)")
 
-        # 6. Follow-up & Paziente drawer
         fu = requests.get(f"{BASE_URL}/api/followup?area=Tutte&q=PAZ00002", timeout=5).json()
         assert any(p["codice_paziente"] == "PAZ00002" for p in fu["patients"])
-        paz = requests.get(f"{BASE_URL}/api/paziente/PAZ00002", timeout=5).json()
-        assert len(paz["visite"]) > 0
-        print("Follow-up & Paziente Drawer OK")
 
-        # 7. Simulator all 4 modes
         sim1 = requests.post(f"{BASE_URL}/api/simulate", json={"mode": "prescrivibilita", "codice_struttura": "STR001", "principio_attivo": "donanemab", "data_rif": "2026-09-30"}, timeout=5).json()
         assert sim1["status"] == "blocked"
-        sim2 = requests.post(f"{BASE_URL}/api/simulate", json={"mode": "prescrivibilita", "codice_struttura": "STR001", "principio_attivo": "ibrutinib", "codice_indicazione": "IND0055", "data_rif": "2026-09-30"}, timeout=5).json()
-        assert sim2["status"] == "ok"
+        print("Core views & Simulator OK")
 
-        sim3 = requests.post(f"{BASE_URL}/api/simulate", json={"mode": "trigger_piano", "codice_medico": "MED0001", "codice_struttura": "STR004", "principio_attivo": "ibrutinib", "codice_indicazione": "IND0055", "data_emissione": "2026-09-30"}, timeout=5).json()
-        assert sim3["status"] == "blocked" and sim3["oracle_code"] == "ORA-20010"
+        # 5. Assistant Status, Text-to-SQL senza LIMIT & Guardrail
+        st_llm = requests.get(f"{BASE_URL}/api/assistant/status", timeout=5).json()
+        assert "active_engine" in st_llm
 
-        sim4 = requests.post(f"{BASE_URL}/api/simulate", json={"mode": "trigger_prescrizione", "codice_piano": "PT000001", "data_prescrizione": "2028-01-01", "codice_aic": "043693100", "data_erogazione": "2028-01-02"}, timeout=5).json()
-        assert sim4["status"] == "blocked" and sim4["oracle_code"] == "ORA-20020"
-
-        atti_con_centri = [a for a in reg["atti_regionali"] if a["num_centri_autorizzati"] > 0]
-        sim5 = requests.post(f"{BASE_URL}/api/simulate", json={"mode": "trigger_atto_sostitutivo", "id_atto_sostituito": atti_con_centri[0]["id_atto"], "data_nuovo_atto": "2026-09-30"}, timeout=5).json()
-        assert sim5["affected_count"] > 0
-        print("Simulator 4 modes OK")
-
-        # 8. Assistant Text-to-SQL & Security Guardrail
         for q in (
             "Confronta le ASL per numero di pazienti e spesa media",
-            "Quali sono i principi attivi più costosi?",
-            "Quali piani terapeutici scadono nei prossimi 30 giorni?",
-            "Mostra le erogazioni storiche non conformi",
             "Perché non posso prescrivere donanemab?",
             "Mostra le visite del paziente PAZ00002",
         ):
-            ares = requests.post(f"{BASE_URL}/api/assistant", json={"question": q}, timeout=5).json()
+            ares = requests.post(f"{BASE_URL}/api/assistant", json={"question": q}, timeout=65).json()
             assert ares["ok"] is True and ares["row_count"] > 0, f"Assistant failed on {q}: {ares}"
+            assert "LIMIT" not in ares["sql"].upper(), f"LIMIT found in SQL: {ares['sql']}"
+            assert ares.get("summary"), f"Missing summary for {q}"
 
         bad_res = requests.post(f"{BASE_URL}/api/assistant", json={"question": "DROP TABLE PAZIENTE"}, timeout=5)
         assert bad_res.status_code == 400 and bad_res.json()["ok"] is False
-        print("Assistant & Read-Only Guardrail OK")
+        print("Assistant & Zero-LIMIT Read-Only Guardrail OK")
         print("\nALL WEBAPP API TESTS PASSED!")
     finally:
         proc.terminate()

@@ -944,9 +944,337 @@ dialog.drawer-dialog {
   box-shadow: var(--shadow-float);
 }
 
+dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+dialog.modal-dialog {
+  margin: auto;
+  padding: 0;
+  width: min(560px, calc(100vw - 2rem));
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-xl);
+  background-color: var(--surface-card);
+  color: var(--text-body);
+  box-shadow: var(--shadow-float);
+}
+
 dialog.drawer-dialog::backdrop,
-dialog.mobile-drawer::backdrop {
-  background: rgba(0, 0, 0, 0.55);
+dialog.mobile-drawer::backdrop,
+dialog.modal-dialog::backdrop {
+  background: rgba(0, 0, 0, 0.58);
+}
+
+/* AI Summary Callout */
+.ai-summary-box {
+  background-color: var(--surface-inset);
+  border: 1px solid var(--border-default);
+  border-left: 3px solid var(--accent-default);
+  border-radius: var(--radius-md);
+  padding: 0.65rem 0.85rem;
+  font-size: 0.84rem;
+  color: var(--text-primary);
+  line-height: 1.5;
+}
+
+/* Filiera & Tracciabilità — Funnel, Stepper Timeline & 7-Ring Case Audit */
+.funnel-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 0.6rem;
+}
+
+.funnel-step {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.35rem;
+  padding: 0.75rem 0.8rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-default);
+  background-color: var(--surface-card);
+  color: var(--text-body);
+  text-align: left;
+  cursor: pointer;
+  font-family: var(--font-body);
+  transition: border-color 150ms ease, background-color 150ms ease, transform 150ms ease;
+}
+
+.funnel-step:hover {
+  border-color: var(--border-strong);
+  background-color: var(--surface-elevated);
+}
+
+.funnel-step.active {
+  border-color: var(--accent-default);
+  background-color: var(--accent-subtle);
+}
+
+.funnel-step-num {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.funnel-step-val {
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
+}
+
+.funnel-step-bar {
+  height: 4px;
+  width: 100%;
+  border-radius: 99px;
+  background-color: var(--surface-inset);
+  overflow: hidden;
+}
+
+.funnel-step-bar > span {
+  display: block;
+  height: 100%;
+  background-color: var(--accent-default);
+  border-radius: 99px;
+}
+
+.status-pills-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.status-pill-btn {
+  border: 1px solid var(--border-default);
+  background-color: var(--surface-inset);
+  color: var(--text-body);
+  border-radius: 999px;
+  padding: 0.25rem 0.7rem;
+  font-family: var(--font-body);
+  font-size: 0.76rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: border-color 150ms ease, background-color 150ms ease, color 150ms ease;
+}
+
+.status-pill-btn:hover {
+  border-color: var(--border-strong);
+  color: var(--text-primary);
+}
+
+.status-pill-btn.active {
+  border-color: var(--accent-default);
+  background-color: var(--accent-subtle);
+  color: var(--text-primary);
+}
+
+.filiera-workspace {
+  display: grid;
+  grid-template-columns: minmax(290px, 0.9fr) minmax(0, 1.8fr);
+  gap: 1rem;
+  align-items: start;
+}
+
+.drug-selector-list {
+  max-height: 680px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding-right: 0.2rem;
+}
+
+.drug-item-btn {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 0.6rem 0.75rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-default);
+  background-color: var(--surface-inset);
+  color: var(--text-body);
+  text-align: left;
+  font-family: var(--font-body);
+  cursor: pointer;
+  transition: border-color 150ms ease, background-color 150ms ease;
+}
+
+.drug-item-btn:hover {
+  background-color: var(--surface-elevated);
+  border-color: var(--border-strong);
+}
+
+.drug-item-btn.active {
+  background-color: var(--accent-subtle);
+  border-color: var(--accent-default);
+}
+
+.drug-item-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  width: 100%;
+}
+
+.drug-item-name {
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: var(--text-primary);
+}
+
+.drug-item-sub {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  width: 100%;
+  font-size: 0.74rem;
+  color: var(--text-muted);
+}
+
+/* Vertical Stepper Timeline */
+.lifecycle-timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.timeline-node {
+  position: relative;
+  display: grid;
+  grid-template-columns: 2rem minmax(0, 1fr);
+  gap: 0.8rem;
+}
+
+.timeline-node:not(:last-child)::before {
+  content: "";
+  position: absolute;
+  left: 0.96rem;
+  top: 2rem;
+  bottom: -0.9rem;
+  width: 2px;
+  background-color: var(--border-strong);
+}
+
+.timeline-node.status-done:not(:last-child)::before {
+  background-color: var(--ok-border);
+}
+
+.timeline-node.status-blocked:not(:last-child)::before,
+.timeline-node.status-skipped:not(:last-child)::before {
+  border-left: 2px dashed var(--border-default);
+  background: transparent;
+}
+
+.timeline-marker {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 600;
+  background-color: var(--surface-inset);
+  border: 2px solid var(--border-strong);
+  color: var(--text-muted);
+  z-index: 1;
+}
+
+.timeline-node.status-done .timeline-marker,
+.timeline-node.status-ok .timeline-marker {
+  background-color: var(--ok-bg);
+  border-color: var(--ok-text);
+  color: var(--ok-text);
+}
+
+.timeline-node.status-blocked .timeline-marker,
+.timeline-node.status-error .timeline-marker {
+  background-color: var(--err-bg);
+  border-color: var(--err-text);
+  color: var(--err-text);
+}
+
+.timeline-node.status-pending .timeline-marker,
+.timeline-node.status-warn .timeline-marker {
+  background-color: var(--warn-bg);
+  border-color: var(--warn-text);
+  color: var(--warn-text);
+}
+
+.timeline-card {
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-lg);
+  background-color: var(--surface-inset);
+  padding: 0.8rem 0.95rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.timeline-node.status-blocked .timeline-card,
+.timeline-node.status-error .timeline-card {
+  border-color: var(--err-border);
+  background-color: var(--err-bg);
+}
+
+.timeline-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.timeline-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.timeline-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.timeline-detail {
+  margin: 0;
+  font-size: 0.81rem;
+  color: var(--text-body);
+}
+
+@media (max-width: 1180px) {
+  .funnel-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .filiera-workspace {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 680px) {
+  .funnel-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 .drawer-shell {

@@ -11,10 +11,17 @@ const state = {
   complianceTab: "expiring",
   simMode: "prescrivibilita",
   lastAiResult: null,
+  filieraMode: "drug",
+  filieraSelectedDrug: "ibrutinib",
+  filieraStageFilter: "all",
+  filieraStatusFilter: "Tutti",
+  filieraCaseCode: "",
+  llmStatus: null,
 };
 
 const VIEW_LABELS = {
   overview: "Panoramica",
+  filiera: "Filiera e tracciabilità",
   spending: "Spesa e farmaci",
   compliance: "Conformità e scadenze",
   regulatory: "Regolatorio e simulatore",
@@ -24,11 +31,16 @@ const VIEW_LABELS = {
 const CONTEXT_CHIPS = {
   overview: [
     "Confronta le ASL per numero di pazienti e spesa media",
-    "Quali strutture hanno la spesa più alta?",
-    "Quanti pazienti stanno assumendo ibrutinib?",
+    "Qual è la struttura ospedaliera con la spesa più alta?",
+    "Quanti pazienti sono in cura al Cardarelli con Imbruvica?",
+  ],
+  filiera: [
+    "Mostrami tutti i passaggi della filiera del farmaco ibrutinib",
+    "Quali farmaci sono stati bocciati da AIFA e non sono rimborsabili?",
+    "Quali farmaci recepiti in Regione non hanno ancora centri attivi?",
   ],
   spending: [
-    "Quali sono i principi attivi più costosi?",
+    "Quali sono i 5 principi attivi più costosi?",
     "Qual è la spesa per area terapeutica?",
     "Quanti pazienti stanno assumendo darolutamide?",
   ],
@@ -39,13 +51,13 @@ const CONTEXT_CHIPS = {
   ],
   regulatory: [
     "Quanti giorni passano in media tra Gazzetta Ufficiale e atto regionale?",
-    "La nostra struttura è autorizzata a prescrivere darolutamide?",
+    "Quali strutture sono autorizzate a prescrivere darolutamide?",
     "Elenca gli atti regionali più recenti",
   ],
   followup: [
     "Mostra le visite di follow-up per scala clinica",
     "Mostra le visite del paziente PAZ00002",
-    "Il dott. X è abilitato al registro AIFA?",
+    "Quali medici sono abilitati ai registri AIFA?",
   ],
 };
 
@@ -207,16 +219,54 @@ function setActiveNav(view) {
 
 function renderStatusBadge(stato) {
   const s = String(stato || "");
-  if (s === "CONFORME" || s === "ATTIVA" || s === "Ammesso alla rimborsabilità" || s === "Positivo") {
+  if (
+    s === "CONFORME" ||
+    s === "ATTIVA" ||
+    s === "Ammesso alla rimborsabilità" ||
+    s === "Positivo" ||
+    s === "In uso clinico" ||
+    s === "Abilitata"
+  ) {
     return `<span class="badge badge-ok">${escapeHtml(s)}</span>`;
   }
-  if (s.includes("SCADUTO") || s.includes("PARZIALE") || s === "CHIUSA") {
+  if (
+    s.includes("SCADUTO") ||
+    s.includes("PARZIALE") ||
+    s === "CHIUSA" ||
+    s.includes("senza centri") ||
+    s.includes("nessun piano") ||
+    s.includes("attesa") ||
+    s.includes("Manca registro")
+  ) {
     return `<span class="badge badge-warn">${escapeHtml(s)}</span>`;
   }
-  if (s.includes("NON_CONFORME") || s.includes("Non ammesso") || s.includes("Negativo")) {
+  if (
+    s.includes("NON_CONFORME") ||
+    s.includes("Non ammesso") ||
+    s.includes("bocciato") ||
+    s.includes("Negativo") ||
+    s.includes("revocata") ||
+    s.includes("ritirata")
+  ) {
     return `<span class="badge badge-err">${escapeHtml(s)}</span>`;
   }
   return `<span class="badge badge-neutral">${escapeHtml(s)}</span>`;
+}
+
+function jumpToFilieraDrug(principio) {
+  if (drawerEl && drawerEl.open) drawerEl.close();
+  state.filieraMode = "drug";
+  state.filieraSelectedDrug = principio;
+  setActiveNav("filiera");
+  renderCurrentView();
+}
+
+function jumpToCaseAudit(codice) {
+  if (drawerEl && drawerEl.open) drawerEl.close();
+  state.filieraMode = "audit";
+  state.filieraCaseCode = codice;
+  setActiveNav("filiera");
+  renderCurrentView();
 }
 
 // --------------------------------------------------------------------------
@@ -306,81 +356,81 @@ async function openStrutturaDrawer(codice) {
 }
 
 async function openPrincipioDrawer(nome) {
-  openDrawer("Principio Attivo", nome, `<p class="page-subtitle">Caricamento dossier regolatorio...</p>`);
+  openDrawer("Principio Attivo", nome, `<p class="page-subtitle">Caricamento filiera regolatoria e clinica...</p>`);
   try {
     const data = await apiGet(`/api/principio/${encodeURIComponent(nome)}`);
+    const stepsHtml = (data.steps || []).map((st) => `
+      <li class="timeline-node status-${escapeHtml(st.status)}">
+        <div class="timeline-marker">${st.status === "done" ? "✓" : st.status === "blocked" ? "✕" : st.step}</div>
+        <div class="timeline-card">
+          <div class="timeline-head">
+            <h4 class="timeline-title">${st.step}. ${escapeHtml(st.title)}</h4>
+            <div class="timeline-badges">
+              ${st.lead_days !== null && st.lead_days !== undefined ? `<span class="badge badge-neutral mono">+${fmtInt(st.lead_days)} gg (${escapeHtml(st.lead_label)})</span>` : ""}
+              ${st.date ? `<span class="badge badge-neutral mono">${escapeHtml(st.date)}</span>` : ""}
+              ${renderStatusBadge(st.badge)}
+            </div>
+          </div>
+          <p class="timeline-detail">${escapeHtml(st.detail)}</p>
+        </div>
+      </li>
+    `).join("");
+
     openDrawer(
-      `Dossier Regolatorio · ATC ${data.codice_atc || "N/D"}`,
+      `Filiera Farmaco · ATC ${data.codice_atc || "N/D"} · ${data.medicinale || ""}`,
       data.principio_attivo,
       `
+      <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem">
+        <div>${renderStatusBadge(data.stato_filiera || "Censito")}</div>
+        <button type="button" id="drawer-open-filiera-btn" class="btn btn-primary">Apri vista Filiera completa →</button>
+      </div>
+
       <div class="grid-2">
         <div class="kpi-card">
           <p class="kpi-label">Spesa regionale erogata</p>
           <p class="kpi-value">${fmtCompactEuro(data.spesa.spesa_totale)}</p>
-          <p class="kpi-meta">${fmtInt(data.spesa.erogazioni)} erogazioni registrate</p>
+          <p class="kpi-meta">${fmtInt(data.spesa.erogazioni)} erogazioni · ${fmtInt(data.utilizzo_clinico ? data.utilizzo_clinico.num_piani : 0)} piani</p>
         </div>
         <div class="kpi-card">
           <p class="kpi-label">Centri autorizzati attivi</p>
           <p class="kpi-value">${fmtInt(data.strutture_autorizzate)}</p>
-          <p class="kpi-meta">${fmtInt(data.confezioni_aic.length)} confezioni AIC · ${fmtInt(data.indicazioni.length)} indicazioni</p>
+          <p class="kpi-meta">${fmtInt((data.atti_regionali || []).length)} atti regionali · ${fmtInt(data.confezioni_aic.length)} AIC</p>
         </div>
       </div>
 
       <section>
-        <h3 class="card-title" style="margin-bottom:0.5rem">Determine AIFA (${data.determine_aifa.length})</h3>
-        <div class="table-wrap">
-          <table class="data-table">
-            <thead><tr><th>Determina</th><th>Data</th><th>Provvedimento</th><th>Esito</th></tr></thead>
-            <tbody>
-              ${data.determine_aifa.map((d) => `
-                <tr>
-                  <td class="mono">${escapeHtml(d.numero_determina || "CSE (No num.)")}</td>
-                  <td class="mono">${escapeHtml(d.data_determina)}</td>
-                  <td>${escapeHtml(d.tipo_provvedimento)}</td>
-                  <td>${renderStatusBadge(d.esito)}</td>
-                </tr>`).join("") || '<tr><td colspan="4">Nessuna determina</td></tr>'}
-            </tbody>
-          </table>
-        </div>
+        <h3 class="card-title" style="margin-bottom:0.65rem">Percorso completo in 7 tappe (EMA → Paziente)</h3>
+        <ol class="lifecycle-timeline">${stepsHtml}</ol>
       </section>
 
+      ${(data.atti_regionali || []).length ? `
       <section>
-        <h3 class="card-title" style="margin-bottom:0.5rem">Autorizzazioni UE (EMA)</h3>
-        <div class="table-wrap">
+        <h3 class="card-title" style="margin-bottom:0.5rem">Atti Regionali di recepimento (${data.atti_regionali.length})</h3>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Atti regionali del farmaco">
           <table class="data-table">
-            <thead><tr><th>Procedura EMA</th><th>Medicinale</th><th>Decisione CE</th><th>Esito</th></tr></thead>
+            <thead><tr><th>Protocollo</th><th>Data</th><th>Giorni da GU</th><th>Centri</th></tr></thead>
             <tbody>
-              ${data.autorizzazioni_ue.map((u) => `
+              ${data.atti_regionali.map((a) => `
                 <tr>
-                  <td class="mono">${escapeHtml(u.numero_procedura_ema)}</td>
-                  <td>${escapeHtml(u.medicinale)}</td>
-                  <td class="mono">${escapeHtml(u.data_decisione_ce || "-")}</td>
-                  <td>${renderStatusBadge(u.esito_parere)}</td>
-                </tr>`).join("") || '<tr><td colspan="4">Nessuna procedura EMA</td></tr>'}
+                  <td class="mono"><button type="button" class="row-link-btn" data-dr-atto="${a.id_atto}">${escapeHtml(a.protocollo || "Nota #" + a.id_atto)}</button></td>
+                  <td class="mono">${escapeHtml(a.data_atto || "-")}</td>
+                  <td class="mono">${a.giorni_da_gu !== null && a.giorni_da_gu !== undefined ? `${a.giorni_da_gu} gg` : "-"}</td>
+                  <td class="mono">${fmtInt(a.centri_per_farmaco)}</td>
+                </tr>`).join("")}
             </tbody>
           </table>
         </div>
-      </section>
-
-      <section>
-        <h3 class="card-title" style="margin-bottom:0.5rem">Confezioni AIC (${data.confezioni_aic.length})</h3>
-        <div class="table-wrap">
-          <table class="data-table">
-            <thead><tr><th>AIC</th><th>Medicinale</th><th>Confezione</th><th>Classe</th></tr></thead>
-            <tbody>
-              ${data.confezioni_aic.map((c) => `
-                <tr>
-                  <td class="mono">${escapeHtml(c.codice_aic)}</td>
-                  <td>${escapeHtml(c.medicinale)}</td>
-                  <td>${escapeHtml(c.confezione)}</td>
-                  <td><span class="badge badge-neutral">${escapeHtml(c.classe)}</span></td>
-                </tr>`).join("") || '<tr><td colspan="4">Nessuna confezione AIC</td></tr>'}
-            </tbody>
-          </table>
-        </div>
-      </section>
+      </section>` : ""}
       `
     );
+
+    const filBtn = document.getElementById("drawer-open-filiera-btn");
+    if (filBtn) {
+      filBtn.addEventListener("click", () => jumpToFilieraDrug(data.principio_attivo));
+    }
+    drawerBody.querySelectorAll("[data-dr-atto]").forEach((b) => {
+      b.addEventListener("click", () => openAttoDrawer(Number(b.getAttribute("data-dr-atto"))));
+    });
   } catch (err) {
     openDrawer("Errore", nome, `<p>${escapeHtml(err.message)}</p>`);
   }
@@ -487,15 +537,15 @@ async function openPazienteDrawer(codice) {
       </section>
 
       <section>
-        <h3 class="card-title" style="margin-bottom:0.5rem">Piani terapeutici</h3>
-        <div class="table-wrap">
+        <h3 class="card-title" style="margin-bottom:0.5rem">Piani terapeutici (clicca sul codice PT per l'audit a 7 anelli)</h3>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Piani terapeutici del paziente">
           <table class="data-table">
             <thead><tr><th>Piano</th><th>Principio attivo</th><th>Struttura</th><th>Validità</th><th>Stato</th></tr></thead>
             <tbody>
               ${data.piani.map((p) => `
                 <tr>
-                  <td class="mono">${escapeHtml(p.codice_piano)}</td>
-                  <td>${escapeHtml(p.principio_attivo)}</td>
+                  <td class="mono"><button type="button" class="row-link-btn" data-dr-audit="${escapeHtml(p.codice_piano)}">${escapeHtml(p.codice_piano)}</button></td>
+                  <td><button type="button" class="row-link-btn" data-dr-drug="${escapeHtml(p.principio_attivo)}">${escapeHtml(p.principio_attivo)}</button></td>
                   <td>${escapeHtml(p.struttura_denominazione)}</td>
                   <td class="mono">${escapeHtml(p.data_emissione)} → ${escapeHtml(p.data_scadenza)}</td>
                   <td>${renderStatusBadge(p.stato_conformita)}</td>
@@ -530,6 +580,13 @@ async function openPazienteDrawer(codice) {
       </section>
       `
     );
+
+    drawerBody.querySelectorAll("[data-dr-audit]").forEach((b) => {
+      b.addEventListener("click", () => jumpToCaseAudit(b.getAttribute("data-dr-audit")));
+    });
+    drawerBody.querySelectorAll("[data-dr-drug]").forEach((b) => {
+      b.addEventListener("click", () => jumpToFilieraDrug(b.getAttribute("data-dr-drug")));
+    });
 
     const numVisits = data.visite.filter((v) => v.valore !== null && !Number.isNaN(Number(String(v.valore).replace(",", "."))));
     if (numVisits.length >= 2) {
@@ -913,14 +970,14 @@ async function renderCompliance() {
     const host = document.getElementById("compliance-table-host");
     if (state.complianceTab === "expiring") {
       host.innerHTML = `
-        <div class="table-wrap"><table class="data-table">
-          <thead><tr><th>Piano</th><th>Paziente</th><th>Principio attivo</th><th>Struttura</th><th>Emissione</th><th>Scadenza</th></tr></thead>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Piani in scadenza"><table class="data-table">
+          <thead><tr><th>Piano (Audit)</th><th>Paziente</th><th>Principio attivo</th><th>Struttura</th><th>Emissione</th><th>Scadenza</th></tr></thead>
           <tbody>
-            ${data.expiring_30d_list.map((r) => `
+            ${data.expiring_30d_list.slice(0, 80).map((r) => `
               <tr>
-                <td class="mono">${escapeHtml(r.codice_piano)}</td>
+                <td class="mono"><button type="button" class="row-link-btn" data-open-audit="${escapeHtml(r.codice_piano)}">${escapeHtml(r.codice_piano)}</button></td>
                 <td><button type="button" class="row-link-btn" data-open-paz="${escapeHtml(r.codice_paziente)}">${escapeHtml(r.codice_paziente)}</button></td>
-                <td>${escapeHtml(r.principio_attivo)}</td>
+                <td><button type="button" class="row-link-btn" data-open-pa-c="${escapeHtml(r.principio_attivo)}">${escapeHtml(r.principio_attivo)}</button></td>
                 <td>${escapeHtml(r.struttura)}</td>
                 <td class="mono">${escapeHtml(r.data_emissione)}</td>
                 <td class="mono">${escapeHtml(r.data_scadenza)}</td>
@@ -929,15 +986,15 @@ async function renderCompliance() {
         </table></div>`;
     } else if (state.complianceTab === "piani") {
       host.innerHTML = `
-        <div class="table-wrap"><table class="data-table">
-          <thead><tr><th>Piano</th><th>Paziente</th><th>Struttura</th><th>Principio attivo</th><th>Indicazione</th><th>Stato</th></tr></thead>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Piani non conformi"><table class="data-table">
+          <thead><tr><th>Piano (Audit)</th><th>Paziente</th><th>Struttura</th><th>Principio attivo</th><th>Indicazione</th><th>Stato</th></tr></thead>
           <tbody>
             ${data.non_compliant_piani.map((r) => `
               <tr>
-                <td class="mono">${escapeHtml(r.codice_piano)}</td>
+                <td class="mono"><button type="button" class="row-link-btn" data-open-audit="${escapeHtml(r.codice_piano)}">${escapeHtml(r.codice_piano)}</button></td>
                 <td><button type="button" class="row-link-btn" data-open-paz="${escapeHtml(r.codice_paziente)}">${escapeHtml(r.codice_paziente)}</button></td>
                 <td>${escapeHtml(r.struttura_denominazione)}</td>
-                <td>${escapeHtml(r.principio_attivo)}</td>
+                <td><button type="button" class="row-link-btn" data-open-pa-c="${escapeHtml(r.principio_attivo)}">${escapeHtml(r.principio_attivo)}</button></td>
                 <td class="mono">${escapeHtml(r.codice_indicazione)}</td>
                 <td>${renderStatusBadge(r.stato_conformita)}</td>
               </tr>`).join("") || '<tr><td colspan="6">Nessun piano non conforme</td></tr>'}
@@ -945,15 +1002,15 @@ async function renderCompliance() {
         </table></div>`;
     } else {
       host.innerHTML = `
-        <div class="table-wrap"><table class="data-table">
-          <thead><tr><th>Erogazione</th><th>Rif. Prescrizione</th><th>Data</th><th>Principio attivo</th><th>Costo</th><th>Farmacia</th><th>Esito Audit</th></tr></thead>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Erogazioni anomale"><table class="data-table">
+          <thead><tr><th>Erogazione (Audit)</th><th>Rif. Prescrizione</th><th>Data</th><th>Principio attivo</th><th>Costo</th><th>Farmacia</th><th>Esito Audit</th></tr></thead>
           <tbody>
             ${data.anomalous_erogazioni.map((r) => `
               <tr>
-                <td class="mono">${escapeHtml(r.codice_erogazione)}</td>
+                <td class="mono"><button type="button" class="row-link-btn" data-open-audit="${escapeHtml(r.codice_erogazione)}">${escapeHtml(r.codice_erogazione)}</button></td>
                 <td class="mono">${escapeHtml(r.codice_prescrizione_raw)}</td>
                 <td class="mono">${escapeHtml(r.data_erogazione)}</td>
-                <td>${escapeHtml(r.principio_attivo)}</td>
+                <td><button type="button" class="row-link-btn" data-open-pa-c="${escapeHtml(r.principio_attivo)}">${escapeHtml(r.principio_attivo)}</button></td>
                 <td>${fmtEuro(r.costo_euro)}</td>
                 <td>${escapeHtml(r.nome_farmacia)}</td>
                 <td>${renderStatusBadge(r.stato_conformita)}</td>
@@ -963,6 +1020,12 @@ async function renderCompliance() {
     }
     host.querySelectorAll("[data-open-paz]").forEach((b) => {
       b.addEventListener("click", () => openPazienteDrawer(b.getAttribute("data-open-paz")));
+    });
+    host.querySelectorAll("[data-open-audit]").forEach((b) => {
+      b.addEventListener("click", () => jumpToCaseAudit(b.getAttribute("data-open-audit")));
+    });
+    host.querySelectorAll("[data-open-pa-c]").forEach((b) => {
+      b.addEventListener("click", () => openPrincipioDrawer(b.getAttribute("data-open-pa-c")));
     });
   };
   drawCompTab();
@@ -1326,10 +1389,499 @@ async function renderFollowup() {
   });
 }
 
+async function renderFiliera() {
+  const container = document.getElementById("view-container");
+  container.innerHTML = `<p class="page-subtitle">Caricamento filiera regolatoria e tracciabilità clinica...</p>`;
+  const overview = await apiGet(`/api/filiera?area=${encodeURIComponent(state.area)}`);
+  const totalCatalog = overview.funnel[0]?.count || 1;
+
+  container.innerHTML = `
+    <div class="page-header">
+      <div>
+        <h1 class="page-title">Filiera e tracciabilità end-to-end</h1>
+        <p class="page-subtitle">Traccia ogni passaggio dal parere europeo EMA fino a delibera regionale, centro ospedaliero, ricetta ed erogazione al paziente · Area: ${escapeHtml(overview.area)}</p>
+      </div>
+      <div class="segmented" role="tablist" aria-label="Modalità tracciabilità">
+        <button type="button" role="tab" class="seg-btn ${state.filieraMode === "drug" ? "active" : ""}" data-fmode="drug">1. Percorso del Farmaco (${fmtInt(overview.drugs.length)})</button>
+        <button type="button" role="tab" class="seg-btn ${state.filieraMode === "audit" ? "active" : ""}" data-fmode="audit">2. Audit Singolo Caso (PT / PR / ER)</button>
+      </div>
+    </div>
+
+    <div id="filiera-mode-host" style="display:flex;flex-direction:column;gap:1.15rem"></div>
+  `;
+
+  document.querySelectorAll("[data-fmode]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.filieraMode = btn.getAttribute("data-fmode");
+      document.querySelectorAll("[data-fmode]").forEach((x) => x.classList.toggle("active", x === btn));
+      drawFilieraMode();
+    });
+  });
+
+  const drawDrugLifecycle = async () => {
+    const host = document.getElementById("filiera-mode-host");
+    const statusOptions = ["Tutti", ...overview.by_status.map((s) => s.stato_filiera)];
+
+    host.innerHTML = `
+      <!-- Imbuto interattivo a 7 stadi -->
+      <section aria-label="Imbuto delle 7 tappe della filiera">
+        <div class="funnel-grid">
+          ${overview.funnel.map((f) => {
+            const pct = Math.round((100 * f.count) / Math.max(totalCatalog, 1));
+            return `
+              <button type="button" class="funnel-step ${state.filieraStageFilter === f.key ? "active" : ""}" data-fstage="${escapeHtml(f.key)}">
+                <span class="funnel-step-num">${escapeHtml(f.stage)}</span>
+                <span class="funnel-step-val">${fmtInt(f.count)} <span style="font-size:0.76rem;color:var(--text-muted);font-weight:400">(${pct}%)</span></span>
+                <span class="funnel-step-bar"><span style="width:${pct}%"></span></span>
+              </button>`;
+          }).join("")}
+        </div>
+      </section>
+
+      <!-- Filtri rapidi stato blocco + casi emblematici -->
+      <div class="card">
+        <div class="card-body" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0.75rem;padding:0.75rem 1rem">
+          <div class="status-pills-row" id="filiera-status-pills">
+            ${statusOptions.map((st) => {
+              const cnt = st === "Tutti" ? overview.drugs.length : (overview.by_status.find((x) => x.stato_filiera === st)?.count || 0);
+              return `<button type="button" class="status-pill-btn ${state.filieraStatusFilter === st ? "active" : ""}" data-fst="${escapeHtml(st)}">${escapeHtml(st)} (${fmtInt(cnt)})</button>`;
+            }).join("")}
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:0.4rem;align-items:center">
+            <span class="card-subtitle">Esempi:</span>
+            <button type="button" class="ai-chip" data-quick-drug="ibrutinib">ibrutinib (Completa)</button>
+            <button type="button" class="ai-chip" data-quick-drug="eplontersen">eplontersen (Fermo ai centri)</button>
+            <button type="button" class="ai-chip" data-quick-drug="donanemab">donanemab (Bocciato AIFA)</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Workspace 2 colonne: Catalogo ricercabile + Dossier Timeline 7 Tappe -->
+      <div class="filiera-workspace">
+        <article class="card">
+          <div class="card-header" style="flex-direction:column;align-items:stretch;gap:0.55rem">
+            <div style="display:flex;align-items:center;justify-content:space-between">
+              <h2 class="card-title">Principi attivi</h2>
+              <span id="filiera-list-count" class="badge badge-neutral"></span>
+            </div>
+            <label for="filiera-drug-search" class="sr-only">Cerca farmaco per principio attivo, nome commerciale o ATC</label>
+            <input id="filiera-drug-search" type="search" class="input-control" placeholder="Cerca principio, medicinale (es. Imbruvica, Kisunla) o ATC..." />
+          </div>
+          <div class="card-body" style="padding:0.75rem">
+            <div id="filiera-drug-list" class="drug-selector-list"></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-body" id="filiera-drug-dossier">
+            <p class="page-subtitle">Seleziona un principio attivo per ispezionare tutti i passaggi...</p>
+          </div>
+        </article>
+      </div>
+    `;
+
+    const matchesStage = (r, stageKey) => {
+      if (stageKey === "ema") return (r.num_procedure_ema || 0) > 0;
+      if (stageKey === "aifa") return (r.num_determine_aifa || 0) > 0;
+      if (stageKey === "regione") return (r.num_atti_regionali || 0) > 0;
+      if (stageKey === "centri") return (r.num_strutture_attive || 0) > 0;
+      if (stageKey === "clinica") return (r.num_piani || 0) > 0 || (r.num_erogazioni || 0) > 0;
+      if (stageKey === "followup") return (r.num_visite_followup || 0) > 0;
+      return true;
+    };
+
+    const loadDossier = async (paName) => {
+      state.filieraSelectedDrug = paName;
+      document.querySelectorAll(".drug-item-btn").forEach((b) => {
+        b.classList.toggle("active", b.getAttribute("data-sel-drug") === paName);
+      });
+      const box = document.getElementById("filiera-drug-dossier");
+      box.innerHTML = `<p class="page-subtitle">Ricostruzione dei 7 passaggi della filiera per <strong>${escapeHtml(paName)}</strong>...</p>`;
+      try {
+        const d = await apiGet(`/api/filiera/principio/${encodeURIComponent(paName)}`);
+        const uc = d.utilizzo_clinico || {};
+
+        const renderStepDrilldown = (stepKey) => {
+          if (stepKey === "ema" && d.autorizzazioni_ue.length) {
+            return `
+              <div class="table-wrap" tabindex="0" role="region" aria-label="Procedure EMA" style="margin-top:0.35rem">
+                <table class="data-table">
+                  <thead><tr><th>Procedura EMA</th><th>Medicinale</th><th>Parere CHMP</th><th>Decisione CE</th><th>Esito</th></tr></thead>
+                  <tbody>
+                    ${d.autorizzazioni_ue.map((u) => `
+                      <tr>
+                        <td class="mono">${escapeHtml(u.numero_procedura_ema)}</td>
+                        <td><strong>${escapeHtml(u.medicinale)}</strong></td>
+                        <td class="mono">${escapeHtml(u.data_parere_chmp || "-")}</td>
+                        <td class="mono">${escapeHtml(u.data_decisione_ce || "-")}</td>
+                        <td>${renderStatusBadge(u.esito_parere)}</td>
+                      </tr>`).join("")}
+                  </tbody>
+                </table>
+              </div>`;
+          }
+          if (stepKey === "aifa" && d.determine_aifa.length) {
+            return `
+              <div class="table-wrap" tabindex="0" role="region" aria-label="Determine AIFA" style="margin-top:0.35rem">
+                <table class="data-table">
+                  <thead><tr><th>Determina</th><th>Data</th><th>Provvedimento</th><th>Classe / Regime</th><th>Gazzetta Uff.</th><th>Registro</th><th>Esito</th></tr></thead>
+                  <tbody>
+                    ${d.determine_aifa.map((det) => `
+                      <tr>
+                        <td class="mono">${escapeHtml(det.numero_determina || "Parere CSE")}</td>
+                        <td class="mono">${escapeHtml(det.data_determina)}</td>
+                        <td>${escapeHtml(det.tipo_provvedimento)}</td>
+                        <td class="mono">${escapeHtml(det.classe || "-")} / ${escapeHtml(det.regime_fornitura || "-")}</td>
+                        <td class="mono">${det.gu_data ? `GU ${escapeHtml(det.gu_numero)} (${escapeHtml(det.gu_data)})` : "-"}</td>
+                        <td class="mono">${escapeHtml(det.flag_registro_monitoraggio)}</td>
+                        <td>${renderStatusBadge(det.esito)}</td>
+                      </tr>`).join("")}
+                  </tbody>
+                </table>
+              </div>`;
+          }
+          if (stepKey === "regione" && d.atti_regionali.length) {
+            return `
+              <div class="table-wrap" tabindex="0" role="region" aria-label="Atti regionali" style="margin-top:0.35rem">
+                <table class="data-table">
+                  <thead><tr><th>Protocollo (Leggi testo)</th><th>Data atto</th><th>Tipo</th><th>Det. recepita</th><th>Lag da GU</th><th>Sostituisce</th><th>Centri</th></tr></thead>
+                  <tbody>
+                    ${d.atti_regionali.map((a) => `
+                      <tr>
+                        <td class="mono"><button type="button" class="row-link-btn" data-fil-atto="${a.id_atto}">${escapeHtml(a.protocollo || "Nota #" + a.id_atto)}</button></td>
+                        <td class="mono">${escapeHtml(a.data_atto || "-")}</td>
+                        <td>${escapeHtml(a.tipo_atto)}</td>
+                        <td class="mono">${escapeHtml(a.numero_determina || "-")}</td>
+                        <td class="mono">${a.giorni_da_gu !== null && a.giorni_da_gu !== undefined ? `${a.giorni_da_gu} gg` : "-"}</td>
+                        <td class="mono">${escapeHtml(a.protocollo_sostituito || "-")}</td>
+                        <td class="mono">${fmtInt(a.centri_per_farmaco)}</td>
+                      </tr>`).join("")}
+                  </tbody>
+                </table>
+              </div>`;
+          }
+          if (stepKey === "catalogo" && (d.indicazioni.length || d.confezioni_aic.length)) {
+            return `
+              <div style="display:flex;flex-direction:column;gap:0.55rem;margin-top:0.35rem">
+                ${d.indicazioni.length ? `
+                <div class="table-wrap" tabindex="0" role="region" aria-label="Indicazioni rimborsate" style="max-height:190px">
+                  <table class="data-table">
+                    <thead><tr><th>Cod. Ind.</th><th>Area</th><th>Registro AIFA</th><th>Descrizione indicazione</th></tr></thead>
+                    <tbody>
+                      ${d.indicazioni.map((ind) => `
+                        <tr>
+                          <td class="mono">${escapeHtml(ind.codice_indicazione)}</td>
+                          <td>${escapeHtml(ind.area_terapeutica)}</td>
+                          <td class="mono">${escapeHtml(ind.codice_registro || "Nessuno")}</td>
+                          <td>${escapeHtml(ind.descrizione.length > 130 ? ind.descrizione.slice(0, 130) + "…" : ind.descrizione)}</td>
+                        </tr>`).join("")}
+                    </tbody>
+                  </table>
+                </div>` : ""}
+                ${d.confezioni_aic.length ? `
+                <div class="table-wrap" tabindex="0" role="region" aria-label="Confezioni AIC" style="max-height:180px">
+                  <table class="data-table">
+                    <thead><tr><th>AIC</th><th>Medicinale</th><th>Confezione</th><th>Classe</th><th>Erogazione</th></tr></thead>
+                    <tbody>
+                      ${d.confezioni_aic.map((c) => `
+                        <tr>
+                          <td class="mono">${escapeHtml(c.codice_aic)}</td>
+                          <td>${escapeHtml(c.medicinale)}</td>
+                          <td>${escapeHtml(c.confezione)}</td>
+                          <td class="mono">${escapeHtml(c.classe)}</td>
+                          <td>${escapeHtml(c.modalita_erogazione || "-")}</td>
+                        </tr>`).join("")}
+                    </tbody>
+                  </table>
+                </div>` : ""}
+              </div>`;
+          }
+          if (stepKey === "centri" && d.centri_autorizzati.length) {
+            return `
+              <div class="table-wrap" tabindex="0" role="region" aria-label="Centri prescrittori autorizzati" style="max-height:230px;margin-top:0.35rem">
+                <table class="data-table">
+                  <thead><tr><th>Struttura ospedaliera</th><th>Prov.</th><th>Indicazione</th><th>Atto</th><th>Dal</th><th>Stato</th><th>Registro AIFA</th><th>Medici abil.</th></tr></thead>
+                  <tbody>
+                    ${d.centri_autorizzati.map((c) => `
+                      <tr>
+                        <td>${c.codice_struttura ? `<button type="button" class="row-link-btn" data-fil-str="${escapeHtml(c.codice_struttura)}">${escapeHtml(c.struttura)}</button>` : escapeHtml(c.struttura)}</td>
+                        <td class="mono">${escapeHtml(c.provincia || "-")}</td>
+                        <td class="mono">${escapeHtml(c.codice_indicazione)}</td>
+                        <td class="mono">${escapeHtml(c.protocollo_atto || "-")}</td>
+                        <td class="mono">${escapeHtml(c.data_inizio)}</td>
+                        <td>${renderStatusBadge(c.stato)}</td>
+                        <td>${renderStatusBadge(c.allineamento_registro)}</td>
+                        <td class="mono">${fmtInt(c.medici_abilitati)}</td>
+                      </tr>`).join("")}
+                  </tbody>
+                </table>
+              </div>`;
+          }
+          if (stepKey === "clinica" && ((uc.piani_recenti || []).length || (uc.erogazioni_recenti || []).length)) {
+            return `
+              <div style="display:flex;flex-direction:column;gap:0.55rem;margin-top:0.35rem">
+                ${(uc.per_canale || []).length ? `
+                <div style="display:flex;flex-wrap:wrap;gap:0.5rem">
+                  ${uc.per_canale.map((ch) => `<span class="badge badge-neutral">${escapeHtml(ch.canale)}: <strong>${fmtInt(ch.num_erogazioni)} erog.</strong> (${fmtCompactEuro(ch.spesa_euro)})</span>`).join("")}
+                  ${uc.piani_non_conformi > 0 ? `<span class="badge badge-warn">${fmtInt(uc.piani_non_conformi)} piani storici NC</span>` : ""}
+                  ${uc.erogazioni_non_conformi > 0 ? `<span class="badge badge-err">${fmtInt(uc.erogazioni_non_conformi)} erogazioni storiche NC</span>` : ""}
+                </div>` : ""}
+                ${(uc.erogazioni_recenti || []).length ? `
+                <div class="table-wrap" tabindex="0" role="region" aria-label="Ultime erogazioni del farmaco" style="max-height:210px">
+                  <table class="data-table">
+                    <thead><tr><th>Erogazione (Traccia 7 anelli)</th><th>Data</th><th>Farmacia</th><th>Canale</th><th>Costo</th><th>Piano</th><th>Conformità</th></tr></thead>
+                    <tbody>
+                      ${uc.erogazioni_recenti.slice(0, 12).map((e) => `
+                        <tr>
+                          <td class="mono"><button type="button" class="row-link-btn" data-fil-case="${escapeHtml(e.codice_erogazione)}">${escapeHtml(e.codice_erogazione)} →</button></td>
+                          <td class="mono">${escapeHtml(e.data_erogazione)}</td>
+                          <td>${escapeHtml(e.nome_farmacia)}</td>
+                          <td>${escapeHtml(e.canale)}</td>
+                          <td>${fmtEuro(e.costo_euro)}</td>
+                          <td class="mono">${e.codice_piano ? `<button type="button" class="row-link-btn" data-fil-case="${escapeHtml(e.codice_piano)}">${escapeHtml(e.codice_piano)}</button>` : "-"}</td>
+                          <td>${renderStatusBadge(e.stato_conformita)}</td>
+                        </tr>`).join("")}
+                    </tbody>
+                  </table>
+                </div>` : ""}
+              </div>`;
+          }
+          if (stepKey === "followup" && (uc.scale_followup || []).length) {
+            return `
+              <div style="display:flex;flex-wrap:wrap;gap:0.45rem;margin-top:0.25rem">
+                ${uc.scale_followup.map((sf) => `<span class="badge badge-neutral">${escapeHtml(sf.scala)}: <strong>${fmtInt(sf.num_visite)} visite</strong> (${fmtInt(sf.pazienti_seguiti)} paz.)</span>`).join("")}
+              </div>`;
+          }
+          return "";
+        };
+
+        box.innerHTML = `
+          <div style="display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:0.75rem;padding-bottom:0.9rem;border-bottom:1px solid var(--border-default);margin-bottom:1rem">
+            <div>
+              <div style="display:flex;align-items:center;gap:0.55rem;flex-wrap:wrap">
+                <h2 class="page-title" style="font-size:1.3rem">${escapeHtml(d.principio_attivo)}</h2>
+                ${d.medicinale ? `<span class="badge badge-neutral">${escapeHtml(d.medicinale)}</span>` : ""}
+                <span class="badge badge-neutral mono">ATC ${escapeHtml(d.codice_atc || "N/D")}</span>
+                ${d.area_terapeutica ? `<span class="badge badge-neutral">${escapeHtml(d.area_terapeutica)}</span>` : ""}
+              </div>
+              <p class="card-subtitle" style="margin-top:0.3rem">
+                Pazienti trattati: <strong>${fmtInt(uc.num_pazienti)}</strong> · Piani: <strong>${fmtInt(uc.num_piani)}</strong> · Erogazioni: <strong>${fmtInt(uc.num_erogazioni)}</strong> · Spesa totale: <strong>${fmtEuro(uc.spesa_totale_euro)}</strong>
+              </p>
+            </div>
+            <div>${renderStatusBadge(d.stato_filiera)}</div>
+          </div>
+
+          <ol class="lifecycle-timeline">
+            ${d.steps.map((st) => `
+              <li class="timeline-node status-${escapeHtml(st.status)}">
+                <div class="timeline-marker">${st.status === "done" ? "✓" : st.status === "blocked" ? "✕" : st.step}</div>
+                <div class="timeline-card">
+                  <div class="timeline-head">
+                    <h3 class="timeline-title">${st.step}. ${escapeHtml(st.title)}</h3>
+                    <div class="timeline-badges">
+                      ${st.lead_days !== null && st.lead_days !== undefined ? `<span class="badge badge-neutral mono">+${fmtInt(st.lead_days)} gg (${escapeHtml(st.lead_label)})</span>` : ""}
+                      ${st.date ? `<span class="badge badge-neutral mono">${escapeHtml(st.date)}</span>` : ""}
+                      ${renderStatusBadge(st.badge)}
+                    </div>
+                  </div>
+                  <p class="timeline-detail">${escapeHtml(st.detail)}</p>
+                  ${renderStepDrilldown(st.key)}
+                </div>
+              </li>
+            `).join("")}
+          </ol>
+        `;
+
+        box.querySelectorAll("[data-fil-atto]").forEach((b) => {
+          b.addEventListener("click", () => openAttoDrawer(Number(b.getAttribute("data-fil-atto"))));
+        });
+        box.querySelectorAll("[data-fil-str]").forEach((b) => {
+          b.addEventListener("click", () => openStrutturaDrawer(b.getAttribute("data-fil-str")));
+        });
+        box.querySelectorAll("[data-fil-case]").forEach((b) => {
+          b.addEventListener("click", () => jumpToCaseAudit(b.getAttribute("data-fil-case")));
+        });
+      } catch (err) {
+        box.innerHTML = `<div class="sim-result blocked"><strong>Errore caricamento filiera:</strong> ${escapeHtml(err.message)}</div>`;
+      }
+    };
+
+    const refreshDrugList = () => {
+      const q = (document.getElementById("filiera-drug-search")?.value || "").toLowerCase().trim();
+      const filtered = overview.drugs.filter((r) => {
+        if (!matchesStage(r, state.filieraStageFilter)) return false;
+        if (state.filieraStatusFilter !== "Tutti" && r.stato_filiera !== state.filieraStatusFilter) return false;
+        if (!q) return true;
+        return (
+          (r.principio_attivo || "").toLowerCase().includes(q) ||
+          (r.medicinale || "").toLowerCase().includes(q) ||
+          (r.codice_atc || "").toLowerCase().includes(q)
+        );
+      });
+
+      document.getElementById("filiera-list-count").textContent = `${fmtInt(filtered.length)} farmaci`;
+      const listEl = document.getElementById("filiera-drug-list");
+      listEl.innerHTML = filtered.map((r) => `
+        <button type="button" class="drug-item-btn ${r.principio_attivo === state.filieraSelectedDrug ? "active" : ""}" data-sel-drug="${escapeHtml(r.principio_attivo)}">
+          <div class="drug-item-top">
+            <span class="drug-item-name">${escapeHtml(r.principio_attivo)}</span>
+            ${renderStatusBadge(r.stato_filiera)}
+          </div>
+          <div class="drug-item-sub">
+            <span>${escapeHtml(r.medicinale || "N/D")} · <span class="mono">${escapeHtml(r.codice_atc || "-")}</span></span>
+            <span class="mono">${r.num_erogazioni > 0 ? fmtCompactEuro(r.spesa_totale_euro) : `${r.num_atti_regionali} atti`}</span>
+          </div>
+        </button>
+      `).join("") || `<p class="page-subtitle" style="padding:0.5rem">Nessun principio attivo corrisponde ai filtri.</p>`;
+
+      listEl.querySelectorAll("[data-sel-drug]").forEach((btn) => {
+        btn.addEventListener("click", () => loadDossier(btn.getAttribute("data-sel-drug")));
+      });
+
+      if (filtered.length > 0 && !filtered.some((x) => x.principio_attivo === state.filieraSelectedDrug)) {
+        loadDossier(filtered[0].principio_attivo);
+      } else if (filtered.length > 0) {
+        loadDossier(state.filieraSelectedDrug);
+      }
+    };
+
+    document.querySelectorAll("[data-fstage]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.filieraStageFilter = btn.getAttribute("data-fstage");
+        document.querySelectorAll("[data-fstage]").forEach((x) => x.classList.toggle("active", x === btn));
+        refreshDrugList();
+      });
+    });
+
+    document.querySelectorAll("[data-fst]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.filieraStatusFilter = btn.getAttribute("data-fst");
+        document.querySelectorAll("[data-fst]").forEach((x) => x.classList.toggle("active", x === btn));
+        refreshDrugList();
+      });
+    });
+
+    document.querySelectorAll("[data-quick-drug]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.filieraStageFilter = "all";
+        state.filieraStatusFilter = "Tutti";
+        state.filieraSelectedDrug = btn.getAttribute("data-quick-drug");
+        drawDrugLifecycle();
+      });
+    });
+
+    document.getElementById("filiera-drug-search").addEventListener("input", refreshDrugList);
+    refreshDrugList();
+  };
+
+  const drawCaseAudit = async () => {
+    const host = document.getElementById("filiera-mode-host");
+    const defaultCode = state.filieraCaseCode || overview.sample_cases[0]?.codice || "PT000001";
+    state.filieraCaseCode = defaultCode;
+
+    host.innerHTML = `
+      <article class="card">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title">Audit a 7 anelli di una singola Erogazione, Prescrizione o Piano Terapeutico</h2>
+            <p class="card-subtitle">Inserisci un codice <span class="mono">ER...</span>, <span class="mono">PR...</span> o <span class="mono">PT...</span> per verificare a ritroso l'intera catena normativa e clinica</p>
+          </div>
+        </div>
+        <div class="card-body" style="display:flex;flex-direction:column;gap:0.85rem">
+          <form id="case-audit-form" style="display:flex;flex-wrap:wrap;gap:0.55rem;align-items:center">
+            <label for="case-code-input" class="sr-only">Codice Piano, Prescrizione o Erogazione</label>
+            <input id="case-code-input" class="input-control mono" style="min-width:240px" value="${escapeHtml(defaultCode)}" placeholder="Es. ER000001, PT000001, PR000001..." />
+            <button type="submit" class="btn btn-primary">Traccia catena completa</button>
+            <div style="display:flex;flex-wrap:wrap;gap:0.4rem;align-items:center;margin-left:0.4rem">
+              <span class="card-subtitle">Casi reali da ispezionare:</span>
+              ${overview.sample_cases.map((sc) => `
+                <button type="button" class="ai-chip" data-sample-case="${escapeHtml(sc.codice)}">${escapeHtml(sc.label)}</button>
+              `).join("")}
+            </div>
+          </form>
+          <div id="case-audit-output"></div>
+        </div>
+      </article>
+    `;
+
+    const runCaseAudit = async (code) => {
+      state.filieraCaseCode = code;
+      document.getElementById("case-code-input").value = code;
+      const out = document.getElementById("case-audit-output");
+      out.innerHTML = `<p class="page-subtitle">Verifica dell'intera filiera per <strong class="mono">${escapeHtml(code)}</strong>...</p>`;
+      const res = await apiGet(`/api/tracciabilita/caso?codice=${encodeURIComponent(code)}`).catch(() => null);
+      if (!res || res.error) {
+        const errResp = await fetch(`/api/tracciabilita/caso?codice=${encodeURIComponent(code)}`).then((r) => r.json()).catch(() => ({ error: "Codice non trovato" }));
+        out.innerHTML = `<div class="sim-result blocked"><strong>Impossibile tracciare ${escapeHtml(code)}:</strong> ${escapeHtml(errResp.error || "Non trovato")}</div>`;
+        return;
+      }
+
+      const ok = res.audit_status === "CONFORME";
+      out.innerHTML = `
+        <div class="sim-result ${ok ? "ok" : "blocked"}" style="margin-top:0;margin-bottom:1rem">
+          <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0.5rem">
+            <div>
+              <strong>Esito Audit End-to-End (${escapeHtml(res.tipo_input)} <span class="mono">${escapeHtml(res.codice_input)}</span>):</strong>
+              ${ok ? "CATENA REGOLATORIA E CLINICA INTEGRA" : "ANOMALIA RILEVATA NELLA CATENA"}
+            </div>
+            <div style="display:flex;flex-wrap:wrap;gap:0.4rem">
+              ${res.principio_attivo ? `<button type="button" class="btn btn-secondary" data-ca-drug="${escapeHtml(res.principio_attivo)}">Filiera ${escapeHtml(res.principio_attivo)}</button>` : ""}
+              ${res.codice_struttura ? `<button type="button" class="btn btn-secondary" data-ca-str="${escapeHtml(res.codice_struttura)}">Struttura ${escapeHtml(res.codice_struttura)}</button>` : ""}
+              ${res.codice_paziente ? `<button type="button" class="btn btn-secondary" data-ca-paz="${escapeHtml(res.codice_paziente)}">Cartella ${escapeHtml(res.codice_paziente)}</button>` : ""}
+            </div>
+          </div>
+          ${res.anomalies.length ? `<ul class="checklist">${res.anomalies.map((a) => `<li><span class="badge badge-err">ANOMALIA</span><span>${escapeHtml(a)}</span></li>`).join("")}</ul>` : ""}
+        </div>
+
+        <ol class="lifecycle-timeline">
+          ${res.chain.map((c) => `
+            <li class="timeline-node status-${escapeHtml(c.status)}">
+              <div class="timeline-marker">${c.status === "ok" ? "✓" : c.status === "error" ? "✕" : c.ring}</div>
+              <div class="timeline-card">
+                <div class="timeline-head">
+                  <h3 class="timeline-title">Anello ${c.ring} — ${escapeHtml(c.stage)}: ${escapeHtml(c.title)}</h3>
+                  <div class="timeline-badges">
+                    ${c.date ? `<span class="badge badge-neutral mono">${escapeHtml(c.date)}</span>` : ""}
+                    <span class="badge ${c.status === "ok" ? "badge-ok" : c.status === "error" ? "badge-err" : "badge-warn"} mono">${escapeHtml(c.code)}</span>
+                  </div>
+                </div>
+                <p class="timeline-detail">${escapeHtml(c.detail)}</p>
+              </div>
+            </li>
+          `).join("")}
+        </ol>
+      `;
+
+      out.querySelectorAll("[data-ca-drug]").forEach((b) => b.addEventListener("click", () => jumpToFilieraDrug(b.getAttribute("data-ca-drug"))));
+      out.querySelectorAll("[data-ca-str]").forEach((b) => b.addEventListener("click", () => openStrutturaDrawer(b.getAttribute("data-ca-str"))));
+      out.querySelectorAll("[data-ca-paz]").forEach((b) => b.addEventListener("click", () => openPazienteDrawer(b.getAttribute("data-ca-paz"))));
+    };
+
+    document.getElementById("case-audit-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const v = document.getElementById("case-code-input").value.trim();
+      if (v) runCaseAudit(v);
+    });
+    document.querySelectorAll("[data-sample-case]").forEach((b) => {
+      b.addEventListener("click", () => runCaseAudit(b.getAttribute("data-sample-case")));
+    });
+
+    await runCaseAudit(defaultCode);
+  };
+
+  const drawFilieraMode = () => {
+    if (state.filieraMode === "audit") drawCaseAudit();
+    else drawDrugLifecycle();
+  };
+
+  drawFilieraMode();
+}
+
 async function renderCurrentView() {
   clearCharts();
   try {
     if (state.view === "overview") await renderOverview();
+    else if (state.view === "filiera") await renderFiliera();
     else if (state.view === "spending") await renderSpending();
     else if (state.view === "compliance") await renderCompliance();
     else if (state.view === "regulatory") await renderRegulatory();
@@ -1343,13 +1895,74 @@ async function renderCurrentView() {
 }
 
 // --------------------------------------------------------------------------
-// Spotlight AI Dock (Sempre Presente in Basso su Ogni Schermata)
+// Spotlight AI Dock & Configurazione Motore LLM (Gemini + Ollama)
 // --------------------------------------------------------------------------
 const aiPanel = document.getElementById("ai-panel");
 const aiInput = document.getElementById("ai-spotlight-input");
 const aiToggleBtn = document.getElementById("ai-toggle-panel-btn");
 const aiResultBody = document.getElementById("ai-result-body");
 const aiExportBtn = document.getElementById("ai-export-btn");
+const aiEngineBadge = document.getElementById("ai-engine-badge");
+const llmConfigDlg = document.getElementById("llm-config-dialog");
+
+async function refreshLlmStatus() {
+  try {
+    const st = await apiGet("/api/assistant/status");
+    state.llmStatus = st;
+    if (aiEngineBadge) {
+      aiEngineBadge.textContent = st.active_engine;
+      aiEngineBadge.className = `badge ${st.ready ? "badge-ok" : "badge-warn"}`;
+    }
+  } catch (_) {}
+}
+
+async function openLlmConfigModal() {
+  await refreshLlmStatus();
+  const st = state.llmStatus || {};
+  const banner = document.getElementById("llm-status-banner");
+  banner.className = `sim-result ${st.ready ? "ok" : "partial"}`;
+  banner.innerHTML = `
+    <strong>Motore attivo:</strong> ${escapeHtml(st.active_engine || "N/D")}<br/>
+    <span style="font-size:0.78rem;color:var(--text-muted)">
+      Gemini API Key: <strong>${st.has_gemini_key ? escapeHtml(st.gemini_key_masked) : "Non impostata"}</strong> ·
+      Ollama locale (${escapeHtml(st.ollama_url || "")}): <strong>${st.ollama_available ? `Attivo (${(st.ollama_models || []).length} modelli)` : "Spento (auto-avvio alla prima query)"}</strong>
+    </span>
+  `;
+
+  document.getElementById("cfg-provider").value = st.provider || "Auto";
+  document.getElementById("cfg-gemini-key").value = "";
+  document.getElementById("cfg-gemini-key").placeholder = st.has_gemini_key
+    ? `Chiave presente (${st.gemini_key_masked}) — scrivi per sostituirla`
+    : "AIzaSy... (opzionale se usi Ollama locale)";
+  document.getElementById("cfg-gemini-model").value = st.gemini_model || "gemini-2.5-flash";
+
+  const ollSel = document.getElementById("cfg-ollama-model");
+  const models = st.ollama_models && st.ollama_models.length ? st.ollama_models : ["dagbs/qwen2.5-coder-7b-instruct-abliterated:latest"];
+  ollSel.innerHTML = models.map((m) => `<option value="${escapeHtml(m)}" ${m === st.selected_ollama_model ? "selected" : ""}>${escapeHtml(m)}</option>`).join("");
+
+  if (!llmConfigDlg.open) llmConfigDlg.showModal();
+}
+
+document.getElementById("ai-open-config-btn").addEventListener("click", openLlmConfigModal);
+document.getElementById("ai-bar-config-btn").addEventListener("click", openLlmConfigModal);
+document.getElementById("llm-config-close-btn").addEventListener("click", () => llmConfigDlg.close());
+document.getElementById("llm-config-cancel-btn").addEventListener("click", () => llmConfigDlg.close());
+
+document.getElementById("llm-config-form").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const payload = {
+    provider: document.getElementById("cfg-provider").value,
+    gemini_model: document.getElementById("cfg-gemini-model").value.trim(),
+    ollama_model: document.getElementById("cfg-ollama-model").value,
+    persist_env: true,
+  };
+  const typedKey = document.getElementById("cfg-gemini-key").value.trim();
+  if (typedKey) payload.gemini_api_key = typedKey;
+
+  await apiPost("/api/assistant/config", payload);
+  await refreshLlmStatus();
+  llmConfigDlg.close();
+});
 
 function setAiPanelOpen(open) {
   aiPanel.classList.toggle("hidden", !open);
@@ -1371,9 +1984,11 @@ function renderAiChips() {
 async function submitAiQuestion(question) {
   setAiPanelOpen(true);
   aiExportBtn.classList.add("hidden");
-  aiResultBody.innerHTML = `<p class="page-subtitle">Traduzione in SQL ed esecuzione in sola lettura...</p>`;
+  aiResultBody.innerHTML = `<p class="page-subtitle">Entity grounding, generazione SQL senza LIMIT ed esecuzione in sola lettura...</p>`;
 
   const res = await apiPost("/api/assistant", { question });
+  await refreshLlmStatus();
+
   if (!res.ok) {
     aiResultBody.innerHTML = `
       <div class="sim-result blocked" role="alert">
@@ -1387,24 +2002,29 @@ async function submitAiQuestion(question) {
   if (res.rows.length > 0) aiExportBtn.classList.remove("hidden");
 
   const tableHtml = res.rows.length
-    ? `<div class="table-wrap" style="max-height:240px">
+    ? `<div class="table-wrap" tabindex="0" role="region" aria-label="Risultati query SQL" style="max-height:230px">
          <table class="data-table">
            <thead><tr>${res.columns.map((c) => `<th>${escapeHtml(c)}</th>`).join("")}</tr></thead>
            <tbody>
-             ${res.rows.slice(0, 60).map((r) => `<tr>${res.columns.map((c) => `<td>${escapeHtml(r[c])}</td>`).join("")}</tr>`).join("")}
+             ${res.rows.slice(0, 100).map((r) => `<tr>${res.columns.map((c) => `<td>${escapeHtml(r[c])}</td>`).join("")}</tr>`).join("")}
            </tbody>
          </table>
        </div>`
     : `<p class="page-subtitle">La query non ha restituito record.</p>`;
 
   aiResultBody.innerHTML = `
-    <div style="display:flex;align-items:center;justify-content:space-between;gap:0.5rem">
-      <span class="card-subtitle">${fmtInt(res.row_count)} righe restituite su <strong class="mono">${escapeHtml(res.engine)}</strong></span>
+    <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0.5rem">
+      <div style="display:flex;flex-wrap:wrap;align-items:center;gap:0.4rem">
+        <span class="badge badge-ok">${escapeHtml(res.source || "LLM")}</span>
+        ${res.retries > 0 ? `<span class="badge badge-warn">Auto-corretta (${res.retries} retry)</span>` : ""}
+        <span class="card-subtitle">${fmtInt(res.row_count)} righe estratte su <strong class="mono">${escapeHtml(res.engine)}</strong>${res.row_count > 100 ? " (prime 100 mostrate a schermo, esporta CSV per il totale)" : ""}</span>
+      </div>
     </div>
-    ${res.chart_hint ? `<div id="ai-auto-chart" style="width:100%;height:200px"></div>` : ""}
+    ${res.summary ? `<div class="ai-summary-box">${escapeHtml(res.summary)}</div>` : ""}
+    ${res.chart_hint ? `<div id="ai-auto-chart" style="width:100%;height:195px"></div>` : ""}
     ${tableHtml}
     <details>
-      <summary style="cursor:pointer;font-size:0.78rem;color:var(--text-muted)">Mostra SQL generato</summary>
+      <summary style="cursor:pointer;font-size:0.78rem;color:var(--text-muted)">Mostra SQL generato (conforme: zero LIMIT / FETCH)</summary>
       <pre class="sql-box" style="margin-top:0.4rem">${escapeHtml(res.sql)}</pre>
     </details>
   `;
@@ -1432,7 +2052,7 @@ document.getElementById("ai-spotlight-form").addEventListener("submit", (e) => {
 
 aiInput.addEventListener("focus", () => {
   if (aiResultBody.innerHTML.trim() === "") {
-    aiResultBody.innerHTML = `<p class="page-subtitle">Seleziona un suggerimento qui sopra o scrivi una domanda sui dati in italiano.</p>`;
+    aiResultBody.innerHTML = `<p class="page-subtitle">Seleziona un suggerimento qui sopra o scrivi una domanda libera in italiano (es. nomi commerciali, ospedali, confronti senza LIMIT).</p>`;
   }
   setAiPanelOpen(true);
 });
@@ -1441,7 +2061,7 @@ aiToggleBtn.addEventListener("click", () => {
   const isOpen = !aiPanel.classList.contains("hidden");
   setAiPanelOpen(!isOpen);
   if (!isOpen && aiResultBody.innerHTML.trim() === "") {
-    aiResultBody.innerHTML = `<p class="page-subtitle">Seleziona un suggerimento qui sopra o scrivi una domanda sui dati in italiano.</p>`;
+    aiResultBody.innerHTML = `<p class="page-subtitle">Seleziona un suggerimento qui sopra o scrivi una domanda libera in italiano.</p>`;
   }
 });
 
@@ -1457,10 +2077,23 @@ document.addEventListener("keydown", (e) => {
     e.preventDefault();
     setAiPanelOpen(true);
     aiInput.focus();
-  } else if (e.key === "Escape" && !aiPanel.classList.contains("hidden") && !drawerEl.open) {
+  } else if (e.key === "Escape" && !aiPanel.classList.contains("hidden") && !drawerEl.open && !llmConfigDlg.open) {
     setAiPanelOpen(false);
   }
 });
+
+// Fallback light-dismiss per browser privi di supporto nativo a <dialog closedby="any"> (es. Safari)
+if (!("closedBy" in HTMLDialogElement.prototype)) {
+  const isOutside = (e, dlg) => {
+    const r = dlg.getBoundingClientRect();
+    return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+  };
+  for (const dlg of document.querySelectorAll('dialog[closedby="any"]')) {
+    let pressedOut = false;
+    dlg.addEventListener("pointerdown", (e) => { pressedOut = isOutside(e, dlg); });
+    dlg.addEventListener("pointerup", (e) => { if (pressedOut && isOutside(e, dlg)) dlg.close(); });
+  }
+}
 
 // --------------------------------------------------------------------------
 // Bootstrap
@@ -1485,7 +2118,6 @@ async function bootstrap() {
   const mobileDlg = document.getElementById("mobile-nav-dialog");
   document.getElementById("mobile-menu-btn").addEventListener("click", () => mobileDlg.showModal());
   document.getElementById("mobile-nav-close").addEventListener("click", () => mobileDlg.close());
-  mobileDlg.addEventListener("click", (e) => { if (e.target === mobileDlg) mobileDlg.close(); });
 
   document.getElementById("area-select").addEventListener("change", (e) => {
     state.area = e.target.value;
@@ -1510,6 +2142,7 @@ async function bootstrap() {
     }
   } catch (_) {}
 
+  refreshLlmStatus();
   setActiveNav("overview");
   await renderCurrentView();
 }
